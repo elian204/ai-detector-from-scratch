@@ -47,6 +47,7 @@ project:
 | 18 | [Reinforcement learning](scripts/18_reinforcement-learning/) | Detector-as-verifier RLVR experiments |
 | 19 | [Robustness evaluation](scripts/19_robustness-evaluation/) | Calibration, threshold, and slice analysis on labeled data |
 | 20 | [GRPO diagnostics](scripts/20_grpo-diagnostics/) | Measure the stage-18 trainer without editing it |
+| 21 | [Pool trade-off check](scripts/21_pool-tradeoff/) | Score the frozen base pools and judge detector extremes, no training |
 
 The reusable inference code is in [`src/ai_detector`](src/ai_detector/), and
 the repository checks are in [`tests`](tests/). Stages with additional setup

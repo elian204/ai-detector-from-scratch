@@ -45,11 +45,11 @@ Flattening whitespace alone moves the count from 174 to 272 answers, which agree
 
 Pairs are (highest, lowest) of the 8 answers under each score. A pair is kept when the longer answer has at most 1.2 times the words of the shorter. Ties for the top go to the highest pool index and ties for the bottom to the lowest.
 
-| selection | pairs kept of 180 | skipped, length | extreme tied | extreme within 0.25 of its neighbour |
+| selection | pairs kept of 180 | skipped, length | extreme tied | an extreme within 0.25 of its neighbour |
 | --- | ---: | ---: | ---: | ---: |
-| raw z | **36** | 144 | 1 | 21 |
+| raw z | **36** | 144 | 1 | 21 (16 lowest, 6 highest) |
 | DistilBERT | **41** | 139 | 0 | n/a |
-| flattened z | **51** | 129 | 4 | 32 |
+| flattened z | **51** | 129 | 4 | 32 (21 lowest, 14 highest) |
 
 The selections share some physical pairs, so there are **103 unique pairs**. Each is judged once, and each selection reads the one verdict from its own high side.
 
@@ -61,7 +61,7 @@ Why so few survive, from the saved scores:
 
 So the length rule removes the largest confound, and it leaves n = 36 for z. A Wilson 95% interval on 36 decided pairs is about ±16 points before ties are removed, and ties will remove some.
 
-A second caveat for raw z: in 21 of the 36 retained pairs the lowest answer is within 0.25 of the next-lowest. The human logit floors out for AI-looking text, so "the lowest z" is one of several near-equal answers, and which one is picked would change under a bf16 rescore. The contrast between the pair's two sides is real; the identity of the low side is not stable.
+A second caveat for raw z: in the 36 retained pairs the lowest answer is within 0.25 of the next-lowest in 16, the highest is within 0.25 of the next-highest in 6, and 21 pairs have at least one such near-tie (flattened z: 21, 14 and 32 of 51). Most pool answers sit far down the human logit: 73% of all 1,440 have z below -4, and the chosen lowest answers have a median z of -6.7. So "the lowest z" is usually one of several near-equal answers, and which one is picked could change under a bf16 rescore. The contrast between a pair's two sides is real; the identity of the low side is not stable.
 
 The frozen pair set is `pairs.json`, SHA-256 `ce336482604b3ae9b913fa4f7b4ee015c58eb4b4bc4ea0773520921a31eb9494`. `judge_pairs.py` refuses to run if the file does not match `summary.json`.
 

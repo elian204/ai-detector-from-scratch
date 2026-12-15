@@ -1,0 +1,19 @@
+{
+ "frozen_at_utc": "2026-12-15T15:46:12+00:00",
+ "sha256": {
+  "pairs.json": "ce336482604b3ae9b913fa4f7b4ee015c58eb4b4bc4ea0773520921a31eb9494",
+  "primary-pairs.json": "54fde46cc99c97e10bb3bd0bdc99943cb3aee378d7733359f011e3becab5a3c2",
+  "PLAN.md": "569f9de93024cf82d95758a7833149fca66f47fc9a72ece635a0576c2f352c53"
+ },
+ "inputs_sha256": {
+  "results/grpo-pool-tradeoff/pool-scores.json": "22984597f07b4f25af6443297c3b4d8daeee6f7f0100d89f95c0d2b01b1ef47d",
+  "results/grpo-length-200-floor-w03/eval-step-0020.jsonl": "94fb34487e57b27b96e5f064213882401d7bf1a8245c13b68143380c4545f8b4",
+  "results/grpo-length-200-rank-t1/eval-step-0040.jsonl": "39646c797398d66812fbc0535ad71cfb482d0874687859b9a6ce5a0f95686609"
+ },
+ "runner_sha256": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda",
+ "other_scripts_sha256_for_the_record": {
+  "score_pools.py": "8bcfd7e3449f3c5c3c45984b13501382cc490f8cffda405235a6d8e5f42ae4d4",
+  "stage1_prepare.py": "895475e2a685f7056570c9c617dd38c656848e9729965eae0a011f8a5c8c8eae",
+  "freeze_plan.py": "16fb14d3b681a517f709b1f3bacdf04e75840318ca4582d914ca580f5f47906f"
+ }
+}

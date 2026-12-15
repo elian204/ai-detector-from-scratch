@@ -1,6 +1,6 @@
 # Pool trade-off check
 
-No training. Two checks were asked for. The scoring half of check 1 is done. **No judge has been called**, because this environment has no Anthropic or OpenAI key (no key variable, no env file; the earlier keys were read from a local file that was deleted after use). Nothing in the judged tables below exists yet, and none of it is guessed.
+No training. Two checks were asked for. The scoring, the pair building, the plan and the freeze are done. **No judge has been called**, because this environment has no Anthropic or OpenAI key (no key variable, no env file; the earlier keys were read from a local file that was deleted after use). Nothing in the judged tables exists yet, and none of it is guessed. The current plan is in the Stage 1 section below and in `PLAN.md`; the sections before it describe the first, literal pass.
 
 1. Is the quality/detector trade-off already present in base samples? For each prompt, the highest-z and lowest-z answers of the 8 base-pool answers, within ±20% in word count, judged by `claude-opus-5-5` and `gpt-5.5`, both orders, agreeing verdicts only.
 2. Score the L9 step-20 and L7 step-40 evaluation pairs with the Sonnet JSON reward judge, both orders, and report Sonnet against Opus pair by pair.
@@ -10,9 +10,12 @@ No training. Two checks were asked for. The scoring half of check 1 is done. **N
 | file | what |
 | --- | --- |
 | `pool-scores.json` | z, whitespace-flattened z, DistilBERT P(human), word count for all 1,440 pool answers |
-| `pairs.json` | the 103 frozen canonical pairs, with answer texts |
+| `pairs.json` | the 103 frozen literal pairs (secondary set), with answer texts |
+| `primary-pairs.json` | the 70 primary pairs, with answer texts and the DistilBERT mark |
+| `stage1-summary.json` | joint pass counts, word-count quartiles, primary-set statistics |
+| `PLAN.md`, `freeze.json` | the plan, and the hashes that freeze it |
 | `summary.json` | validation, pair counts, length statistics, sigmoid(z) > 0.5 counts, pair digest |
-| code | `scripts/21_pool-tradeoff/score_pools.py`, `judge_pairs.py`; tests in `tests/test_pool_tradeoff.py` (35 pass) |
+| code | `scripts/21_pool-tradeoff/` (`score_pools.py`, `stage1_prepare.py`, `freeze_plan.py`, `judge_pairs.py`); tests in `tests/test_pool_tradeoff.py` (128 pass) |
 
 ## Data and scorer
 
@@ -69,23 +72,69 @@ The frozen pair set is `pairs.json`, SHA-256 `ce336482604b3ae9b913fa4f7b4ee015c5
 
 Both evaluation files hold 50 pairs with Opus's outcome per pair. The counts are identical in the two runs: **13 trained wins, 35 base wins, 2 ties**. A judge that always said "base" would therefore agree with Opus on 35 of 50 (70%) in either run, so a raw agreement figure has to be read against that. L9 contains one **empty trained answer** (`validation-00018`, 0 words). L7's trained answers average 263.6 words against 217.3 for base; L9's average 182.8 against 174.3. The judge script reports agreement with and without the empty answer, the always-base baseline, and the Opus/Sonnet crosstab.
 
-## Cost, and what needs your OK
+## Stage 1 and item 2: free analyses, the plan, and the freeze
 
-Projected from token counts and from the per-call cost seen on 200-word pairs in the L5 run. These are estimates, not an upper bound (retries and the smoke test are not in them). A hard `--max-usd` cap, default $15, aborts the run instead of recording unjudged pairs as ties.
+Status: **scored, planned, frozen, hashed. No judge has run, because the key file is not in place yet.** Spent: **$0**.
 
-| piece | calls | USD, token estimate | USD, observed per-call cost |
+### (a) Joint pass counts, no judge
+
+Passing means sigmoid(z) > 0.5 (z > 0), flattened z > 0, DistilBERT P(human) > 0.5. Joint means both detectors pass.
+
+| scorer | answers passing | prompts with at least one passing answer |
+| --- | --- | --- |
+| raw z | 174 of 1440 (12.1%) | 91 of 180 |
+| flattened z | 272 of 1440 (18.9%) | 113 of 180 |
+| DistilBERT | 292 of 1440 (20.3%) | 129 of 180 |
+| raw z and DistilBERT | 136 of 1440 (9.4%) | 84 of 180 |
+| flattened z and DistilBERT | 198 of 1440 (13.8%) | 100 of 180 |
+
+### (b) Word counts of passing against failing answers
+
+| scorer | passing n | passing Q1 / median / Q3 | failing n | failing Q1 / median / Q3 |
+| --- | ---: | --- | ---: | --- |
+| raw z | 174 | 116 / 145 / 183 | 1266 | 118 / 174 / 279 |
+| flattened z | 272 | 133 / 182 / 264 | 1168 | 115 / 162 / 270 |
+| DistilBERT | 292 | 121 / 167 / 228 | 1148 | 117 / 167 / 279 |
+| raw z and DistilBERT | 136 | 121 / 152 / 190 | 1304 | 117 / 170 / 276 |
+| flattened z and DistilBERT | 198 | 133 / 181 / 256 | 1242 | 116 / 164 / 275 |
+
+Under raw z, passing answers are shorter (median 145 words against 174). Under flattened z and under DistilBERT there is no such shift. This is the length confound the primary pairs are matched on.
+
+### The primary set
+
+For each of the 91 prompts with a passing answer (raw z), the highest-z answer is paired with the non-passing answer closest in word count, within 20% of the high answer's. **70 pairs** result; 21 prompts are skipped for having no such partner. 60 of the 70 high answers also pass DistilBERT (10 do not). The high answer is the longer one in 43 pairs and the shorter in 26; the median absolute word difference is 11. 17 of the 70 are also in the frozen literal 103, so there are **156 distinct pairs** to judge.
+
+### The plan and the freeze
+
+[`PLAN.md`](PLAN.md) is the plan: the two pair sets, the judges and protocol, what is reported, the length control, the decision rule, item 2, the model-id check, and the cost cap. It marks every place I chose where the instructions were silent. `freeze.json` pins, by SHA-256, `PLAN.md`, `pairs.json`, `primary-pairs.json`, the pool scores, the two evaluation files, and the runner `judge_pairs.py` itself. The runner refuses to start unless every one still matches, and its call cache is keyed to them.
+
+| file | SHA-256 |
+| --- | --- |
+| `pairs.json` | `ce336482604b3ae9b913fa4f7b4ee015c58eb4b4bc4ea0773520921a31eb9494` |
+| `primary-pairs.json` | `54fde46cc99c97e10bb3bd0bdc99943cb3aee378d7733359f011e3becab5a3c2` |
+| `PLAN.md` | `569f9de93024cf82d95758a7833149fca66f47fc9a72ece635a0576c2f352c53` |
+| `judge_pairs.py (runner)` | `07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda` |
+
+### Projected cost, all four judging jobs
+
+Estimates from token counts and from the per-call cost seen in October. Not a bound. The runner prints this again, plus the amount already spent or at risk, before its first paid call.
+
+| job | calls | USD, token estimate | USD, observed per-call cost |
 | --- | ---: | ---: | ---: |
-| check 1, `claude-opus-5-5`, 103 pairs x 2 orders | 206 | 1.03 | 2.19 |
-| check 1, `gpt-5.5`, 103 pairs x 2 orders | 206 | 0.82 | 1.20 |
+| check 1, `claude-opus-5-5`, 156 pairs x 2 orders | 312 | 1.50 | 3.32 |
+| check 1, `gpt-5.5`, 156 pairs x 2 orders | 312 | 1.16 | 1.81 |
 | item 2, `claude-sonnet-5-5`, 100 pairs x 2 orders | 200 | 0.29 | 0.44 |
-| **total** | 612 | **about 2.1** | **about 3.8** |
+| item 2, fresh `claude-opus-5-5`, 100 pairs x 2 orders | 200 | 1.02 | 2.13 |
+| **total** | 1,024 | **about 4.0** | **about 7.7** |
 
-Spent so far: **$0**. Local scoring used a shared GPU for a few minutes.
+Hard cap $15, cumulative. Smoke calls (one per model) and retries on missing letters are not in the estimate.
 
-Two things need a decision before any money is spent:
+### To run, once `~/.config/grpo-judges.env` exists (mode 600, with `ANTHROPIC_API_KEY` and `OPENAI_API_KEY`)
 
-1. **Keys.** Put `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` in `~/.config/grpo-judges.env` (mode 600, outside the repository). The script does not accept them on the command line and never prints or caches them. The `ask-claude` and `ask-codex` tools run different models and settings than the qualified judges, so they are not a substitute.
-2. **Literal pairs or an in-band search.** The rule as written gives n = 36 for z. If "skip the prompt if no such pair" was meant to allow a fallback, every prompt has some in-band pair, and taking the widest-gap in-band pair per prompt gives 180 prompts per selection and 314 unique pairs (101 of them already among the 103). Its mean z gap is 5.15 against 6.72 for the extremes, so the contrast is smaller but not much. It would cost roughly 3x check 1, about $4 to $7 more for the two judges. Not frozen, not judged; the 103 are what is frozen.
+```bash
+uv run python scripts/21_pool-tradeoff/judge_pairs.py check1
+uv run python scripts/21_pool-tradeoff/judge_pairs.py item2
+```
 
 ## Reconstruction caveats
 
@@ -96,3 +145,14 @@ Two things need a decision before any money is spent:
 ## Review
 
 Two rounds of review by Codex on the scorer and the judge runner, before any API spend. Fixed because they would change numbers: the same physical pair appearing twice with opposite orientation; a cost cap that concurrent workers could overshoot, and unjudged pairs being recorded as ties at the cap; a reply truncated before its letter was parsed; incomplete or refused replies counted as votes; a network timeout retried and possibly billed twice; reservations smaller than a worst-case reply; missing usage counted as free; redirects that could forward an auth header; error text that could echo a key; a median that took the upper middle value. Left as documented limits: the +-20% reading (symmetric ratio, exactly 1.2 passes), the 0.25 margin as a diagnostic, OpenAI cached tokens billed at the full input rate (an overstatement), and the estimate-not-bound cost projection.
+
+Three more rounds of Codex review followed, on the primary-pair builder, the plan, and a runner hardened for the $15 cap. They changed, before the freeze:
+
+- the primary band, from a symmetric ratio to "within 20% of the high answer's word count", which is the plain reading of the instruction and removes a closest-first ambiguity (68 pairs became 70);
+- money safety: a cap that cannot be raised above $15 and rejects NaN; a spend ledger outside the cache that survives a changed cache path, with a line written and flushed before each request and settled or released after; a lost or unreadable reply, a 500 or 504, a timeout, or a crash mid-call stays counted at its reservation; the verdict is saved before its ledger line is settled, and a cache missing a verdict the ledger records as paid is refused; one process at a time per ledger;
+- reuse and steering: the cache is keyed to the frozen files, the inputs, the runner and the request configuration, so nothing from before the freeze can be reused as a fresh verdict; the runner pins its own hash and parses the verified bytes; there are no flags for the cache, the judges, or the smoke test; `--dry-run` writes nothing; `freeze_plan.py` refuses once anything has been spent or judged, and refuses while a judge holds the ledger lock;
+- the plan text: a decision-rule sentence that contradicted the code, a reservation described as a guarantee, and a "real billed usage" claim that did not match the conservative cached-token rates.
+
+The last Codex round (its fourth follow-up in that thread) still listed four blockers: ambiguous 500/504 statuses, cache and ledger ordering, one verified snapshot and the freeze lock, and cached-token pricing. All four were fixed and tested rather than sent back for a fifth round. Of Codex's suggestions I did not take two: a separate approval before any paid call (you authorised the run once the keys exist, within the cap) and persisting reservations somewhere other than the ledger (the ledger's pending line already does that).
+
+128 tests pass. Alongside them I planted 23 regressions in the runner, one at a time (cap ignoring earlier spend, a lost reply counted as free, no pending line, a NaN cap accepted, runner hash unenforced, a fresh Opus verdict read from the stored one, a namespace that ignores the inputs, eval files re-read after verification, and others) and every one was caught by at least one test. Two of those checks found real gaps in the tests, which were then closed.

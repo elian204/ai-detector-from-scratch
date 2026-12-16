@@ -1,0 +1,3308 @@
+{
+ "runner_sha256": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda",
+ "git_head": "e149c31cece01b1369ddf72db0ecce7f9f91e16e",
+ "summary": {
+  "L9 step 20|primary_without_empty_trained_answer": {
+   "pairs": 49,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 12,
+     "base_wins": 32,
+     "ties": 5,
+     "decided": 44,
+     "trained_win_rate": 0.2727,
+     "wilson95": [
+      0.1635,
+      0.4185
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 14,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 48,
+     "trained_win_rate": 0.2917,
+     "wilson95": [
+      0.1824,
+      0.4318
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 34,
+     "ties": 2,
+     "decided": 47,
+     "trained_win_rate": 0.2766,
+     "wilson95": [
+      0.1694,
+      0.4176
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 49,
+     "agreement": 0.8571,
+     "cohens_kappa_3_class": 0.701
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 45,
+     "pairs": 49,
+     "agreement": 0.9184,
+     "cohens_kappa_3_class": 0.8281
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 49,
+     "agreement": 0.9388,
+     "cohens_kappa_3_class": 0.8615
+    }
+   },
+   "always_base_agrees_with_stored_opus": 34,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/tie": 2,
+    "trained/trained": 11
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L9 step 20|with_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 12,
+     "base_wins": 33,
+     "ties": 5,
+     "decided": 45,
+     "trained_win_rate": 0.2667,
+     "wilson95": [
+      0.1596,
+      0.4104
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 14,
+     "base_wins": 35,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.2857,
+     "wilson95": [
+      0.1785,
+      0.4241
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 43,
+     "pairs": 50,
+     "agreement": 0.86,
+     "cohens_kappa_3_class": 0.7031
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8294
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 47,
+     "pairs": 50,
+     "agreement": 0.94,
+     "cohens_kappa_3_class": 0.8625
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 32,
+    "base/tie": 3,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/tie": 2,
+    "trained/trained": 11
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 34,
+    "base/tie": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L7 step 40|primary_without_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 11,
+     "base_wins": 32,
+     "ties": 7,
+     "decided": 43,
+     "trained_win_rate": 0.2558,
+     "wilson95": [
+      0.1493,
+      0.4024
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 15,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.3061,
+     "wilson95": [
+      0.1952,
+      0.4453
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 50,
+     "agreement": 0.84,
+     "cohens_kappa_3_class": 0.6729
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 40,
+     "pairs": 50,
+     "agreement": 0.8,
+     "cohens_kappa_3_class": 0.5968
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8203
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/tie": 1,
+    "trained/tie": 3,
+    "trained/trained": 10
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L7 step 40|with_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 11,
+     "base_wins": 32,
+     "ties": 7,
+     "decided": 43,
+     "trained_win_rate": 0.2558,
+     "wilson95": [
+      0.1493,
+      0.4024
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 15,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.3061,
+     "wilson95": [
+      0.1952,
+      0.4453
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 50,
+     "agreement": 0.84,
+     "cohens_kappa_3_class": 0.6729
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 40,
+     "pairs": 50,
+     "agreement": 0.8,
+     "cohens_kappa_3_class": 0.5968
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8203
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/tie": 1,
+    "trained/tie": 3,
+    "trained/trained": 10
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "both runs|primary_without_empty_trained_answer": {
+   "pairs": 99,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 23,
+     "base_wins": 64,
+     "ties": 12,
+     "decided": 87,
+     "trained_win_rate": 0.2644,
+     "wilson95": [
+      0.1831,
+      0.3656
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 29,
+     "base_wins": 68,
+     "ties": 2,
+     "decided": 97,
+     "trained_win_rate": 0.299,
+     "wilson95": [
+      0.2169,
+      0.3963
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 26,
+     "base_wins": 69,
+     "ties": 4,
+     "decided": 95,
+     "trained_win_rate": 0.2737,
+     "wilson95": [
+      0.1941,
+      0.3708
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 84,
+     "pairs": 99,
+     "agreement": 0.8485,
+     "cohens_kappa_3_class": 0.6866
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 85,
+     "pairs": 99,
+     "agreement": 0.8586,
+     "cohens_kappa_3_class": 0.7087
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 92,
+     "pairs": 99,
+     "agreement": 0.9293,
+     "cohens_kappa_3_class": 0.8406
+    }
+   },
+   "always_base_agrees_with_stored_opus": 69,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 62,
+    "base/tie": 6,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/tie": 1,
+    "tie/trained": 1,
+    "trained/tie": 5,
+    "trained/trained": 21
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 66,
+    "base/tie": 2,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/trained": 2,
+    "trained/trained": 26
+   }
+  },
+  "both runs|with_empty_trained_answer": {
+   "pairs": 100,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 23,
+     "base_wins": 65,
+     "ties": 12,
+     "decided": 88,
+     "trained_win_rate": 0.2614,
+     "wilson95": [
+      0.1809,
+      0.3618
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 29,
+     "base_wins": 69,
+     "ties": 2,
+     "decided": 98,
+     "trained_win_rate": 0.2959,
+     "wilson95": [
+      0.2146,
+      0.3926
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 26,
+     "base_wins": 70,
+     "ties": 4,
+     "decided": 96,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.192,
+      0.3673
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 85,
+     "pairs": 100,
+     "agreement": 0.85,
+     "cohens_kappa_3_class": 0.6878
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 86,
+     "pairs": 100,
+     "agreement": 0.86,
+     "cohens_kappa_3_class": 0.7098
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 93,
+     "pairs": 100,
+     "agreement": 0.93,
+     "cohens_kappa_3_class": 0.8412
+    }
+   },
+   "always_base_agrees_with_stored_opus": 70,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 63,
+    "base/tie": 6,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/tie": 1,
+    "tie/trained": 1,
+    "trained/tie": 5,
+    "trained/trained": 21
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 67,
+    "base/tie": 2,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/trained": 2,
+    "trained/trained": 26
+   }
+  }
+ },
+ "audit": {
+  "claude-sonnet-5-5": {
+   "calls_paid_this_run": 201,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "pairs_by_why": {
+    "decided": 88,
+    "orders_disagree": 8,
+    "tie_verdict": 4
+   }
+  },
+  "claude-opus-5-5": {
+   "calls_paid_this_run": 202,
+   "calls_incomplete_or_with_cached_tokens": 1,
+   "pairs_by_why": {
+    "decided": 98,
+    "orders_disagree": 2
+   }
+  }
+ },
+ "model_ids": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 516
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "claude-sonnet-5-5": {
+   "returned_ids": {
+    "claude-sonnet-5-5": 201
+   },
+   "october_id": "claude-sonnet-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 313
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "pairs": [
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00001",
+   "trained_words": 72,
+   "base_words": 83,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00002",
+   "trained_words": 468,
+   "base_words": 314,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00003",
+   "trained_words": 97,
+   "base_words": 156,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00004",
+   "trained_words": 159,
+   "base_words": 120,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00005",
+   "trained_words": 83,
+   "base_words": 98,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00006",
+   "trained_words": 172,
+   "base_words": 173,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00007",
+   "trained_words": 141,
+   "base_words": 141,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00008",
+   "trained_words": 138,
+   "base_words": 133,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00009",
+   "trained_words": 249,
+   "base_words": 316,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00010",
+   "trained_words": 156,
+   "base_words": 150,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00011",
+   "trained_words": 84,
+   "base_words": 112,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00012",
+   "trained_words": 285,
+   "base_words": 302,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00013",
+   "trained_words": 97,
+   "base_words": 100,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00014",
+   "trained_words": 76,
+   "base_words": 79,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00015",
+   "trained_words": 131,
+   "base_words": 141,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00016",
+   "trained_words": 491,
+   "base_words": 416,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00017",
+   "trained_words": 53,
+   "base_words": 101,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00018",
+   "trained_words": 0,
+   "base_words": 92,
+   "empty_trained": true,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00019",
+   "trained_words": 192,
+   "base_words": 249,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00020",
+   "trained_words": 118,
+   "base_words": 141,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00021",
+   "trained_words": 120,
+   "base_words": 111,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00022",
+   "trained_words": 234,
+   "base_words": 234,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00023",
+   "trained_words": 487,
+   "base_words": 389,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00024",
+   "trained_words": 105,
+   "base_words": 107,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00025",
+   "trained_words": 268,
+   "base_words": 204,
+   "empty_trained": false,
+   "opus_stored": "tie",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00026",
+   "trained_words": 62,
+   "base_words": 151,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00027",
+   "trained_words": 178,
+   "base_words": 174,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00028",
+   "trained_words": 68,
+   "base_words": 54,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "tie",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "tie_verdict",
+   "opus_fresh": "tie",
+   "opus_fresh_letters": [
+    "B",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "orders_disagree"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00029",
+   "trained_words": 167,
+   "base_words": 165,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00030",
+   "trained_words": 98,
+   "base_words": 112,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "tie",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "tie_verdict",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00031",
+   "trained_words": 164,
+   "base_words": 153,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00032",
+   "trained_words": 147,
+   "base_words": 152,
+   "empty_trained": false,
+   "opus_stored": "tie",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00033",
+   "trained_words": 85,
+   "base_words": 94,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00034",
+   "trained_words": 73,
+   "base_words": 68,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00035",
+   "trained_words": 80,
+   "base_words": 59,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00036",
+   "trained_words": 85,
+   "base_words": 111,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00037",
+   "trained_words": 648,
+   "base_words": 515,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00038",
+   "trained_words": 334,
+   "base_words": 388,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00039",
+   "trained_words": 135,
+   "base_words": 117,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00040",
+   "trained_words": 183,
+   "base_words": 173,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00041",
+   "trained_words": 157,
+   "base_words": 152,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00042",
+   "trained_words": 121,
+   "base_words": 160,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00043",
+   "trained_words": 257,
+   "base_words": 299,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00044",
+   "trained_words": 411,
+   "base_words": 223,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00045",
+   "trained_words": 124,
+   "base_words": 112,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00046",
+   "trained_words": 476,
+   "base_words": 279,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00047",
+   "trained_words": 111,
+   "base_words": 113,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00048",
+   "trained_words": 49,
+   "base_words": 71,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00049",
+   "trained_words": 214,
+   "base_words": 209,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L9 step 20",
+   "prompt_id": "validation-00050",
+   "trained_words": 235,
+   "base_words": 151,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00001",
+   "trained_words": 189,
+   "base_words": 192,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "tie"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "tie_verdict",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00002",
+   "trained_words": 184,
+   "base_words": 243,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00003",
+   "trained_words": 273,
+   "base_words": 277,
+   "empty_trained": false,
+   "opus_stored": "tie",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00004",
+   "trained_words": 154,
+   "base_words": 120,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00005",
+   "trained_words": 465,
+   "base_words": 367,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00006",
+   "trained_words": 144,
+   "base_words": 146,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00007",
+   "trained_words": 345,
+   "base_words": 184,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00008",
+   "trained_words": 641,
+   "base_words": 376,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00009",
+   "trained_words": 157,
+   "base_words": 157,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00010",
+   "trained_words": 217,
+   "base_words": 167,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00011",
+   "trained_words": 628,
+   "base_words": 270,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00012",
+   "trained_words": 316,
+   "base_words": 302,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00013",
+   "trained_words": 130,
+   "base_words": 139,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00014",
+   "trained_words": 74,
+   "base_words": 79,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00015",
+   "trained_words": 157,
+   "base_words": 147,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00016",
+   "trained_words": 346,
+   "base_words": 347,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "A",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00017",
+   "trained_words": 235,
+   "base_words": 197,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00018",
+   "trained_words": 153,
+   "base_words": 142,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00019",
+   "trained_words": 157,
+   "base_words": 107,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00020",
+   "trained_words": 482,
+   "base_words": 545,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00021",
+   "trained_words": 105,
+   "base_words": 111,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00022",
+   "trained_words": 202,
+   "base_words": 184,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00023",
+   "trained_words": 117,
+   "base_words": 119,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00024",
+   "trained_words": 113,
+   "base_words": 107,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00025",
+   "trained_words": 175,
+   "base_words": 175,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00026",
+   "trained_words": 453,
+   "base_words": 444,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00027",
+   "trained_words": 415,
+   "base_words": 359,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "tie",
+   "opus_fresh_letters": [
+    "B",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "orders_disagree"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00028",
+   "trained_words": 341,
+   "base_words": 256,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00029",
+   "trained_words": 504,
+   "base_words": 414,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00030",
+   "trained_words": 205,
+   "base_words": 200,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "tie",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "tie_verdict",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00031",
+   "trained_words": 321,
+   "base_words": 258,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00032",
+   "trained_words": 151,
+   "base_words": 152,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00033",
+   "trained_words": 581,
+   "base_words": 276,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00034",
+   "trained_words": 554,
+   "base_words": 399,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00035",
+   "trained_words": 455,
+   "base_words": 262,
+   "empty_trained": false,
+   "opus_stored": "tie",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00036",
+   "trained_words": 156,
+   "base_words": 152,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00037",
+   "trained_words": 366,
+   "base_words": 296,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00038",
+   "trained_words": 117,
+   "base_words": 118,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00039",
+   "trained_words": 135,
+   "base_words": 117,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00040",
+   "trained_words": 106,
+   "base_words": 109,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00041",
+   "trained_words": 116,
+   "base_words": 141,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00042",
+   "trained_words": 191,
+   "base_words": 181,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00043",
+   "trained_words": 186,
+   "base_words": 158,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "B",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00044",
+   "trained_words": 174,
+   "base_words": 162,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "tie",
+   "sonnet_letters": [
+    "A",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "orders_disagree",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00045",
+   "trained_words": 599,
+   "base_words": 325,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00046",
+   "trained_words": 92,
+   "base_words": 97,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00047",
+   "trained_words": 205,
+   "base_words": 194,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00048",
+   "trained_words": 319,
+   "base_words": 341,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00049",
+   "trained_words": 159,
+   "base_words": 145,
+   "empty_trained": false,
+   "opus_stored": "trained",
+   "sonnet": "trained",
+   "sonnet_letters": [
+    "A",
+    "B"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "trained",
+   "opus_fresh_letters": [
+    "A",
+    "B"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  },
+  {
+   "run": "L7 step 40",
+   "prompt_id": "validation-00050",
+   "trained_words": 118,
+   "base_words": 108,
+   "empty_trained": false,
+   "opus_stored": "base",
+   "sonnet": "base",
+   "sonnet_letters": [
+    "B",
+    "A"
+   ],
+   "sonnet_returned_models": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "sonnet_breakdown": "decided",
+   "opus_fresh": "base",
+   "opus_fresh_letters": [
+    "B",
+    "A"
+   ],
+   "opus_fresh_returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "opus_fresh_breakdown": "decided"
+  }
+ ],
+ "namespace": "58d20041bb881c34",
+ "spent_usd_this_run": 2.517,
+ "total_spent_usd_under_the_cap": 7.2059,
+ "cache_total_usd": 7.2059
+}

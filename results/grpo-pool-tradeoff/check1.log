@@ -1,0 +1,94 @@
+projected cost before any paid call:
+{
+ "frozen_sha256": {
+  "pairs.json": "ce336482604b3ae9b913fa4f7b4ee015c58eb4b4bc4ea0773520921a31eb9494",
+  "primary-pairs.json": "54fde46cc99c97e10bb3bd0bdc99943cb3aee378d7733359f011e3becab5a3c2",
+  "PLAN.md": "569f9de93024cf82d95758a7833149fca66f47fc9a72ece635a0576c2f352c53"
+ },
+ "canonical_pairs": 156,
+ "claude-opus-5-5": {
+  "calls": 312,
+  "usd_from_token_estimate": 1.5,
+  "usd_from_observed_per_call_cost": 3.32
+ },
+ "gpt-5.5": {
+  "calls": 312,
+  "usd_from_token_estimate": 1.16,
+  "usd_from_observed_per_call_cost": 1.81
+ }
+}
+already spent or at risk under the $15.00 cap: $0.0000
+smoke claude-opus-5-5: ok, returned id 'claude-opus-5-5', spent $0.001188
+smoke gpt-5.5: ok, returned id 'gpt-5.5-2026-04-23', spent $0.001658
+{
+ "set_sizes": {
+  "primary": 70,
+  "primary_high_passes_distilbert": 60,
+  "primary_high_fails_distilbert": 10,
+  "secondary_z": 36,
+  "secondary_distilbert": 41,
+  "secondary_z_flat": 51
+ },
+ "primary_decision_rule": {
+  "claude-opus-5-5": {
+   "win_rate": 0.3175,
+   "wilson95": [
+    0.2159,
+    0.44
+   ],
+   "decided": 63,
+   "label": "penalty"
+  },
+  "gpt-5.5": {
+   "win_rate": 0.3333,
+   "wilson95": [
+    0.2295,
+    0.4563
+   ],
+   "decided": 63,
+   "label": "penalty"
+  },
+  "combined": "penalty"
+ },
+ "audit": {
+  "claude-opus-5-5": {
+   "calls_paid_this_run": 314,
+   "calls_incomplete_or_with_cached_tokens": 2,
+   "replies_with_prose_after_the_letter": 10,
+   "pairs_by_why": {
+    "decided": 142,
+    "orders_disagree": 13,
+    "missing_letter": 1
+   }
+  },
+  "gpt-5.5": {
+   "calls_paid_this_run": 313,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "replies_with_prose_after_the_letter": 0,
+   "pairs_by_why": {
+    "decided": 141,
+    "orders_disagree": 15
+   }
+  }
+ },
+ "model_ids": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 314
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 313
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "spent_usd_this_run": 4.6889,
+ "total_spent_usd_under_the_cap": 4.6889,
+ "cache_total_usd": 4.6889
+}
+EXIT=0

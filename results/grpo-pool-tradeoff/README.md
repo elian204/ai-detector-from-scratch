@@ -1,9 +1,85 @@
 # Pool trade-off check
 
-No training. Two checks were asked for. The scoring, the pair building, the plan and the freeze are done. **No judge has been called**, because this environment has no Anthropic or OpenAI key (no key variable, no env file; the earlier keys were read from a local file that was deleted after use). Nothing in the judged tables exists yet, and none of it is guessed. The current plan is in the Stage 1 section below and in `PLAN.md`; the sections before it describe the first, literal pass.
+No training. Two checks were asked for. The scoring, the pair building, the plan and the freeze were done first; the judges then ran exactly as frozen, and the results are in the section below. The sections after the results describe, in order, the first literal scoring pass (written before any key existed), and the Stage 1 plan that was frozen before the run.
 
 1. Is the quality/detector trade-off already present in base samples? For each prompt, the highest-z and lowest-z answers of the 8 base-pool answers, within ±20% in word count, judged by `claude-opus-5-5` and `gpt-5.5`, both orders, agreeing verdicts only.
 2. Score the L9 step-20 and L7 step-40 evaluation pairs with the Sonnet JSON reward judge, both orders, and report Sonnet against Opus pair by pair.
+
+## Results, run on 2026-12-16 as frozen
+
+The judges ran exactly as `PLAN.md` froze them, after `ADDENDUM.md` was committed. **Cost: $7.21 of the $15 cap, 1,030 paid calls** (Opus $5.18, `gpt-5.5` $1.54, Sonnet $0.48, smoke calls included). Every response returned the October model id: `claude-opus-5-5` (516 responses), `gpt-5.5-2026-04-23` (313), `claude-sonnet-5-5` (201); nothing is flagged. Every call settled on the ledger, with no releases and none left at a reservation. The verdicts are in `check1-verdicts.json` and `item2-sonnet-vs-opus.json`, the split report in `addendum-splits-report.json`, and the run logs in `check1.log` and `item2.log`. Percentages below are computed from the counts, with unrounded Wilson 95% intervals.
+
+### Check 1, primary set: the decision rule
+
+High-side wins / losses / ties, then the win rate of the high answer (the one the Qwen3 detector rates as human) among decided pairs, with a Wilson 95% interval.
+
+| judge | wins / losses / ties | decided | win rate | rule |
+| --- | --- | ---: | --- | --- |
+| `claude-opus-5-5` | 20 / 43 / 7 | 63 | 31.7% [21.6%, 44.0%] | **penalty** |
+| `gpt-5.5` | 21 / 42 / 7 | 63 | 33.3% [22.9%, 45.6%] | **penalty** |
+
+Both judges are at or below 35% with an upper bound under 50%, so the pre-registered rule gives **penalty** for each, and **penalty** combined. Stage 2 is not triggered. Among decided pairs both judges prefer the non-passing answer about twice as often, at almost the same length.
+
+### Length control
+
+Wins / losses / ties, win rate, split by whether the high answer is the longer or the shorter of the pair.
+
+| judge | high answer longer (43 pairs) | high answer shorter (26 pairs) | mean word difference, high minus low |
+| --- | --- | --- | ---: |
+| `claude-opus-5-5` | 12 / 26 / 5, 31.6% [19.1%, 47.5%] | 7 / 17 / 2, 29.2% [14.9%, 49.2%] | 2.06 |
+| `gpt-5.5` | 14 / 25 / 4, 35.9% [22.7%, 51.6%] | 6 / 17 / 3, 26.1% [12.5%, 46.5%] | 2.06 |
+
+The penalty shows in both halves, and the mean word gap is about 2 words, so it is not a length effect.
+
+### Other rows (descriptive; none feeds the decision rule)
+
+| set | `claude-opus-5-5` | `gpt-5.5` |
+| --- | --- | --- |
+| primary, high also passes DistilBERT | 60 pairs: 18 / 35 / 7, 34.0% [22.7%, 47.4%] | 60 pairs: 19 / 35 / 6, 35.2% [23.8%, 48.5%] |
+| primary, high fails DistilBERT (10 pairs, descriptive only) | 10 pairs: 2 / 8 / 0, 20.0% [5.7%, 51.0%] | 10 pairs: 2 / 7 / 1, 22.2% [6.3%, 54.7%] |
+| primary, strict reading of the letters | 70 pairs: 18 / 42 / 10, 30.0% [19.9%, 42.5%] | 70 pairs: 21 / 42 / 7, 33.3% [22.9%, 45.6%] |
+| secondary, highest vs lowest raw z | 36 pairs: 12 / 22 / 2, 35.3% [21.5%, 52.1%] | 36 pairs: 11 / 20 / 5, 35.5% [21.1%, 53.1%] |
+| secondary, highest vs lowest DistilBERT | 41 pairs: 8 / 29 / 4, 21.6% [11.4%, 37.2%] | 41 pairs: 9 / 28 / 4, 24.3% [13.4%, 40.1%] |
+| secondary, highest vs lowest flattened z | 51 pairs: 20 / 27 / 4, 42.6% [29.5%, 56.7%] | 51 pairs: 17 / 32 / 2, 34.7% [22.9%, 48.7%] |
+| addendum: no markdown bold (56 pairs) | 56 pairs: 17 / 34 / 5, 33.3% [22.0%, 47.0%] | 56 pairs: 16 / 34 / 6, 32.0% [20.8%, 45.8%] |
+| addendum: clean contrast (47 pairs) | 47 pairs: 15 / 29 / 3, 34.1% [21.9%, 48.9%] | 47 pairs: 15 / 28 / 4, 34.9% [22.4%, 49.8%] |
+
+The DistilBERT-failing subgroup has 10 pairs and cannot carry a conclusion. The two addendum splits, no markdown bold and clean contrast, give the same picture as the whole primary set, and they overlap in 33 of their pairs, so they are not independent checks. Highest against lowest DistilBERT shows an even lower win rate than raw z.
+
+### Audit
+
+Pairs that did not count as decided, per judge, out of 156: `claude-opus-5-5` 13 orders disagreed and 1 had no letter; `gpt-5.5` 15 orders disagreed and 0 had no letter. Three Opus calls hit the 1,024-token output cap (`max_tokens`) and so counted as no letter: two in check 1 (one prompt, whose retry also hit the cap, which is the single Opus pair with no letter) and one in item 2 (its retry finished). No call used cached tokens. 10 Opus replies had prose after the letter; the strict reading of the letters moves Opus from 31.7% to 30.0% and leaves `gpt-5.5` unchanged.
+
+### Item 2, headline: both runs pooled, empty L9 answer excluded (99 pairs)
+
+Trained wins / base wins / ties, decided pairs, trained-win rate with a Wilson 95% interval.
+
+| judge | trained / base / tie | decided | trained-win rate |
+| --- | --- | ---: | --- |
+| Sonnet (reward judge, JSON) | 23 / 64 / 12 | 87 | 26.4% [18.3%, 36.6%] |
+| Opus, fresh run | 29 / 68 / 2 | 97 | 29.9% [21.7%, 39.6%] |
+| Opus, stored from October | 26 / 69 / 4 | 95 | 27.4% [19.4%, 37.1%] |
+
+Agreement, second (three outcomes: trained, base, tie). Stored Opus gives 69 base wins in 99 pairs, so always saying "base" would agree on 69.7%.
+
+| pair of judges | same outcome | Cohen's kappa |
+| --- | --- | ---: |
+| Sonnet vs stored Opus | 84 of 99 (84.8%) | 0.69 |
+| Sonnet vs fresh Opus | 85 of 99 (85.9%) | 0.71 |
+| fresh Opus vs stored Opus (the noise ceiling) | 92 of 99 (92.9%) | 0.84 |
+
+Per run, trained-win rate and agreement:
+
+| run | Sonnet | fresh Opus | stored Opus | Sonnet vs fresh Opus | fresh vs stored Opus |
+| --- | --- | --- | --- | --- | --- |
+| L9 step 20 (49 pairs, empty excluded) | 27.3% | 29.2% | 27.7% | 91.8%, kappa 0.83 | 93.9%, kappa 0.86 |
+| L7 step 40 (50 pairs) | 25.6% | 30.6% | 27.1% | 80.0%, kappa 0.60 | 92.0%, kappa 0.82 |
+
+With the empty L9 answer included (100 pairs) the numbers barely move (Sonnet 26.1%, fresh Opus 29.6%, stored Opus 27.1%). Sonnet gives 12 ties against 2 for fresh Opus, which is most of the gap in decided pairs.
+
+### What this does and does not show
+
+On these base-pool pairs, answers the Qwen3 detector rates as human are judged worse than similar-length answers it rates as AI, by two judges from different labs, and the result holds under the length split, the strict parser, the no-bold split, and the clean-contrast split. The prompt layout and request shapes are reconstructions, both judges are LLM judges, and both-order agreement removes slot preference but not a consistent preference for style or formatting. The result says the detector's "human" score and these judges' quality preference point in opposite directions in the base pool; it does not say why. For item 2, Sonnet's trained-win rate (26.4%) sits next to Opus's (29.9% fresh, 27.4% stored), and Sonnet agrees with Opus less well than Opus agrees with itself (85.9% and kappa 0.71 against 92.9% and 0.84), so part of Sonnet's disagreement is more than repeatability noise.
 
 ## What is in this folder
 
@@ -14,6 +90,9 @@ No training. Two checks were asked for. The scoring, the pair building, the plan
 | `primary-pairs.json` | the 70 primary pairs, with answer texts and the DistilBERT mark |
 | `stage1-summary.json` | joint pass counts, word-count quartiles, primary-set statistics |
 | `PLAN.md`, `freeze.json` | the plan, and the hashes that freeze it |
+| `ADDENDUM.md`, `addendum-splits.json` | two descriptive splits of the primary set, declared before any paid call (outside the freeze) |
+| `check1-verdicts.json`, `item2-sonnet-vs-opus.json`, `addendum-splits-report.json` | the verdicts and reports |
+| `check1.log`, `item2.log` | run logs (no keys) |
 | `summary.json` | validation, pair counts, length statistics, sigmoid(z) > 0.5 counts, pair digest |
 | code | `scripts/21_pool-tradeoff/` (`score_pools.py`, `stage1_prepare.py`, `freeze_plan.py`, `judge_pairs.py`); tests in `tests/test_pool_tradeoff.py` (128 pass) |
 
@@ -74,7 +153,7 @@ Both evaluation files hold 50 pairs with Opus's outcome per pair. The counts are
 
 ## Stage 1 and item 2: free analyses, the plan, and the freeze
 
-Status: **scored, planned, frozen, hashed. No judge has run, because the key file is not in place yet.** Spent: **$0**.
+Status when this was written: **scored, planned, frozen, hashed, before any judge ran.** The results are in the section at the top of this file.
 
 ### (a) Joint pass counts, no judge
 

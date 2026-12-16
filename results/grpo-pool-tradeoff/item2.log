@@ -1,0 +1,522 @@
+projected cost before any paid call:
+{
+ "claude-sonnet-5-5": {
+  "pairs": 100,
+  "calls": 200,
+  "usd_from_token_estimate": 0.29,
+  "usd_from_observed_per_call_cost": 0.44
+ },
+ "claude-opus-5-5": {
+  "pairs": 100,
+  "calls": 200,
+  "usd_from_token_estimate": 1.02,
+  "usd_from_observed_per_call_cost": 2.13
+ }
+}
+already spent or at risk under the $15.00 cap: $4.6889
+smoke claude-sonnet-5-5: ok, returned id 'claude-sonnet-5-5', spent $0.000704
+smoke claude-opus-5-5: ok, returned id 'claude-opus-5-5', spent $0.001468
+{
+ "summary": {
+  "L9 step 20|primary_without_empty_trained_answer": {
+   "pairs": 49,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 12,
+     "base_wins": 32,
+     "ties": 5,
+     "decided": 44,
+     "trained_win_rate": 0.2727,
+     "wilson95": [
+      0.1635,
+      0.4185
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 14,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 48,
+     "trained_win_rate": 0.2917,
+     "wilson95": [
+      0.1824,
+      0.4318
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 34,
+     "ties": 2,
+     "decided": 47,
+     "trained_win_rate": 0.2766,
+     "wilson95": [
+      0.1694,
+      0.4176
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 49,
+     "agreement": 0.8571,
+     "cohens_kappa_3_class": 0.701
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 45,
+     "pairs": 49,
+     "agreement": 0.9184,
+     "cohens_kappa_3_class": 0.8281
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 49,
+     "agreement": 0.9388,
+     "cohens_kappa_3_class": 0.8615
+    }
+   },
+   "always_base_agrees_with_stored_opus": 34,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/tie": 2,
+    "trained/trained": 11
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L9 step 20|with_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 12,
+     "base_wins": 33,
+     "ties": 5,
+     "decided": 45,
+     "trained_win_rate": 0.2667,
+     "wilson95": [
+      0.1596,
+      0.4104
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 14,
+     "base_wins": 35,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.2857,
+     "wilson95": [
+      0.1785,
+      0.4241
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 43,
+     "pairs": 50,
+     "agreement": 0.86,
+     "cohens_kappa_3_class": 0.7031
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8294
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 47,
+     "pairs": 50,
+     "agreement": 0.94,
+     "cohens_kappa_3_class": 0.8625
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 32,
+    "base/tie": 3,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/tie": 2,
+    "trained/trained": 11
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 34,
+    "base/tie": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L7 step 40|primary_without_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 11,
+     "base_wins": 32,
+     "ties": 7,
+     "decided": 43,
+     "trained_win_rate": 0.2558,
+     "wilson95": [
+      0.1493,
+      0.4024
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 15,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.3061,
+     "wilson95": [
+      0.1952,
+      0.4453
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 50,
+     "agreement": 0.84,
+     "cohens_kappa_3_class": 0.6729
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 40,
+     "pairs": 50,
+     "agreement": 0.8,
+     "cohens_kappa_3_class": 0.5968
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8203
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/tie": 1,
+    "trained/tie": 3,
+    "trained/trained": 10
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "L7 step 40|with_empty_trained_answer": {
+   "pairs": 50,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 11,
+     "base_wins": 32,
+     "ties": 7,
+     "decided": 43,
+     "trained_win_rate": 0.2558,
+     "wilson95": [
+      0.1493,
+      0.4024
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 15,
+     "base_wins": 34,
+     "ties": 1,
+     "decided": 49,
+     "trained_win_rate": 0.3061,
+     "wilson95": [
+      0.1952,
+      0.4453
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 13,
+     "base_wins": 35,
+     "ties": 2,
+     "decided": 48,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.1657,
+      0.41
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 42,
+     "pairs": 50,
+     "agreement": 0.84,
+     "cohens_kappa_3_class": 0.6729
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 40,
+     "pairs": 50,
+     "agreement": 0.8,
+     "cohens_kappa_3_class": 0.5968
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 46,
+     "pairs": 50,
+     "agreement": 0.92,
+     "cohens_kappa_3_class": 0.8203
+    }
+   },
+   "always_base_agrees_with_stored_opus": 35,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 31,
+    "base/tie": 3,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/tie": 1,
+    "trained/tie": 3,
+    "trained/trained": 10
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 33,
+    "base/tie": 1,
+    "base/trained": 1,
+    "tie/base": 1,
+    "tie/trained": 1,
+    "trained/trained": 13
+   }
+  },
+  "both runs|primary_without_empty_trained_answer": {
+   "pairs": 99,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 23,
+     "base_wins": 64,
+     "ties": 12,
+     "decided": 87,
+     "trained_win_rate": 0.2644,
+     "wilson95": [
+      0.1831,
+      0.3656
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 29,
+     "base_wins": 68,
+     "ties": 2,
+     "decided": 97,
+     "trained_win_rate": 0.299,
+     "wilson95": [
+      0.2169,
+      0.3963
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 26,
+     "base_wins": 69,
+     "ties": 4,
+     "decided": 95,
+     "trained_win_rate": 0.2737,
+     "wilson95": [
+      0.1941,
+      0.3708
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 84,
+     "pairs": 99,
+     "agreement": 0.8485,
+     "cohens_kappa_3_class": 0.6866
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 85,
+     "pairs": 99,
+     "agreement": 0.8586,
+     "cohens_kappa_3_class": 0.7087
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 92,
+     "pairs": 99,
+     "agreement": 0.9293,
+     "cohens_kappa_3_class": 0.8406
+    }
+   },
+   "always_base_agrees_with_stored_opus": 69,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 62,
+    "base/tie": 6,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/tie": 1,
+    "tie/trained": 1,
+    "trained/tie": 5,
+    "trained/trained": 21
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 66,
+    "base/tie": 2,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/trained": 2,
+    "trained/trained": 26
+   }
+  },
+  "both runs|with_empty_trained_answer": {
+   "pairs": 100,
+   "trained_win_rate": {
+    "sonnet": {
+     "trained_wins": 23,
+     "base_wins": 65,
+     "ties": 12,
+     "decided": 88,
+     "trained_win_rate": 0.2614,
+     "wilson95": [
+      0.1809,
+      0.3618
+     ]
+    },
+    "opus_fresh": {
+     "trained_wins": 29,
+     "base_wins": 69,
+     "ties": 2,
+     "decided": 98,
+     "trained_win_rate": 0.2959,
+     "wilson95": [
+      0.2146,
+      0.3926
+     ]
+    },
+    "opus_stored": {
+     "trained_wins": 26,
+     "base_wins": 70,
+     "ties": 4,
+     "decided": 96,
+     "trained_win_rate": 0.2708,
+     "wilson95": [
+      0.192,
+      0.3673
+     ]
+    }
+   },
+   "agreement": {
+    "sonnet_vs_opus_stored": {
+     "same_outcome": 85,
+     "pairs": 100,
+     "agreement": 0.85,
+     "cohens_kappa_3_class": 0.6878
+    },
+    "sonnet_vs_opus_fresh": {
+     "same_outcome": 86,
+     "pairs": 100,
+     "agreement": 0.86,
+     "cohens_kappa_3_class": 0.7098
+    },
+    "opus_fresh_vs_opus_stored_NOISE_CEILING": {
+     "same_outcome": 93,
+     "pairs": 100,
+     "agreement": 0.93,
+     "cohens_kappa_3_class": 0.8412
+    }
+   },
+   "always_base_agrees_with_stored_opus": 70,
+   "crosstab_stored_opus_over_sonnet": {
+    "base/base": 63,
+    "base/tie": 6,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/tie": 1,
+    "tie/trained": 1,
+    "trained/tie": 5,
+    "trained/trained": 21
+   },
+   "crosstab_stored_opus_over_fresh_opus": {
+    "base/base": 67,
+    "base/tie": 2,
+    "base/trained": 1,
+    "tie/base": 2,
+    "tie/trained": 2,
+    "trained/trained": 26
+   }
+  }
+ },
+ "audit": {
+  "claude-sonnet-5-5": {
+   "calls_paid_this_run": 201,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "pairs_by_why": {
+    "decided": 88,
+    "orders_disagree": 8,
+    "tie_verdict": 4
+   }
+  },
+  "claude-opus-5-5": {
+   "calls_paid_this_run": 202,
+   "calls_incomplete_or_with_cached_tokens": 1,
+   "pairs_by_why": {
+    "decided": 98,
+    "orders_disagree": 2
+   }
+  }
+ },
+ "model_ids": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 516
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "claude-sonnet-5-5": {
+   "returned_ids": {
+    "claude-sonnet-5-5": 201
+   },
+   "october_id": "claude-sonnet-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 313
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "spent_usd_this_run": 2.517,
+ "total_spent_usd_under_the_cap": 7.2059,
+ "cache_total_usd": 7.2059
+}
+EXIT=0

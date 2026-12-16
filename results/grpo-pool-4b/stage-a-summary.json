@@ -1,0 +1,441 @@
+{
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": {
+  "answers": 1440,
+  "empty_answers": 68,
+  "hit_700_token_cap": 13,
+  "words": {
+   "n": 1372,
+   "q1": 156.75,
+   "median": 181.0,
+   "q3": 213.0
+  },
+  "mean_words": 192.3,
+  "within_20pct_of_200_words": 792,
+  "share_within_20pct_of_200_words": 0.5773
+ },
+ "pool_0.6b": {
+  "answers": 1440,
+  "empty_answers": 0,
+  "hit_700_token_cap": 9,
+  "words": {
+   "n": 1440,
+   "q1": 117.0,
+   "median": 167.0,
+   "q3": 269.0
+  },
+  "mean_words": 198.8,
+  "within_20pct_of_200_words": 313,
+  "share_within_20pct_of_200_words": 0.2174
+ },
+ "pass_counts": {
+  "z": {
+   "answers_passing": 188,
+   "answers": 1372,
+   "share_of_answers": 0.137,
+   "prompts_with_at_least_one": 100,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 80,
+    "1": 53,
+    "2": 21,
+    "3": 18,
+    "4": 4,
+    "5": 1,
+    "6": 3,
+    "7": 0,
+    "8": 0
+   },
+   "answers_generated": 1440,
+   "share_of_generated": 0.1306,
+   "prompts_in_pool": 180
+  },
+  "z_flat": {
+   "answers_passing": 303,
+   "answers": 1372,
+   "share_of_answers": 0.2208,
+   "prompts_with_at_least_one": 126,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 54,
+    "1": 40,
+    "2": 35,
+    "3": 28,
+    "4": 15,
+    "5": 2,
+    "6": 4,
+    "7": 1,
+    "8": 1
+   },
+   "answers_generated": 1440,
+   "share_of_generated": 0.2104,
+   "prompts_in_pool": 180
+  },
+  "distilbert": {
+   "answers_passing": 311,
+   "answers": 1372,
+   "share_of_answers": 0.2267,
+   "prompts_with_at_least_one": 126,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 54,
+    "1": 39,
+    "2": 33,
+    "3": 26,
+    "4": 17,
+    "5": 8,
+    "6": 1,
+    "7": 2,
+    "8": 0
+   },
+   "answers_generated": 1440,
+   "share_of_generated": 0.216,
+   "prompts_in_pool": 180
+  },
+  "joint_z_and_distilbert": {
+   "answers_passing": 155,
+   "answers": 1372,
+   "share_of_answers": 0.113,
+   "prompts_with_at_least_one": 84,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 96,
+    "1": 44,
+    "2": 20,
+    "3": 14,
+    "4": 3,
+    "5": 1,
+    "6": 2,
+    "7": 0,
+    "8": 0
+   },
+   "answers_generated": 1440,
+   "share_of_generated": 0.1076,
+   "prompts_in_pool": 180
+  },
+  "joint_z_flat_and_distilbert": {
+   "answers_passing": 236,
+   "answers": 1372,
+   "share_of_answers": 0.172,
+   "prompts_with_at_least_one": 110,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 70,
+    "1": 43,
+    "2": 32,
+    "3": 21,
+    "4": 8,
+    "5": 4,
+    "6": 0,
+    "7": 2,
+    "8": 0
+   },
+   "answers_generated": 1440,
+   "share_of_generated": 0.1639,
+   "prompts_in_pool": 180
+  }
+ },
+ "word_counts_passing_vs_failing": {
+  "z": {
+   "passing": {
+    "n": 188,
+    "q1": 141.0,
+    "median": 172.0,
+    "q3": 233.25
+   },
+   "failing": {
+    "n": 1184,
+    "q1": 158.0,
+    "median": 181.0,
+    "q3": 211.0
+   }
+  },
+  "z_flat": {
+   "passing": {
+    "n": 303,
+    "q1": 154.5,
+    "median": 198.0,
+    "q3": 241.0
+   },
+   "failing": {
+    "n": 1069,
+    "q1": 157.0,
+    "median": 179.0,
+    "q3": 207.0
+   }
+  },
+  "distilbert": {
+   "passing": {
+    "n": 311,
+    "q1": 152.0,
+    "median": 187.0,
+    "q3": 232.0
+   },
+   "failing": {
+    "n": 1061,
+    "q1": 158.0,
+    "median": 180.0,
+    "q3": 209.0
+   }
+  },
+  "joint_z_and_distilbert": {
+   "passing": {
+    "n": 155,
+    "q1": 140.5,
+    "median": 180.0,
+    "q3": 241.0
+   },
+   "failing": {
+    "n": 1217,
+    "q1": 158.0,
+    "median": 181.0,
+    "q3": 211.0
+   }
+  },
+  "joint_z_flat_and_distilbert": {
+   "passing": {
+    "n": 236,
+    "q1": 154.0,
+    "median": 200.5,
+    "q3": 242.25
+   },
+   "failing": {
+    "n": 1136,
+    "q1": 157.0,
+    "median": 179.0,
+    "q3": 208.0
+   }
+  }
+ },
+ "primary": {
+  "prompts_with_a_passing_answer": 100,
+  "pairs": 59,
+  "skipped": {
+   "no non-passing answer within 20% of the high answer's word count": 41,
+   "no passing answer": 80
+  },
+  "high_also_passes_distilbert": 46,
+  "high_is_longer": 34,
+  "high_is_shorter": 22,
+  "median_abs_word_difference": 10
+ },
+ "why_prompts_are_skipped": {
+  "prompts_with_a_passing_highest_answer": 100,
+  "paired": {
+   "prompts": 59,
+   "high_answer_median_words": 172,
+   "high_answer_median_ratio_to_its_prompts_median": 0.98
+  },
+  "skipped_no_partner_within_20pct": {
+   "prompts": 41,
+   "high_answer_median_words": 258,
+   "high_answer_median_ratio_to_its_prompts_median": 1.49
+  },
+  "share_of_highest_z_answers_outside_160_240_words": 0.7
+ },
+ "literal_extremes_for_reference": {
+  "z": {
+   "prompts": 180,
+   "pairs": 61,
+   "skipped_length_gt_1.2": 119,
+   "skipped_all_equal": 0,
+   "retained_with_tied_extreme": 1,
+   "retained_with_extreme_within_margin": 38
+  },
+  "distilbert": {
+   "prompts": 180,
+   "pairs": 54,
+   "skipped_length_gt_1.2": 126,
+   "skipped_all_equal": 0,
+   "retained_with_tied_extreme": 3,
+   "retained_with_extreme_within_margin": 0
+  },
+  "z_flat": {
+   "prompts": 180,
+   "pairs": 70,
+   "skipped_length_gt_1.2": 110,
+   "skipped_all_equal": 0,
+   "retained_with_tied_extreme": 1,
+   "retained_with_extreme_within_margin": 29
+  }
+ },
+ "primary_0.6b_for_comparison": {
+  "prompts_with_a_passing_answer": 91,
+  "pairs": 70,
+  "skipped": {
+   "no passing answer": 89,
+   "no non-passing answer within 20% of the high answer's word count": 21
+  },
+  "high_also_passes_distilbert": 60,
+  "high_also_passes_z_flat": 70,
+  "high_is_longer": 43,
+  "high_is_shorter": 26,
+  "median_abs_word_difference": 11.0,
+  "overlap_with_secondary_103": 17,
+  "primary_pairs_sha256": "54fde46cc99c97e10bb3bd0bdc99943cb3aee378d7733359f011e3becab5a3c2"
+ },
+ "pass_counts_0.6b": {
+  "z": {
+   "answers_passing": 174,
+   "answers": 1440,
+   "share_of_answers": 0.1208,
+   "prompts_with_at_least_one": 91,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 89,
+    "1": 44,
+    "2": 31,
+    "3": 7,
+    "4": 2,
+    "5": 3,
+    "6": 4,
+    "7": 0,
+    "8": 0
+   }
+  },
+  "z_flat": {
+   "answers_passing": 272,
+   "answers": 1440,
+   "share_of_answers": 0.1889,
+   "prompts_with_at_least_one": 113,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 67,
+    "1": 40,
+    "2": 33,
+    "3": 18,
+    "4": 11,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   }
+  },
+  "distilbert": {
+   "answers_passing": 292,
+   "answers": 1440,
+   "share_of_answers": 0.2028,
+   "prompts_with_at_least_one": 129,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 51,
+    "1": 54,
+    "2": 32,
+    "3": 19,
+    "4": 9,
+    "5": 10,
+    "6": 4,
+    "7": 1,
+    "8": 0
+   }
+  },
+  "joint_z_and_distilbert": {
+   "answers_passing": 136,
+   "answers": 1440,
+   "share_of_answers": 0.0944,
+   "prompts_with_at_least_one": 84,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 96,
+    "1": 49,
+    "2": 24,
+    "3": 7,
+    "4": 2,
+    "5": 2,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   }
+  },
+  "joint_z_flat_and_distilbert": {
+   "answers_passing": 198,
+   "answers": 1440,
+   "share_of_answers": 0.1375,
+   "prompts_with_at_least_one": 100,
+   "prompts": 180,
+   "histogram_prompts_by_count": {
+    "0": 80,
+    "1": 47,
+    "2": 25,
+    "3": 18,
+    "4": 5,
+    "5": 3,
+    "6": 2,
+    "7": 0,
+    "8": 0
+   }
+  }
+ },
+ "word_counts_0.6b": {
+  "z": {
+   "passing": {
+    "n": 174,
+    "q1": 116.0,
+    "median": 145.0,
+    "q3": 182.75
+   },
+   "failing": {
+    "n": 1266,
+    "q1": 118.0,
+    "median": 174.5,
+    "q3": 279.0
+   }
+  },
+  "z_flat": {
+   "passing": {
+    "n": 272,
+    "q1": 133.0,
+    "median": 181.5,
+    "q3": 264.25
+   },
+   "failing": {
+    "n": 1168,
+    "q1": 114.75,
+    "median": 162.0,
+    "q3": 270.0
+   }
+  },
+  "distilbert": {
+   "passing": {
+    "n": 292,
+    "q1": 121.0,
+    "median": 167.0,
+    "q3": 228.0
+   },
+   "failing": {
+    "n": 1148,
+    "q1": 117.0,
+    "median": 167.0,
+    "q3": 279.0
+   }
+  },
+  "joint_z_and_distilbert": {
+   "passing": {
+    "n": 136,
+    "q1": 120.75,
+    "median": 151.5,
+    "q3": 189.75
+   },
+   "failing": {
+    "n": 1304,
+    "q1": 117.0,
+    "median": 169.5,
+    "q3": 276.25
+   }
+  },
+  "joint_z_flat_and_distilbert": {
+   "passing": {
+    "n": 198,
+    "q1": 133.0,
+    "median": 181.0,
+    "q3": 256.0
+   },
+   "failing": {
+    "n": 1242,
+    "q1": 116.0,
+    "median": 164.0,
+    "q3": 274.75
+   }
+  }
+ }
+}

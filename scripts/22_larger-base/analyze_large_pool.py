@@ -175,6 +175,45 @@ def pass_counts_with_both_denominators(rows, by_prompt):
     return counts
 
 
+def skip_diagnosis(by_prompt):
+    """Why prompts with a passing answer end up without a primary pair.
+
+    For each prompt whose highest-z answer passes, is there a non-passing, non-empty
+    answer within 20% of the high answer's word count (the frozen band)? Compares the
+    high answer's length, in words and relative to its own prompt's median, for the
+    prompts that get a pair and those that do not.
+    """
+    paired, skipped = [], []
+    for rows in by_prompt.values():
+        high = max(rows, key=lambda r: (r["z"], r["pool_index"]))
+        if not high["z"] > 0:
+            continue
+        partners = [
+            r for r in rows
+            if r["z"] <= 0 and r["words"] > 0 and 5 * abs(r["words"] - high["words"]) <= high["words"]
+        ]
+        median_words = statistics.median(r["words"] for r in rows)
+        (paired if partners else skipped).append((high["words"], high["words"] / median_words))
+
+    def describe(group):
+        if not group:
+            return {"prompts": 0}
+        return {
+            "prompts": len(group),
+            "high_answer_median_words": statistics.median(w for w, _ in group),
+            "high_answer_median_ratio_to_its_prompts_median": round(statistics.median(r for _, r in group), 2),
+        }
+
+    high_words = [w for w, _ in paired + skipped]
+    return {
+        "prompts_with_a_passing_highest_answer": len(high_words),
+        "paired": describe(paired),
+        "skipped_no_partner_within_20pct": describe(skipped),
+        "share_of_highest_z_answers_outside_160_240_words": round(sum(1 for w in high_words if not 160 <= w <= 240) / len(high_words), 2)
+        if high_words else None,
+    }
+
+
 def report(scored_path):
     rows = read_jsonl(scored_path)
     by_prompt = by_prompt_non_empty(rows)
@@ -206,6 +245,7 @@ def report(scored_path):
             "high_is_shorter": sum(p["scores"]["high"]["words"] < p["scores"]["low"]["words"] for p in pairs),
             "median_abs_word_difference": statistics.median(diffs) if diffs else None,
         },
+        "why_prompts_are_skipped": skip_diagnosis(by_prompt),
         "literal_extremes_for_reference": {k: v for k, v in literal_summary.items() if k != "margin_for_z_and_z_flat"},
         "primary_0.6b_for_comparison": old_summary["primary"],
         "pass_counts_0.6b": old_summary["pass_counts"],
@@ -235,6 +275,11 @@ def print_comparison(s):
         print(f"  {k:30s} 4B pass {f(a['passing'])} fail {f(a['failing'])}   |   0.6B pass {f(b['passing'])} fail {f(b['failing'])}")
     p, o = s["primary"], s["primary_0.6b_for_comparison"]
     print(f"primary pairs, same frozen rule: 4B {p['pairs']} (of {p['prompts_with_a_passing_answer']} prompts with a passing answer) vs 0.6B {o['pairs']} (of {o['prompts_with_a_passing_answer']})")
+    d = s["why_prompts_are_skipped"]
+    print(f"  prompts skipped for no partner: high answer median words {d['skipped_no_partner_within_20pct']['high_answer_median_words']} "
+          f"(ratio to its prompt's median {d['skipped_no_partner_within_20pct']['high_answer_median_ratio_to_its_prompts_median']}) vs "
+          f"{d['paired']['high_answer_median_words']} ({d['paired']['high_answer_median_ratio_to_its_prompts_median']}) for paired prompts; "
+          f"{100*d['share_of_highest_z_answers_outside_160_240_words']:.0f}% of highest-z answers fall outside 160-240 words")
     print(f"  skipped {p['skipped']} | high also passes DistilBERT {p['high_also_passes_distilbert']} | longer/shorter {p['high_is_longer']}/{p['high_is_shorter']} | median |word diff| {p['median_abs_word_difference']}")
 
 

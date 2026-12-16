@@ -1,0 +1,27 @@
+{
+ "answers_checked": 150,
+ "z_definition": "logit[0]",
+ "best_fitting_candidate": "logit[0]",
+ "z_candidates": {
+  "logit[0]": {
+   "max": 0.1171875,
+   "mean": 0.013229166666666667
+  },
+  "logit[0]-logit[1]": {
+   "max": 9.3125,
+   "mean": 6.5372526041666665
+  },
+  "logit[1]": {
+   "max": 16.84375,
+   "mean": 11.817643229166666
+  }
+ },
+ "max_abs_z_error": 0.1171875,
+ "mean_abs_z_error": 0.013229166666666667,
+ "max_abs_distilbert_error": 1.1920928955078125e-06,
+ "bounds": {
+  "max_z_error": 0.25,
+  "mean_z_error": 0.05,
+  "runner_up_definition_factor": 50
+ }
+}

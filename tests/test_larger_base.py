@@ -560,7 +560,8 @@ def test_resume_drops_rows_from_another_model_or_the_wrong_seed(tmp_path):
 
 # ---------------------------------------------------------------- an entirely empty pool
 
-def test_an_entirely_empty_pool_stops_with_a_clear_message(tmp_path):
+def test_an_entirely_empty_pool_stops_with_a_clear_message(tmp_path, monkeypatch):
+    monkeypatch.setattr(analysis, "OUT_DIR", tmp_path)  # a test must never write into the real results folder
     rows = [scored("p", i, None, None, None, 0, empty=True) for i in range(3)]
     path = tmp_path / "scores.jsonl"
     path.write_text("".join(json.dumps(r) + "\n" for r in rows))
@@ -568,3 +569,34 @@ def test_an_entirely_empty_pool_stops_with_a_clear_message(tmp_path):
         analysis.report(path)
     with pytest.raises(SystemExit, match="every answer"):
         analysis.pool_shape(rows)
+
+
+def test_skip_diagnosis_separates_paired_prompts_from_length_outliers():
+    def prompt(pid, high_words, partner_words):
+        rows = [scored(pid, 0, 3.0, 3.0, 0.9, high_words)]  # the highest-z answer, passing
+        rows += [scored(pid, i, -1.0, -1.0, 0.1, w) for i, w in enumerate(partner_words, start=1)]
+        return pid, rows
+
+    by_prompt = dict([
+        prompt("paired", 180, [175, 300, 190]),  # 175 and 190 are within 20% of 180
+        prompt("outlier", 400, [170, 180, 190]),  # the high answer is far longer than every partner
+        prompt("nopass", 100, [100]),
+    ])
+    by_prompt["nopass"][0]["z"] = -2.0  # nothing passes: not part of the diagnosis
+    d = analysis.skip_diagnosis(by_prompt)
+    assert d["prompts_with_a_passing_highest_answer"] == 2
+    assert d["paired"]["prompts"] == 1 and d["skipped_no_partner_within_20pct"]["prompts"] == 1
+    assert d["skipped_no_partner_within_20pct"]["high_answer_median_words"] == 400
+    assert d["skipped_no_partner_within_20pct"]["high_answer_median_ratio_to_its_prompts_median"] > d["paired"]["high_answer_median_ratio_to_its_prompts_median"]
+    assert d["share_of_highest_z_answers_outside_160_240_words"] == 0.5  # 180 is inside, 400 is outside
+
+
+def test_the_diagnosis_agrees_with_the_primary_builder_on_who_is_skipped():
+    rows = {
+        "a": [scored("a", 0, 3.0, 3.0, 0.9, 100), scored("a", 1, -1.0, -1.0, 0.1, 121)],  # 121 is outside 20% of 100
+        "b": [scored("b", 0, 3.0, 3.0, 0.9, 100), scored("b", 1, -1.0, -1.0, 0.1, 120)],  # 120 is inside
+    }
+    pairs, skipped = analysis.st1.build_primary(rows, {"a": "q", "b": "q"})
+    d = analysis.skip_diagnosis(rows)
+    assert len(pairs) == d["paired"]["prompts"] == 1
+    assert sum(v for k, v in skipped.items() if "within 20%" in k) == d["skipped_no_partner_within_20pct"]["prompts"] == 1

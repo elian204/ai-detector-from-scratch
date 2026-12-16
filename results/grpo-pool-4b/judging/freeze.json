@@ -1,0 +1,27 @@
+{
+ "frozen_at_utc": "2026-12-16T20:43:54+00:00",
+ "sha256": {
+  "pairs.json": "8b0bc2119a162c05554cc91ac1fd3f38c4960b3e5c95620c84cf735acb36159e",
+  "primary-pairs.json": "3d6013fe7ed001c771a0faeda36cb29763352bad47377c63c6f3644f7bb1eea7",
+  "PLAN.md": "ea6310dc8f3b9f49aa99f80840acdc7de28fb53e9af842b1fee4a47ca49dafb6",
+  "splits.json": "59e29b309dbbbe9628c8dd00346a044b430a288db7c8508f90ad4c4e796b8fca"
+ },
+ "inputs_sha256": {
+  "results/grpo-pool-4b/pool.jsonl": "6eb6827771e60f876a4fbd90d8f9a753cf869cd91ae6e213089e9a66ff4aad51",
+  "results/grpo-pool-4b/pool-scores.jsonl": "43020bf68dc8efa04d21b1c4eebc4e30c3a6aa67020b021e5956dc98ab3fef43"
+ },
+ "historical_inputs_sha256": {
+  "results/grpo-pool-tradeoff/primary-pairs.json": "54fde46cc99c97e10bb3bd0bdc99943cb3aee378d7733359f011e3becab5a3c2",
+  "results/grpo-pool-tradeoff/check1-verdicts.json": "5498add71cf2dac2d46766bafa2e7d7ae3cc38a3f3c73f911d1d5ddbc8e14ea3"
+ },
+ "runner_sha256": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda",
+ "runner_is_the_0_6b_runner": true,
+ "wrapper_sha256": "fde89c3e071328c265eaa02e3383d1cacefd8202f60e65e57d0aec20eb0940ac",
+ "other_scripts_sha256_for_the_record": {
+  "prepare_stage_b.py": "ddca1bfd2f2432727123a13a6a11bca1710c0dd1e913d2c404db562be9b1dd7e",
+  "freeze_stage_b.py": "db5d79e9587fbd48d4ba5492d7e3a58c2b933bcabceef7e4c81e81aec17aec7b",
+  "stage_b_report.py": "0f1317d3b51320af64d7ad4eab865be73bf6fc459db5279d248c532824c22e3a",
+  "stage1_prepare.py": "895475e2a685f7056570c9c617dd38c656848e9729965eae0a011f8a5c8c8eae",
+  "addendum_splits.py": "585cdc597d047f2f2ee1d1762f099347b57d55fa7b9f70d6b661ee141457dd18"
+ }
+}

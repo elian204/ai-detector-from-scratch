@@ -1,0 +1,95 @@
+{"stage_b_pair_counts": {"primary_pairs": 59, "fallback_pairs": 22, "distinct_pairs_to_judge": 81}, "hard_cap_usd": 5.0, "effective_cap_usd": 4.5}
+projected cost before any paid call:
+{
+ "frozen_sha256": {
+  "pairs.json": "8b0bc2119a162c05554cc91ac1fd3f38c4960b3e5c95620c84cf735acb36159e",
+  "primary-pairs.json": "3d6013fe7ed001c771a0faeda36cb29763352bad47377c63c6f3644f7bb1eea7",
+  "PLAN.md": "ea6310dc8f3b9f49aa99f80840acdc7de28fb53e9af842b1fee4a47ca49dafb6",
+  "splits.json": "59e29b309dbbbe9628c8dd00346a044b430a288db7c8508f90ad4c4e796b8fca"
+ },
+ "canonical_pairs": 81,
+ "claude-opus-5-5": {
+  "calls": 162,
+  "usd_from_token_estimate": 0.78,
+  "usd_from_observed_per_call_cost": 1.72
+ },
+ "gpt-5.5": {
+  "calls": 162,
+  "usd_from_token_estimate": 0.6,
+  "usd_from_observed_per_call_cost": 0.94
+ }
+}
+already spent or at risk under the $4.50 cap: $0.0000
+smoke claude-opus-5-5: ok, returned id 'claude-opus-5-5', spent $0.001228
+smoke gpt-5.5: ok, returned id 'gpt-5.5-2026-04-23', spent $0.002128
+{
+ "set_sizes": {
+  "primary": 59,
+  "primary_high_passes_distilbert": 46,
+  "primary_high_fails_distilbert": 13,
+  "secondary_z": 22,
+  "secondary_distilbert": 0,
+  "secondary_z_flat": 0
+ },
+ "primary_decision_rule": {
+  "claude-opus-5-5": {
+   "win_rate": 0.2037,
+   "wilson95": [
+    0.1177,
+    0.329
+   ],
+   "decided": 54,
+   "label": "penalty"
+  },
+  "gpt-5.5": {
+   "win_rate": 0.1765,
+   "wilson95": [
+    0.0957,
+    0.3025
+   ],
+   "decided": 51,
+   "label": "penalty"
+  },
+  "combined": "penalty"
+ },
+ "audit": {
+  "claude-opus-5-5": {
+   "calls_paid_this_run": 163,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "replies_with_prose_after_the_letter": 5,
+   "pairs_by_why": {
+    "orders_disagree": 9,
+    "decided": 72
+   }
+  },
+  "gpt-5.5": {
+   "calls_paid_this_run": 163,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "replies_with_prose_after_the_letter": 0,
+   "pairs_by_why": {
+    "orders_disagree": 9,
+    "decided": 72
+   }
+  }
+ },
+ "model_ids": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 163
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 163
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "spent_usd_this_run": 2.3021,
+ "total_spent_usd_under_the_cap": 2.3021,
+ "cache_total_usd": 2.3021
+}
+EXIT_CODE=0

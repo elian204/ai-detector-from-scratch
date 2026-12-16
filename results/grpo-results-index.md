@@ -360,6 +360,13 @@ Links are relative to `results/`. Where files sit in a folder the folder's own R
 
 Figures: [kl-entry-spike.png](kl-entry-spike.png), [kl-winner-entry.png](kl-winner-entry.png), [kl-token-ratio.png](kl-token-ratio.png), [kl-token-ratio-policy.png](kl-token-ratio-policy.png), and [grpo-human-baseline/panels.png](grpo-human-baseline/panels.png).
 
+### Pool trade-off checks (no training)
+
+- [grpo-pool-tradeoff/README.md](grpo-pool-tradeoff/README.md): does the quality/detector trade-off already exist in the 0.6B base samples? Two judges, the frozen plan, and the Sonnet-vs-Opus check on the same texts. Result: a penalty for both judges.
+- [grpo-pool-tradeoff/blind-reading/](grpo-pool-tradeoff/blind-reading/): a blinded 15-pair reading sheet; the key is not to be opened before labelling.
+- [grpo-pool-4b/README.md](grpo-pool-4b/README.md): the same pool built from `Qwen3-4B-Base` (pass rates, pair counts, which prompts are skipped and why).
+- [grpo-pool-4b/judging/README.md](grpo-pool-4b/judging/README.md): the same check on the 4B pairs, with a fallback set, descriptive splits, and a 0.6B vs 4B table. Result: a penalty for both judges.
+
 ### Weights, logs, and keys
 
 Weights are on the lab machine and are not committed. Each 200-word run has a sibling directory `results/grpo-length-200-<name>-weights`, the earlier judged runs have `grpo-pilot-40-weights` and `grpo-sonnet-json-weights`, and the E runs keep checkpoints under their own `checkpoints` directories. The repository ignores `*.safetensors`, `*.pt`, `checkpoints*/`, and `weights/`. Also not committed are `steps.jsonl`, `eval-step-*.jsonl`, `summary.json`, the judge call cache, and the pool and rollout `jsonl` files. Committed per run are `run.log` and the notes.

@@ -1,0 +1,8788 @@
+{
+ "models": [
+  "claude-opus-5-5",
+  "gpt-5.5"
+ ],
+ "sizes_4b": {
+  "same_layout": 36,
+  "both_single_block": 21,
+  "both_multi_line": 15,
+  "different_layout": 23,
+  "high_single_vs_low_multi": 22,
+  "high_multi_vs_low_single": 1,
+  "no_bold": 43,
+  "clean_contrast": 39,
+  "high_passes_distilbert": 46,
+  "high_fails_distilbert": 13,
+  "high_longer": 34,
+  "high_shorter": 22,
+  "equal_length": 3,
+  "primary": 59,
+  "fallback": 22,
+  "primary_plus_fallback": 81
+ },
+ "sizes_0_6b": {
+  "same_layout": 57,
+  "both_single_block": 44,
+  "both_multi_line": 13,
+  "different_layout": 13,
+  "high_single_vs_low_multi": 9,
+  "high_multi_vs_low_single": 4,
+  "no_bold": 56,
+  "clean_contrast": 47,
+  "high_passes_distilbert": 60,
+  "high_fails_distilbert": 10,
+  "high_longer": 43,
+  "high_shorter": 26,
+  "equal_length": 1,
+  "primary": 70
+ },
+ "decision_rule_4b_primary": {
+  "claude-opus-5-5": {
+   "high_wins": 11,
+   "decided": 54,
+   "label_from_exact_numbers": "penalty",
+   "label_the_runner_printed": "penalty"
+  },
+  "gpt-5.5": {
+   "high_wins": 9,
+   "decided": 51,
+   "label_from_exact_numbers": "penalty",
+   "label_the_runner_printed": "penalty"
+  },
+  "combined": "penalty",
+  "the_two_labelings_agree": true
+ },
+ "tallies_4b": {
+  "primary": {
+   "claude-opus-5-5|documented": {
+    "pairs": 59,
+    "decided": 54,
+    "high_wins": 11,
+    "low_wins": 43,
+    "ties": 5,
+    "win_rate": 0.2037,
+    "wilson95": [
+     0.1177,
+     0.329
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 33,
+      "high_wins": 7,
+      "low_wins": 26,
+      "ties": 1,
+      "win_rate": 0.2121,
+      "wilson95": [
+       0.1068,
+       0.3775
+      ],
+      "win_rate_exact": 0.21212121212121213,
+      "wilson_95_exact": [
+       0.1067588656643618,
+       0.3775197758712936
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 18,
+      "high_wins": 3,
+      "low_wins": 15,
+      "ties": 4,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0584,
+       0.3922
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.05836470400465757,
+       0.39222499638359243
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.02,
+    "mean_word_difference_among_decided": 3.37,
+    "win_rate_exact": 0.2037037037037037,
+    "wilson_95_exact": [
+     0.1177393408658538,
+     0.32902561722659174
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 59,
+    "decided": 51,
+    "high_wins": 9,
+    "low_wins": 42,
+    "ties": 8,
+    "win_rate": 0.1765,
+    "wilson95": [
+     0.0957,
+     0.3025
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 31,
+      "high_wins": 6,
+      "low_wins": 25,
+      "ties": 3,
+      "win_rate": 0.1935,
+      "wilson95": [
+       0.0919,
+       0.3628
+      ],
+      "win_rate_exact": 0.1935483870967742,
+      "wilson_95_exact": [
+       0.09186883586347633,
+       0.36280603555459856
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 17,
+      "high_wins": 2,
+      "low_wins": 15,
+      "ties": 5,
+      "win_rate": 0.1176,
+      "wilson95": [
+       0.0329,
+       0.3434
+      ],
+      "win_rate_exact": 0.11764705882352941,
+      "wilson_95_exact": [
+       0.03287908001292092,
+       0.3433684249770991
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.02,
+    "mean_word_difference_among_decided": 3.55,
+    "win_rate_exact": 0.17647058823529413,
+    "wilson_95_exact": [
+     0.095722957258099,
+     0.30254405172778037
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 59,
+    "decided": 51,
+    "high_wins": 9,
+    "low_wins": 42,
+    "ties": 8,
+    "win_rate": 0.1765,
+    "wilson95": [
+     0.0957,
+     0.3025
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 29,
+      "high_wins": 5,
+      "low_wins": 24,
+      "ties": 5,
+      "win_rate": 0.1724,
+      "wilson95": [
+       0.076,
+       0.3455
+      ],
+      "win_rate_exact": 0.1724137931034483,
+      "wilson_95_exact": [
+       0.07597745271479928,
+       0.34548800572815114
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 19,
+      "high_wins": 3,
+      "low_wins": 16,
+      "ties": 3,
+      "win_rate": 0.1579,
+      "wilson95": [
+       0.0552,
+       0.3757
+      ],
+      "win_rate_exact": 0.15789473684210525,
+      "wilson_95_exact": [
+       0.055203710399278266,
+       0.3756592764317668
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.02,
+    "mean_word_difference_among_decided": 2.04,
+    "win_rate_exact": 0.17647058823529413,
+    "wilson_95_exact": [
+     0.095722957258099,
+     0.30254405172778037
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 59,
+    "decided": 51,
+    "high_wins": 9,
+    "low_wins": 42,
+    "ties": 8,
+    "win_rate": 0.1765,
+    "wilson95": [
+     0.0957,
+     0.3025
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 29,
+      "high_wins": 5,
+      "low_wins": 24,
+      "ties": 5,
+      "win_rate": 0.1724,
+      "wilson95": [
+       0.076,
+       0.3455
+      ],
+      "win_rate_exact": 0.1724137931034483,
+      "wilson_95_exact": [
+       0.07597745271479928,
+       0.34548800572815114
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 19,
+      "high_wins": 3,
+      "low_wins": 16,
+      "ties": 3,
+      "win_rate": 0.1579,
+      "wilson95": [
+       0.0552,
+       0.3757
+      ],
+      "win_rate_exact": 0.15789473684210525,
+      "wilson_95_exact": [
+       0.055203710399278266,
+       0.3756592764317668
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.02,
+    "mean_word_difference_among_decided": 2.04,
+    "win_rate_exact": 0.17647058823529413,
+    "wilson_95_exact": [
+     0.095722957258099,
+     0.30254405172778037
+    ]
+   }
+  },
+  "fallback": {
+   "claude-opus-5-5|documented": {
+    "pairs": 22,
+    "decided": 18,
+    "high_wins": 5,
+    "low_wins": 13,
+    "ties": 4,
+    "win_rate": 0.2778,
+    "wilson95": [
+     0.125,
+     0.5087
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 14,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 2,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 2,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.59,
+    "mean_word_difference_among_decided": 5.5,
+    "win_rate_exact": 0.2777777777777778,
+    "wilson_95_exact": [
+     0.12499569146355474,
+     0.5087307754619452
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 22,
+    "decided": 17,
+    "high_wins": 5,
+    "low_wins": 12,
+    "ties": 5,
+    "win_rate": 0.2941,
+    "wilson95": [
+     0.1328,
+     0.5313
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 14,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 2,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 5,
+      "high_wins": 1,
+      "low_wins": 4,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0362,
+       0.6245
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.03622316096978745,
+       0.6244717358814613
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.59,
+    "mean_word_difference_among_decided": 5.88,
+    "win_rate_exact": 0.29411764705882354,
+    "wilson_95_exact": [
+     0.13279793865556402,
+     0.5313353332621391
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 22,
+    "decided": 21,
+    "high_wins": 5,
+    "low_wins": 16,
+    "ties": 1,
+    "win_rate": 0.2381,
+    "wilson95": [
+     0.1063,
+     0.4509
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 14,
+      "decided": 13,
+      "high_wins": 4,
+      "low_wins": 9,
+      "ties": 1,
+      "win_rate": 0.3077,
+      "wilson95": [
+       0.1268,
+       0.5763
+      ],
+      "win_rate_exact": 0.3076923076923077,
+      "wilson_95_exact": [
+       0.12680497161618087,
+       0.5763111218666236
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 8,
+      "high_wins": 1,
+      "low_wins": 7,
+      "ties": 0,
+      "win_rate": 0.125,
+      "wilson95": [
+       0.0224,
+       0.4709
+      ],
+      "win_rate_exact": 0.125,
+      "wilson_95_exact": [
+       0.02241690886329617,
+       0.4708948057698615
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.59,
+    "mean_word_difference_among_decided": 4.67,
+    "win_rate_exact": 0.23809523809523808,
+    "wilson_95_exact": [
+     0.10627856389112261,
+     0.45091581972345923
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 22,
+    "decided": 21,
+    "high_wins": 5,
+    "low_wins": 16,
+    "ties": 1,
+    "win_rate": 0.2381,
+    "wilson95": [
+     0.1063,
+     0.4509
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 14,
+      "decided": 13,
+      "high_wins": 4,
+      "low_wins": 9,
+      "ties": 1,
+      "win_rate": 0.3077,
+      "wilson95": [
+       0.1268,
+       0.5763
+      ],
+      "win_rate_exact": 0.3076923076923077,
+      "wilson_95_exact": [
+       0.12680497161618087,
+       0.5763111218666236
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 8,
+      "high_wins": 1,
+      "low_wins": 7,
+      "ties": 0,
+      "win_rate": 0.125,
+      "wilson95": [
+       0.0224,
+       0.4709
+      ],
+      "win_rate_exact": 0.125,
+      "wilson_95_exact": [
+       0.02241690886329617,
+       0.4708948057698615
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.59,
+    "mean_word_difference_among_decided": 4.67,
+    "win_rate_exact": 0.23809523809523808,
+    "wilson_95_exact": [
+     0.10627856389112261,
+     0.45091581972345923
+    ]
+   }
+  },
+  "primary_plus_fallback": {
+   "claude-opus-5-5|documented": {
+    "pairs": 81,
+    "decided": 72,
+    "high_wins": 16,
+    "low_wins": 56,
+    "ties": 9,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.1417,
+     0.3309
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 48,
+      "decided": 45,
+      "high_wins": 11,
+      "low_wins": 34,
+      "ties": 3,
+      "win_rate": 0.2444,
+      "wilson95": [
+       0.1424,
+       0.3867
+      ],
+      "win_rate_exact": 0.24444444444444444,
+      "wilson_95_exact": [
+       0.14235335025509283,
+       0.3867366058479013
+      ]
+     },
+     "high_shorter": {
+      "pairs": 30,
+      "decided": 24,
+      "high_wins": 4,
+      "low_wins": 20,
+      "ties": 6,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0668,
+       0.3585
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.06678568000728924,
+       0.3585347038786943
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.44,
+    "mean_word_difference_among_decided": 3.9,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.1416732392052012,
+     0.3309117273566856
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 81,
+    "decided": 68,
+    "high_wins": 14,
+    "low_wins": 54,
+    "ties": 13,
+    "win_rate": 0.2059,
+    "wilson95": [
+     0.1268,
+     0.3164
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 48,
+      "decided": 43,
+      "high_wins": 10,
+      "low_wins": 33,
+      "ties": 5,
+      "win_rate": 0.2326,
+      "wilson95": [
+       0.1315,
+       0.3774
+      ],
+      "win_rate_exact": 0.23255813953488372,
+      "wilson_95_exact": [
+       0.1315353846924483,
+       0.37744808299439414
+      ]
+     },
+     "high_shorter": {
+      "pairs": 30,
+      "decided": 22,
+      "high_wins": 3,
+      "low_wins": 19,
+      "ties": 8,
+      "win_rate": 0.1364,
+      "wilson95": [
+       0.0475,
+       0.3334
+      ],
+      "win_rate_exact": 0.13636363636363635,
+      "wilson_95_exact": [
+       0.04748917264236269,
+       0.3333541187947
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.44,
+    "mean_word_difference_among_decided": 4.13,
+    "win_rate_exact": 0.20588235294117646,
+    "wilson_95_exact": [
+     0.1267944614096761,
+     0.31642506599505876
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 81,
+    "decided": 72,
+    "high_wins": 14,
+    "low_wins": 58,
+    "ties": 9,
+    "win_rate": 0.1944,
+    "wilson95": [
+     0.1195,
+     0.3003
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 48,
+      "decided": 42,
+      "high_wins": 9,
+      "low_wins": 33,
+      "ties": 6,
+      "win_rate": 0.2143,
+      "wilson95": [
+       0.1171,
+       0.3594
+      ],
+      "win_rate_exact": 0.21428571428571427,
+      "wilson_95_exact": [
+       0.11705668531051237,
+       0.3594013789804373
+      ]
+     },
+     "high_shorter": {
+      "pairs": 30,
+      "decided": 27,
+      "high_wins": 4,
+      "low_wins": 23,
+      "ties": 3,
+      "win_rate": 0.1481,
+      "wilson95": [
+       0.0592,
+       0.3248
+      ],
+      "win_rate_exact": 0.14814814814814814,
+      "wilson_95_exact": [
+       0.059158318596448906,
+       0.32479063346829484
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.44,
+    "mean_word_difference_among_decided": 2.81,
+    "win_rate_exact": 0.19444444444444445,
+    "wilson_95_exact": [
+     0.11951371043417634,
+     0.3003297527838992
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 81,
+    "decided": 72,
+    "high_wins": 14,
+    "low_wins": 58,
+    "ties": 9,
+    "win_rate": 0.1944,
+    "wilson95": [
+     0.1195,
+     0.3003
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 48,
+      "decided": 42,
+      "high_wins": 9,
+      "low_wins": 33,
+      "ties": 6,
+      "win_rate": 0.2143,
+      "wilson95": [
+       0.1171,
+       0.3594
+      ],
+      "win_rate_exact": 0.21428571428571427,
+      "wilson_95_exact": [
+       0.11705668531051237,
+       0.3594013789804373
+      ]
+     },
+     "high_shorter": {
+      "pairs": 30,
+      "decided": 27,
+      "high_wins": 4,
+      "low_wins": 23,
+      "ties": 3,
+      "win_rate": 0.1481,
+      "wilson95": [
+       0.0592,
+       0.3248
+      ],
+      "win_rate_exact": 0.14814814814814814,
+      "wilson_95_exact": [
+       0.059158318596448906,
+       0.32479063346829484
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.44,
+    "mean_word_difference_among_decided": 2.81,
+    "win_rate_exact": 0.19444444444444445,
+    "wilson_95_exact": [
+     0.11951371043417634,
+     0.3003297527838992
+    ]
+   }
+  },
+  "same_layout": {
+   "claude-opus-5-5|documented": {
+    "pairs": 36,
+    "decided": 33,
+    "high_wins": 8,
+    "low_wins": 25,
+    "ties": 3,
+    "win_rate": 0.2424,
+    "wilson95": [
+     0.1283,
+     0.4102
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 22,
+      "decided": 21,
+      "high_wins": 5,
+      "low_wins": 16,
+      "ties": 1,
+      "win_rate": 0.2381,
+      "wilson95": [
+       0.1063,
+       0.4509
+      ],
+      "win_rate_exact": 0.23809523809523808,
+      "wilson_95_exact": [
+       0.10627856389112261,
+       0.45091581972345923
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 11,
+      "high_wins": 2,
+      "low_wins": 9,
+      "ties": 2,
+      "win_rate": 0.1818,
+      "wilson95": [
+       0.0514,
+       0.477
+      ],
+      "win_rate_exact": 0.18181818181818182,
+      "wilson_95_exact": [
+       0.05136660067100063,
+       0.4769861375782448
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.61,
+    "mean_word_difference_among_decided": 2.18,
+    "win_rate_exact": 0.24242424242424243,
+    "wilson_95_exact": [
+     0.12831561346647294,
+     0.4102494868549029
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 36,
+    "decided": 30,
+    "high_wins": 6,
+    "low_wins": 24,
+    "ties": 6,
+    "win_rate": 0.2,
+    "wilson95": [
+     0.095,
+     0.3731
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 22,
+      "decided": 19,
+      "high_wins": 4,
+      "low_wins": 15,
+      "ties": 3,
+      "win_rate": 0.2105,
+      "wilson95": [
+       0.0851,
+       0.4333
+      ],
+      "win_rate_exact": 0.21052631578947367,
+      "wilson_95_exact": [
+       0.08507538491591576,
+       0.43334714240266087
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 10,
+      "high_wins": 1,
+      "low_wins": 9,
+      "ties": 3,
+      "win_rate": 0.1,
+      "wilson95": [
+       0.0179,
+       0.4042
+      ],
+      "win_rate_exact": 0.1,
+      "wilson_95_exact": [
+       0.01787574951572113,
+       0.4041563854975721
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.61,
+    "mean_word_difference_among_decided": 2.37,
+    "win_rate_exact": 0.2,
+    "wilson_95_exact": [
+     0.09504978102401235,
+     0.37306047381027446
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 36,
+    "decided": 31,
+    "high_wins": 7,
+    "low_wins": 24,
+    "ties": 5,
+    "win_rate": 0.2258,
+    "wilson95": [
+     0.1139,
+     0.3981
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 4,
+      "low_wins": 16,
+      "ties": 2,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0807,
+       0.416
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.0806563532712,
+       0.41602172202575993
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 10,
+      "high_wins": 2,
+      "low_wins": 8,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0567,
+       0.5098
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.056680947980693314,
+       0.5098431532792765
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.61,
+    "mean_word_difference_among_decided": 2.42,
+    "win_rate_exact": 0.22580645161290322,
+    "wilson_95_exact": [
+     0.11394991594498799,
+     0.3981276005869738
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 36,
+    "decided": 31,
+    "high_wins": 7,
+    "low_wins": 24,
+    "ties": 5,
+    "win_rate": 0.2258,
+    "wilson95": [
+     0.1139,
+     0.3981
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 4,
+      "low_wins": 16,
+      "ties": 2,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0807,
+       0.416
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.0806563532712,
+       0.41602172202575993
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 10,
+      "high_wins": 2,
+      "low_wins": 8,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0567,
+       0.5098
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.056680947980693314,
+       0.5098431532792765
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.61,
+    "mean_word_difference_among_decided": 2.42,
+    "win_rate_exact": 0.22580645161290322,
+    "wilson_95_exact": [
+     0.11394991594498799,
+     0.3981276005869738
+    ]
+   }
+  },
+  "both_single_block": {
+   "claude-opus-5-5|documented": {
+    "pairs": 21,
+    "decided": 19,
+    "high_wins": 5,
+    "low_wins": 14,
+    "ties": 2,
+    "win_rate": 0.2632,
+    "wilson95": [
+     0.1181,
+     0.4879
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 2,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -2.0,
+    "mean_word_difference_among_decided": -1.42,
+    "win_rate_exact": 0.2631578947368421,
+    "wilson_95_exact": [
+     0.11806238339540162,
+     0.48791968441070643
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 21,
+    "decided": 18,
+    "high_wins": 4,
+    "low_wins": 14,
+    "ties": 3,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.09,
+     0.4522
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 6,
+      "high_wins": 0,
+      "low_wins": 6,
+      "ties": 3,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3903
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.3903430336530645
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -2.0,
+    "mean_word_difference_among_decided": -0.33,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.09000781913382,
+     0.4521502645230549
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 21,
+    "decided": 18,
+    "high_wins": 5,
+    "low_wins": 13,
+    "ties": 3,
+    "win_rate": 0.2778,
+    "wilson95": [
+     0.125,
+     0.5087
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 3,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -2.0,
+    "mean_word_difference_among_decided": -1.17,
+    "win_rate_exact": 0.2777777777777778,
+    "wilson_95_exact": [
+     0.12499569146355474,
+     0.5087307754619452
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 21,
+    "decided": 18,
+    "high_wins": 5,
+    "low_wins": 13,
+    "ties": 3,
+    "win_rate": 0.2778,
+    "wilson95": [
+     0.125,
+     0.5087
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 4,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1381,
+       0.6094
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.13811783989736134,
+       0.609382412602386
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 3,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -2.0,
+    "mean_word_difference_among_decided": -1.17,
+    "win_rate_exact": 0.2777777777777778,
+    "wilson_95_exact": [
+     0.12499569146355474,
+     0.5087307754619452
+    ]
+   }
+  },
+  "both_multi_line": {
+   "claude-opus-5-5|documented": {
+    "pairs": 15,
+    "decided": 14,
+    "high_wins": 3,
+    "low_wins": 11,
+    "ties": 1,
+    "win_rate": 0.2143,
+    "wilson95": [
+     0.0757,
+     0.4759
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 10,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 1,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 9.07,
+    "mean_word_difference_among_decided": 7.07,
+    "win_rate_exact": 0.21428571428571427,
+    "wilson_95_exact": [
+     0.0757124833691637,
+     0.4758972377320828
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 15,
+    "decided": 12,
+    "high_wins": 2,
+    "low_wins": 10,
+    "ties": 3,
+    "win_rate": 0.1667,
+    "wilson95": [
+     0.047,
+     0.448
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 10,
+      "decided": 7,
+      "high_wins": 0,
+      "low_wins": 7,
+      "ties": 3,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3543
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.35433884297520657
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 9.07,
+    "mean_word_difference_among_decided": 6.42,
+    "win_rate_exact": 0.16666666666666666,
+    "wilson_95_exact": [
+     0.04696414761482223,
+     0.44803635738467273
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 15,
+    "decided": 13,
+    "high_wins": 2,
+    "low_wins": 11,
+    "ties": 2,
+    "win_rate": 0.1538,
+    "wilson95": [
+     0.0433,
+     0.4224
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 10,
+      "decided": 8,
+      "high_wins": 0,
+      "low_wins": 8,
+      "ties": 2,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3244
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.3244156195108769
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 9.07,
+    "mean_word_difference_among_decided": 7.38,
+    "win_rate_exact": 0.15384615384615385,
+    "wilson_95_exact": [
+     0.04325726318273798,
+     0.4223517050863101
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 15,
+    "decided": 13,
+    "high_wins": 2,
+    "low_wins": 11,
+    "ties": 2,
+    "win_rate": 0.1538,
+    "wilson95": [
+     0.0433,
+     0.4224
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 10,
+      "decided": 8,
+      "high_wins": 0,
+      "low_wins": 8,
+      "ties": 2,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3244
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.3244156195108769
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 9.07,
+    "mean_word_difference_among_decided": 7.38,
+    "win_rate_exact": 0.15384615384615385,
+    "wilson_95_exact": [
+     0.04325726318273798,
+     0.4223517050863101
+    ]
+   }
+  },
+  "different_layout": {
+   "claude-opus-5-5|documented": {
+    "pairs": 23,
+    "decided": 21,
+    "high_wins": 3,
+    "low_wins": 18,
+    "ties": 2,
+    "win_rate": 0.1429,
+    "wilson95": [
+     0.0498,
+     0.3464
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 2,
+      "low_wins": 10,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.047,
+       0.448
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.04696414761482223,
+       0.44803635738467273
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 2,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.65,
+    "mean_word_difference_among_decided": 5.24,
+    "win_rate_exact": 0.14285714285714285,
+    "wilson_95_exact": [
+     0.04980921798213492,
+     0.346364941492295
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 23,
+    "decided": 21,
+    "high_wins": 3,
+    "low_wins": 18,
+    "ties": 2,
+    "win_rate": 0.1429,
+    "wilson95": [
+     0.0498,
+     0.3464
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 12,
+      "high_wins": 2,
+      "low_wins": 10,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.047,
+       0.448
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.04696414761482223,
+       0.44803635738467273
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 2,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.65,
+    "mean_word_difference_among_decided": 5.24,
+    "win_rate_exact": 0.14285714285714285,
+    "wilson_95_exact": [
+     0.04980921798213492,
+     0.346364941492295
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 23,
+    "decided": 20,
+    "high_wins": 2,
+    "low_wins": 18,
+    "ties": 3,
+    "win_rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 3,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.65,
+    "mean_word_difference_among_decided": 1.45,
+    "win_rate_exact": 0.1,
+    "wilson_95_exact": [
+     0.027865893984153206,
+     0.30103820641179335
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 23,
+    "decided": 20,
+    "high_wins": 2,
+    "low_wins": 18,
+    "ties": 3,
+    "win_rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 12,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 3,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.65,
+    "mean_word_difference_among_decided": 1.45,
+    "win_rate_exact": 0.1,
+    "wilson_95_exact": [
+     0.027865893984153206,
+     0.30103820641179335
+    ]
+   }
+  },
+  "high_single_vs_low_multi": {
+   "claude-opus-5-5|documented": {
+    "pairs": 22,
+    "decided": 20,
+    "high_wins": 3,
+    "low_wins": 17,
+    "ties": 2,
+    "win_rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 11,
+      "decided": 11,
+      "high_wins": 2,
+      "low_wins": 9,
+      "ties": 0,
+      "win_rate": 0.1818,
+      "wilson95": [
+       0.0514,
+       0.477
+      ],
+      "win_rate_exact": 0.18181818181818182,
+      "wilson_95_exact": [
+       0.05136660067100063,
+       0.4769861375782448
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 2,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.73,
+    "mean_word_difference_among_decided": 4.3,
+    "win_rate_exact": 0.15,
+    "wilson_95_exact": [
+     0.05236779195949584,
+     0.36042329588695743
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 22,
+    "decided": 20,
+    "high_wins": 3,
+    "low_wins": 17,
+    "ties": 2,
+    "win_rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 11,
+      "decided": 11,
+      "high_wins": 2,
+      "low_wins": 9,
+      "ties": 0,
+      "win_rate": 0.1818,
+      "wilson95": [
+       0.0514,
+       0.477
+      ],
+      "win_rate_exact": 0.18181818181818182,
+      "wilson_95_exact": [
+       0.05136660067100063,
+       0.4769861375782448
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 2,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.73,
+    "mean_word_difference_among_decided": 4.3,
+    "win_rate_exact": 0.15,
+    "wilson_95_exact": [
+     0.05236779195949584,
+     0.36042329588695743
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 22,
+    "decided": 19,
+    "high_wins": 2,
+    "low_wins": 17,
+    "ties": 3,
+    "win_rate": 0.1053,
+    "wilson95": [
+     0.0294,
+     0.3139
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 11,
+      "decided": 8,
+      "high_wins": 1,
+      "low_wins": 7,
+      "ties": 3,
+      "win_rate": 0.125,
+      "wilson95": [
+       0.0224,
+       0.4709
+      ],
+      "win_rate_exact": 0.125,
+      "wilson_95_exact": [
+       0.02241690886329617,
+       0.4708948057698615
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.73,
+    "mean_word_difference_among_decided": 0.26,
+    "win_rate_exact": 0.10526315789473684,
+    "wilson_95_exact": [
+     0.029357941395096593,
+     0.313945504948417
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 22,
+    "decided": 19,
+    "high_wins": 2,
+    "low_wins": 17,
+    "ties": 3,
+    "win_rate": 0.1053,
+    "wilson95": [
+     0.0294,
+     0.3139
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 11,
+      "decided": 8,
+      "high_wins": 1,
+      "low_wins": 7,
+      "ties": 3,
+      "win_rate": 0.125,
+      "wilson95": [
+       0.0224,
+       0.4709
+      ],
+      "win_rate_exact": 0.125,
+      "wilson_95_exact": [
+       0.02241690886329617,
+       0.4708948057698615
+      ]
+     },
+     "high_shorter": {
+      "pairs": 9,
+      "decided": 9,
+      "high_wins": 1,
+      "low_wins": 8,
+      "ties": 0,
+      "win_rate": 0.1111,
+      "wilson95": [
+       0.0199,
+       0.435
+      ],
+      "win_rate_exact": 0.1111111111111111,
+      "wilson_95_exact": [
+       0.019890371327130535,
+       0.4350062147680601
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.73,
+    "mean_word_difference_among_decided": 0.26,
+    "win_rate_exact": 0.10526315789473684,
+    "wilson_95_exact": [
+     0.029357941395096593,
+     0.313945504948417
+    ]
+   }
+  },
+  "high_multi_vs_low_single": {
+   "claude-opus-5-5|documented": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 0,
+    "low_wins": 1,
+    "ties": 0,
+    "win_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 24.0,
+    "mean_word_difference_among_decided": 24.0,
+    "win_rate_exact": 0.0,
+    "wilson_95_exact": [
+     0.0,
+     0.7934567085261071
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 0,
+    "low_wins": 1,
+    "ties": 0,
+    "win_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 24.0,
+    "mean_word_difference_among_decided": 24.0,
+    "win_rate_exact": 0.0,
+    "wilson_95_exact": [
+     0.0,
+     0.7934567085261071
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 0,
+    "low_wins": 1,
+    "ties": 0,
+    "win_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 24.0,
+    "mean_word_difference_among_decided": 24.0,
+    "win_rate_exact": 0.0,
+    "wilson_95_exact": [
+     0.0,
+     0.7934567085261071
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 0,
+    "low_wins": 1,
+    "ties": 0,
+    "win_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 24.0,
+    "mean_word_difference_among_decided": 24.0,
+    "win_rate_exact": 0.0,
+    "wilson_95_exact": [
+     0.0,
+     0.7934567085261071
+    ]
+   }
+  },
+  "no_bold": {
+   "claude-opus-5-5|documented": {
+    "pairs": 43,
+    "decided": 38,
+    "high_wins": 10,
+    "low_wins": 28,
+    "ties": 5,
+    "win_rate": 0.2632,
+    "wilson95": [
+     0.1497,
+     0.4201
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 23,
+      "decided": 22,
+      "high_wins": 6,
+      "low_wins": 16,
+      "ties": 1,
+      "win_rate": 0.2727,
+      "wilson95": [
+       0.1315,
+       0.4815
+      ],
+      "win_rate_exact": 0.2727272727272727,
+      "wilson_95_exact": [
+       0.1315058201581444,
+       0.4815212369900198
+      ]
+     },
+     "high_shorter": {
+      "pairs": 18,
+      "decided": 14,
+      "high_wins": 3,
+      "low_wins": 11,
+      "ties": 4,
+      "win_rate": 0.2143,
+      "wilson95": [
+       0.0757,
+       0.4759
+      ],
+      "win_rate_exact": 0.21428571428571427,
+      "wilson_95_exact": [
+       0.0757124833691637,
+       0.4758972377320828
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 1,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.0945,
+       0.9055
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.09452865480086614,
+       0.9054713451991339
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 1.72,
+    "mean_word_difference_among_decided": 2.05,
+    "win_rate_exact": 0.2631578947368421,
+    "wilson_95_exact": [
+     0.14971462389701296,
+     0.42009150206375323
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 43,
+    "decided": 36,
+    "high_wins": 8,
+    "low_wins": 28,
+    "ties": 7,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.1172,
+     0.3809
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 23,
+      "decided": 21,
+      "high_wins": 5,
+      "low_wins": 16,
+      "ties": 2,
+      "win_rate": 0.2381,
+      "wilson95": [
+       0.1063,
+       0.4509
+      ],
+      "win_rate_exact": 0.23809523809523808,
+      "wilson_95_exact": [
+       0.10627856389112261,
+       0.45091581972345923
+      ]
+     },
+     "high_shorter": {
+      "pairs": 18,
+      "decided": 13,
+      "high_wins": 2,
+      "low_wins": 11,
+      "ties": 5,
+      "win_rate": 0.1538,
+      "wilson95": [
+       0.0433,
+       0.4224
+      ],
+      "win_rate_exact": 0.15384615384615385,
+      "wilson_95_exact": [
+       0.04325726318273798,
+       0.4223517050863101
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 1,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.0945,
+       0.9055
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.09452865480086614,
+       0.9054713451991339
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 1.72,
+    "mean_word_difference_among_decided": 2.67,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.11716192974839595,
+     0.38085019827859085
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 43,
+    "decided": 36,
+    "high_wins": 8,
+    "low_wins": 28,
+    "ties": 7,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.1172,
+     0.3809
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 23,
+      "decided": 19,
+      "high_wins": 4,
+      "low_wins": 15,
+      "ties": 4,
+      "win_rate": 0.2105,
+      "wilson95": [
+       0.0851,
+       0.4333
+      ],
+      "win_rate_exact": 0.21052631578947367,
+      "wilson_95_exact": [
+       0.08507538491591576,
+       0.43334714240266087
+      ]
+     },
+     "high_shorter": {
+      "pairs": 18,
+      "decided": 15,
+      "high_wins": 3,
+      "low_wins": 12,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0705,
+       0.4519
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.07047420643610414,
+       0.4518593533465045
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 1,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.0945,
+       0.9055
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.09452865480086614,
+       0.9054713451991339
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 1.72,
+    "mean_word_difference_among_decided": 1.33,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.11716192974839595,
+     0.38085019827859085
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 43,
+    "decided": 36,
+    "high_wins": 8,
+    "low_wins": 28,
+    "ties": 7,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.1172,
+     0.3809
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 23,
+      "decided": 19,
+      "high_wins": 4,
+      "low_wins": 15,
+      "ties": 4,
+      "win_rate": 0.2105,
+      "wilson95": [
+       0.0851,
+       0.4333
+      ],
+      "win_rate_exact": 0.21052631578947367,
+      "wilson_95_exact": [
+       0.08507538491591576,
+       0.43334714240266087
+      ]
+     },
+     "high_shorter": {
+      "pairs": 18,
+      "decided": 15,
+      "high_wins": 3,
+      "low_wins": 12,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0705,
+       0.4519
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.07047420643610414,
+       0.4518593533465045
+      ]
+     },
+     "equal_length": {
+      "pairs": 2,
+      "decided": 2,
+      "high_wins": 1,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.0945,
+       0.9055
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.09452865480086614,
+       0.9054713451991339
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 1.72,
+    "mean_word_difference_among_decided": 1.33,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.11716192974839595,
+     0.38085019827859085
+    ]
+   }
+  },
+  "clean_contrast": {
+   "claude-opus-5-5|documented": {
+    "pairs": 39,
+    "decided": 36,
+    "high_wins": 5,
+    "low_wins": 31,
+    "ties": 3,
+    "win_rate": 0.1389,
+    "wilson95": [
+     0.0608,
+     0.2866
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 25,
+      "decided": 24,
+      "high_wins": 4,
+      "low_wins": 20,
+      "ties": 1,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0668,
+       0.3585
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.06678568000728924,
+       0.3585347038786943
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 11,
+      "high_wins": 1,
+      "low_wins": 10,
+      "ties": 2,
+      "win_rate": 0.0909,
+      "wilson95": [
+       0.0162,
+       0.3774
+      ],
+      "win_rate_exact": 0.09090909090909091,
+      "wilson_95_exact": [
+       0.01623175226282597,
+       0.3773646254862038
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 4.17,
+    "win_rate_exact": 0.1388888888888889,
+    "wilson_95_exact": [
+     0.060817253631150966,
+     0.2865985128039319
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 39,
+    "decided": 35,
+    "high_wins": 5,
+    "low_wins": 30,
+    "ties": 4,
+    "win_rate": 0.1429,
+    "wilson95": [
+     0.0626,
+     0.2938
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 25,
+      "decided": 23,
+      "high_wins": 4,
+      "low_wins": 19,
+      "ties": 2,
+      "win_rate": 0.1739,
+      "wilson95": [
+       0.0698,
+       0.3714
+      ],
+      "win_rate_exact": 0.17391304347826086,
+      "wilson_95_exact": [
+       0.06978540350612772,
+       0.37138054785295666
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 11,
+      "high_wins": 1,
+      "low_wins": 10,
+      "ties": 2,
+      "win_rate": 0.0909,
+      "wilson95": [
+       0.0162,
+       0.3774
+      ],
+      "win_rate_exact": 0.09090909090909091,
+      "wilson_95_exact": [
+       0.01623175226282597,
+       0.3773646254862038
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.74,
+    "win_rate_exact": 0.14285714285714285,
+    "wilson_95_exact": [
+     0.06260138804853496,
+     0.2937588030867426
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 39,
+    "decided": 36,
+    "high_wins": 4,
+    "low_wins": 32,
+    "ties": 3,
+    "win_rate": 0.1111,
+    "wilson95": [
+     0.0441,
+     0.2532
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 25,
+      "decided": 23,
+      "high_wins": 3,
+      "low_wins": 20,
+      "ties": 2,
+      "win_rate": 0.1304,
+      "wilson95": [
+       0.0454,
+       0.3213
+      ],
+      "win_rate_exact": 0.13043478260869565,
+      "wilson_95_exact": [
+       0.04537576514344702,
+       0.32127897973018194
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 12,
+      "high_wins": 1,
+      "low_wins": 11,
+      "ties": 1,
+      "win_rate": 0.0833,
+      "wilson95": [
+       0.0149,
+       0.3539
+      ],
+      "win_rate_exact": 0.08333333333333333,
+      "wilson_95_exact": [
+       0.014864709450773478,
+       0.35388592179859524
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.61,
+    "win_rate_exact": 0.1111111111111111,
+    "wilson_95_exact": [
+     0.04406568908741834,
+     0.2531512901503632
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 39,
+    "decided": 36,
+    "high_wins": 4,
+    "low_wins": 32,
+    "ties": 3,
+    "win_rate": 0.1111,
+    "wilson95": [
+     0.0441,
+     0.2532
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 25,
+      "decided": 23,
+      "high_wins": 3,
+      "low_wins": 20,
+      "ties": 2,
+      "win_rate": 0.1304,
+      "wilson95": [
+       0.0454,
+       0.3213
+      ],
+      "win_rate_exact": 0.13043478260869565,
+      "wilson_95_exact": [
+       0.04537576514344702,
+       0.32127897973018194
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 12,
+      "high_wins": 1,
+      "low_wins": 11,
+      "ties": 1,
+      "win_rate": 0.0833,
+      "wilson95": [
+       0.0149,
+       0.3539
+      ],
+      "win_rate_exact": 0.08333333333333333,
+      "wilson_95_exact": [
+       0.014864709450773478,
+       0.35388592179859524
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 0,
+      "low_wins": 1,
+      "ties": 0,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.7934567085261071
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.61,
+    "win_rate_exact": 0.1111111111111111,
+    "wilson_95_exact": [
+     0.04406568908741834,
+     0.2531512901503632
+    ]
+   }
+  },
+  "high_passes_distilbert": {
+   "claude-opus-5-5|documented": {
+    "pairs": 46,
+    "decided": 43,
+    "high_wins": 7,
+    "low_wins": 36,
+    "ties": 3,
+    "win_rate": 0.1628,
+    "wilson95": [
+     0.0812,
+     0.2997
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 29,
+      "decided": 28,
+      "high_wins": 5,
+      "low_wins": 23,
+      "ties": 1,
+      "win_rate": 0.1786,
+      "wilson95": [
+       0.0788,
+       0.3559
+      ],
+      "win_rate_exact": 0.17857142857142858,
+      "wilson_95_exact": [
+       0.0787838582943011,
+       0.355917915485911
+      ]
+     },
+     "high_shorter": {
+      "pairs": 14,
+      "decided": 12,
+      "high_wins": 1,
+      "low_wins": 11,
+      "ties": 2,
+      "win_rate": 0.0833,
+      "wilson95": [
+       0.0149,
+       0.3539
+      ],
+      "win_rate_exact": 0.08333333333333333,
+      "wilson_95_exact": [
+       0.014864709450773478,
+       0.35388592179859524
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 4.16,
+    "win_rate_exact": 0.16279069767441862,
+    "wilson_95_exact": [
+     0.08116524502857546,
+     0.2997269533591824
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 46,
+    "decided": 41,
+    "high_wins": 6,
+    "low_wins": 35,
+    "ties": 5,
+    "win_rate": 0.1463,
+    "wilson95": [
+     0.0688,
+     0.2844
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 29,
+      "decided": 26,
+      "high_wins": 4,
+      "low_wins": 22,
+      "ties": 3,
+      "win_rate": 0.1538,
+      "wilson95": [
+       0.0615,
+       0.3353
+      ],
+      "win_rate_exact": 0.15384615384615385,
+      "wilson_95_exact": [
+       0.06149933998929477,
+       0.33531584418313565
+      ]
+     },
+     "high_shorter": {
+      "pairs": 14,
+      "decided": 12,
+      "high_wins": 1,
+      "low_wins": 11,
+      "ties": 2,
+      "win_rate": 0.0833,
+      "wilson95": [
+       0.0149,
+       0.3539
+      ],
+      "win_rate_exact": 0.08333333333333333,
+      "wilson_95_exact": [
+       0.014864709450773478,
+       0.35388592179859524
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.83,
+    "win_rate_exact": 0.14634146341463414,
+    "wilson_95_exact": [
+     0.0688415452945541,
+     0.2844375526858926
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 46,
+    "decided": 41,
+    "high_wins": 5,
+    "low_wins": 36,
+    "ties": 5,
+    "win_rate": 0.122,
+    "wilson95": [
+     0.0532,
+     0.2554
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 29,
+      "decided": 25,
+      "high_wins": 3,
+      "low_wins": 22,
+      "ties": 4,
+      "win_rate": 0.12,
+      "wilson95": [
+       0.0417,
+       0.2996
+      ],
+      "win_rate_exact": 0.12,
+      "wilson_95_exact": [
+       0.04166741357068093,
+       0.2995619218337349
+      ]
+     },
+     "high_shorter": {
+      "pairs": 14,
+      "decided": 13,
+      "high_wins": 1,
+      "low_wins": 12,
+      "ties": 1,
+      "win_rate": 0.0769,
+      "wilson95": [
+       0.0137,
+       0.3331
+      ],
+      "win_rate_exact": 0.07692307692307693,
+      "wilson_95_exact": [
+       0.013710066379696323,
+       0.3331453392824736
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.78,
+    "win_rate_exact": 0.12195121951219512,
+    "wilson_95_exact": [
+     0.053232579973408245,
+     0.25544507648844866
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 46,
+    "decided": 41,
+    "high_wins": 5,
+    "low_wins": 36,
+    "ties": 5,
+    "win_rate": 0.122,
+    "wilson95": [
+     0.0532,
+     0.2554
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 29,
+      "decided": 25,
+      "high_wins": 3,
+      "low_wins": 22,
+      "ties": 4,
+      "win_rate": 0.12,
+      "wilson95": [
+       0.0417,
+       0.2996
+      ],
+      "win_rate_exact": 0.12,
+      "wilson_95_exact": [
+       0.04166741357068093,
+       0.2995619218337349
+      ]
+     },
+     "high_shorter": {
+      "pairs": 14,
+      "decided": 13,
+      "high_wins": 1,
+      "low_wins": 12,
+      "ties": 1,
+      "win_rate": 0.0769,
+      "wilson95": [
+       0.0137,
+       0.3331
+      ],
+      "win_rate_exact": 0.07692307692307693,
+      "wilson_95_exact": [
+       0.013710066379696323,
+       0.3331453392824736
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 4.13,
+    "mean_word_difference_among_decided": 3.78,
+    "win_rate_exact": 0.12195121951219512,
+    "wilson_95_exact": [
+     0.053232579973408245,
+     0.25544507648844866
+    ]
+   }
+  },
+  "high_fails_distilbert": {
+   "claude-opus-5-5|documented": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 4,
+    "low_wins": 7,
+    "ties": 2,
+    "win_rate": 0.3636,
+    "wilson95": [
+     0.1517,
+     0.6462
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 5,
+      "decided": 5,
+      "high_wins": 2,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.4,
+      "wilson95": [
+       0.1176,
+       0.7693
+      ],
+      "win_rate_exact": 0.4,
+      "wilson_95_exact": [
+       0.1176182311592533,
+       0.769280067791163
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 2,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -0.92,
+    "mean_word_difference_among_decided": 0.27,
+    "win_rate_exact": 0.36363636363636365,
+    "wilson_95_exact": [
+     0.15166223614131383,
+     0.6462032231083628
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 13,
+    "decided": 10,
+    "high_wins": 3,
+    "low_wins": 7,
+    "ties": 3,
+    "win_rate": 0.3,
+    "wilson95": [
+     0.1078,
+     0.6032
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 5,
+      "decided": 5,
+      "high_wins": 2,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.4,
+      "wilson95": [
+       0.1176,
+       0.7693
+      ],
+      "win_rate_exact": 0.4,
+      "wilson_95_exact": [
+       0.1176182311592533,
+       0.769280067791163
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 5,
+      "high_wins": 1,
+      "low_wins": 4,
+      "ties": 3,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0362,
+       0.6245
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.03622316096978745,
+       0.6244717358814613
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -0.92,
+    "mean_word_difference_among_decided": 2.4,
+    "win_rate_exact": 0.3,
+    "wilson_95_exact": [
+     0.10778928748621183,
+     0.6032267800204347
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 13,
+    "decided": 10,
+    "high_wins": 4,
+    "low_wins": 6,
+    "ties": 3,
+    "win_rate": 0.4,
+    "wilson95": [
+     0.1682,
+     0.6873
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 5,
+      "decided": 4,
+      "high_wins": 2,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.15,
+       0.85
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.15003570882017148,
+       0.8499642911798285
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 2,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -0.92,
+    "mean_word_difference_among_decided": -5.1,
+    "win_rate_exact": 0.4,
+    "wilson_95_exact": [
+     0.16817758120350967,
+     0.6873304525498135
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 13,
+    "decided": 10,
+    "high_wins": 4,
+    "low_wins": 6,
+    "ties": 3,
+    "win_rate": 0.4,
+    "wilson95": [
+     0.1682,
+     0.6873
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 5,
+      "decided": 4,
+      "high_wins": 2,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.5,
+      "wilson95": [
+       0.15,
+       0.85
+      ],
+      "win_rate_exact": 0.5,
+      "wilson_95_exact": [
+       0.15003570882017148,
+       0.8499642911798285
+      ]
+     },
+     "high_shorter": {
+      "pairs": 8,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 2,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -0.92,
+    "mean_word_difference_among_decided": -5.1,
+    "win_rate_exact": 0.4,
+    "wilson_95_exact": [
+     0.16817758120350967,
+     0.6873304525498135
+    ]
+   }
+  },
+  "high_longer": {
+   "claude-opus-5-5|documented": {
+    "pairs": 34,
+    "decided": 33,
+    "high_wins": 7,
+    "low_wins": 26,
+    "ties": 1,
+    "win_rate": 0.2121,
+    "wilson95": [
+     0.1068,
+     0.3775
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 33,
+      "high_wins": 7,
+      "low_wins": 26,
+      "ties": 1,
+      "win_rate": 0.2121,
+      "wilson95": [
+       0.1068,
+       0.3775
+      ],
+      "win_rate_exact": 0.21212121212121213,
+      "wilson_95_exact": [
+       0.1067588656643618,
+       0.3775197758712936
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 12.85,
+    "mean_word_difference_among_decided": 12.12,
+    "win_rate_exact": 0.21212121212121213,
+    "wilson_95_exact": [
+     0.1067588656643618,
+     0.3775197758712936
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 34,
+    "decided": 31,
+    "high_wins": 6,
+    "low_wins": 25,
+    "ties": 3,
+    "win_rate": 0.1935,
+    "wilson95": [
+     0.0919,
+     0.3628
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 31,
+      "high_wins": 6,
+      "low_wins": 25,
+      "ties": 3,
+      "win_rate": 0.1935,
+      "wilson95": [
+       0.0919,
+       0.3628
+      ],
+      "win_rate_exact": 0.1935483870967742,
+      "wilson_95_exact": [
+       0.09186883586347633,
+       0.36280603555459856
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 12.85,
+    "mean_word_difference_among_decided": 12.19,
+    "win_rate_exact": 0.1935483870967742,
+    "wilson_95_exact": [
+     0.09186883586347633,
+     0.36280603555459856
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 34,
+    "decided": 29,
+    "high_wins": 5,
+    "low_wins": 24,
+    "ties": 5,
+    "win_rate": 0.1724,
+    "wilson95": [
+     0.076,
+     0.3455
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 29,
+      "high_wins": 5,
+      "low_wins": 24,
+      "ties": 5,
+      "win_rate": 0.1724,
+      "wilson95": [
+       0.076,
+       0.3455
+      ],
+      "win_rate_exact": 0.1724137931034483,
+      "wilson_95_exact": [
+       0.07597745271479928,
+       0.34548800572815114
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 12.85,
+    "mean_word_difference_among_decided": 11.79,
+    "win_rate_exact": 0.1724137931034483,
+    "wilson_95_exact": [
+     0.07597745271479928,
+     0.34548800572815114
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 34,
+    "decided": 29,
+    "high_wins": 5,
+    "low_wins": 24,
+    "ties": 5,
+    "win_rate": 0.1724,
+    "wilson95": [
+     0.076,
+     0.3455
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 34,
+      "decided": 29,
+      "high_wins": 5,
+      "low_wins": 24,
+      "ties": 5,
+      "win_rate": 0.1724,
+      "wilson95": [
+       0.076,
+       0.3455
+      ],
+      "win_rate_exact": 0.1724137931034483,
+      "wilson_95_exact": [
+       0.07597745271479928,
+       0.34548800572815114
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 12.85,
+    "mean_word_difference_among_decided": 11.79,
+    "win_rate_exact": 0.1724137931034483,
+    "wilson_95_exact": [
+     0.07597745271479928,
+     0.34548800572815114
+    ]
+   }
+  },
+  "high_shorter": {
+   "claude-opus-5-5|documented": {
+    "pairs": 22,
+    "decided": 18,
+    "high_wins": 3,
+    "low_wins": 15,
+    "ties": 4,
+    "win_rate": 0.1667,
+    "wilson95": [
+     0.0584,
+     0.3922
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 18,
+      "high_wins": 3,
+      "low_wins": 15,
+      "ties": 4,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0584,
+       0.3922
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.05836470400465757,
+       0.39222499638359243
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.77,
+    "mean_word_difference_among_decided": -12.11,
+    "win_rate_exact": 0.16666666666666666,
+    "wilson_95_exact": [
+     0.05836470400465757,
+     0.39222499638359243
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 22,
+    "decided": 17,
+    "high_wins": 2,
+    "low_wins": 15,
+    "ties": 5,
+    "win_rate": 0.1176,
+    "wilson95": [
+     0.0329,
+     0.3434
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 17,
+      "high_wins": 2,
+      "low_wins": 15,
+      "ties": 5,
+      "win_rate": 0.1176,
+      "wilson95": [
+       0.0329,
+       0.3434
+      ],
+      "win_rate_exact": 0.11764705882352941,
+      "wilson_95_exact": [
+       0.03287908001292092,
+       0.3433684249770991
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.77,
+    "mean_word_difference_among_decided": -11.59,
+    "win_rate_exact": 0.11764705882352941,
+    "wilson_95_exact": [
+     0.03287908001292092,
+     0.3433684249770991
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 22,
+    "decided": 19,
+    "high_wins": 3,
+    "low_wins": 16,
+    "ties": 3,
+    "win_rate": 0.1579,
+    "wilson95": [
+     0.0552,
+     0.3757
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 19,
+      "high_wins": 3,
+      "low_wins": 16,
+      "ties": 3,
+      "win_rate": 0.1579,
+      "wilson95": [
+       0.0552,
+       0.3757
+      ],
+      "win_rate_exact": 0.15789473684210525,
+      "wilson_95_exact": [
+       0.055203710399278266,
+       0.3756592764317668
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.77,
+    "mean_word_difference_among_decided": -12.53,
+    "win_rate_exact": 0.15789473684210525,
+    "wilson_95_exact": [
+     0.055203710399278266,
+     0.3756592764317668
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 22,
+    "decided": 19,
+    "high_wins": 3,
+    "low_wins": 16,
+    "ties": 3,
+    "win_rate": 0.1579,
+    "wilson95": [
+     0.0552,
+     0.3757
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 19,
+      "high_wins": 3,
+      "low_wins": 16,
+      "ties": 3,
+      "win_rate": 0.1579,
+      "wilson95": [
+       0.0552,
+       0.3757
+      ],
+      "win_rate_exact": 0.15789473684210525,
+      "wilson_95_exact": [
+       0.055203710399278266,
+       0.3756592764317668
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.77,
+    "mean_word_difference_among_decided": -12.53,
+    "win_rate_exact": 0.15789473684210525,
+    "wilson_95_exact": [
+     0.055203710399278266,
+     0.3756592764317668
+    ]
+   }
+  },
+  "equal_length": {
+   "claude-opus-5-5|documented": {
+    "pairs": 3,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 0,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 3,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 0,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 3,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 0,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 3,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 0,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 3,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   }
+  }
+ },
+ "tallies_0_6b": {
+  "primary": {
+   "claude-opus-5-5|documented": {
+    "pairs": 70,
+    "decided": 63,
+    "high_wins": 20,
+    "low_wins": 43,
+    "ties": 7,
+    "win_rate": 0.3175,
+    "wilson95": [
+     0.2159,
+     0.44
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 38,
+      "high_wins": 12,
+      "low_wins": 26,
+      "ties": 5,
+      "win_rate": 0.3158,
+      "wilson95": [
+       0.1908,
+       0.4746
+      ],
+      "win_rate_exact": 0.3157894736842105,
+      "wilson_95_exact": [
+       0.1908442002366664,
+       0.47456056439948513
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 24,
+      "high_wins": 7,
+      "low_wins": 17,
+      "ties": 2,
+      "win_rate": 0.2917,
+      "wilson95": [
+       0.1491,
+       0.4917
+      ],
+      "win_rate_exact": 0.2916666666666667,
+      "wilson_95_exact": [
+       0.14914460334164278,
+       0.49168063658709704
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.06,
+    "mean_word_difference_among_decided": 2.33,
+    "win_rate_exact": 0.31746031746031744,
+    "wilson_95_exact": [
+     0.21586527168091207,
+     0.44003763908124804
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 70,
+    "decided": 60,
+    "high_wins": 18,
+    "low_wins": 42,
+    "ties": 10,
+    "win_rate": 0.3,
+    "wilson95": [
+     0.199,
+     0.4251
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 35,
+      "high_wins": 10,
+      "low_wins": 25,
+      "ties": 8,
+      "win_rate": 0.2857,
+      "wilson95": [
+       0.1633,
+       0.4506
+      ],
+      "win_rate_exact": 0.2857142857142857,
+      "wilson_95_exact": [
+       0.16326363398295565,
+       0.45055248069821086
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 24,
+      "high_wins": 7,
+      "low_wins": 17,
+      "ties": 2,
+      "win_rate": 0.2917,
+      "wilson95": [
+       0.1491,
+       0.4917
+      ],
+      "win_rate_exact": 0.2916666666666667,
+      "wilson_95_exact": [
+       0.14914460334164278,
+       0.49168063658709704
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.06,
+    "mean_word_difference_among_decided": 1.05,
+    "win_rate_exact": 0.3,
+    "wilson_95_exact": [
+     0.19898010252726892,
+     0.42508946966390415
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 70,
+    "decided": 63,
+    "high_wins": 21,
+    "low_wins": 42,
+    "ties": 7,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.2295,
+     0.4563
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 39,
+      "high_wins": 14,
+      "low_wins": 25,
+      "ties": 4,
+      "win_rate": 0.359,
+      "wilson95": [
+       0.2274,
+       0.5158
+      ],
+      "win_rate_exact": 0.358974358974359,
+      "wilson_95_exact": [
+       0.22741884696491105,
+       0.515821368153105
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 23,
+      "high_wins": 6,
+      "low_wins": 17,
+      "ties": 3,
+      "win_rate": 0.2609,
+      "wilson95": [
+       0.1255,
+       0.4647
+      ],
+      "win_rate_exact": 0.2608695652173913,
+      "wilson_95_exact": [
+       0.1254844588924897,
+       0.4647039054375056
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.06,
+    "mean_word_difference_among_decided": 2.13,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.22949449812708317,
+     0.4563298986557586
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 70,
+    "decided": 63,
+    "high_wins": 21,
+    "low_wins": 42,
+    "ties": 7,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.2295,
+     0.4563
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 39,
+      "high_wins": 14,
+      "low_wins": 25,
+      "ties": 4,
+      "win_rate": 0.359,
+      "wilson95": [
+       0.2274,
+       0.5158
+      ],
+      "win_rate_exact": 0.358974358974359,
+      "wilson_95_exact": [
+       0.22741884696491105,
+       0.515821368153105
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 23,
+      "high_wins": 6,
+      "low_wins": 17,
+      "ties": 3,
+      "win_rate": 0.2609,
+      "wilson95": [
+       0.1255,
+       0.4647
+      ],
+      "win_rate_exact": 0.2608695652173913,
+      "wilson_95_exact": [
+       0.1254844588924897,
+       0.4647039054375056
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.06,
+    "mean_word_difference_among_decided": 2.13,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.22949449812708317,
+     0.4563298986557586
+    ]
+   }
+  },
+  "same_layout": {
+   "claude-opus-5-5|documented": {
+    "pairs": 57,
+    "decided": 52,
+    "high_wins": 17,
+    "low_wins": 35,
+    "ties": 5,
+    "win_rate": 0.3269,
+    "wilson95": [
+     0.2152,
+     0.4624
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 33,
+      "high_wins": 11,
+      "low_wins": 22,
+      "ties": 3,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1975,
+       0.5039
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.19750029467803698,
+       0.5039241820005003
+      ]
+     },
+     "high_shorter": {
+      "pairs": 20,
+      "decided": 18,
+      "high_wins": 5,
+      "low_wins": 13,
+      "ties": 2,
+      "win_rate": 0.2778,
+      "wilson95": [
+       0.125,
+       0.5087
+      ],
+      "win_rate_exact": 0.2777777777777778,
+      "wilson_95_exact": [
+       0.12499569146355474,
+       0.5087307754619452
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.84,
+    "mean_word_difference_among_decided": 4.31,
+    "win_rate_exact": 0.3269230769230769,
+    "wilson_95_exact": [
+     0.2152190173110406,
+     0.46244064860111084
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 57,
+    "decided": 49,
+    "high_wins": 15,
+    "low_wins": 34,
+    "ties": 8,
+    "win_rate": 0.3061,
+    "wilson95": [
+     0.1952,
+     0.4453
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 30,
+      "high_wins": 9,
+      "low_wins": 21,
+      "ties": 6,
+      "win_rate": 0.3,
+      "wilson95": [
+       0.1666,
+       0.4788
+      ],
+      "win_rate_exact": 0.3,
+      "wilson_95_exact": [
+       0.16664562643958933,
+       0.4787612101166018
+      ]
+     },
+     "high_shorter": {
+      "pairs": 20,
+      "decided": 18,
+      "high_wins": 5,
+      "low_wins": 13,
+      "ties": 2,
+      "win_rate": 0.2778,
+      "wilson95": [
+       0.125,
+       0.5087
+      ],
+      "win_rate_exact": 0.2777777777777778,
+      "wilson_95_exact": [
+       0.12499569146355474,
+       0.5087307754619452
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.84,
+    "mean_word_difference_among_decided": 2.86,
+    "win_rate_exact": 0.30612244897959184,
+    "wilson_95_exact": [
+     0.1951532349314748,
+     0.4452815740069374
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 57,
+    "decided": 51,
+    "high_wins": 18,
+    "low_wins": 33,
+    "ties": 6,
+    "win_rate": 0.3529,
+    "wilson95": [
+     0.2363,
+     0.4901
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 33,
+      "high_wins": 13,
+      "low_wins": 20,
+      "ties": 3,
+      "win_rate": 0.3939,
+      "wilson95": [
+       0.2468,
+       0.5632
+      ],
+      "win_rate_exact": 0.3939393939393939,
+      "wilson_95_exact": [
+       0.24682882231508207,
+       0.5631685719348962
+      ]
+     },
+     "high_shorter": {
+      "pairs": 20,
+      "decided": 17,
+      "high_wins": 4,
+      "low_wins": 13,
+      "ties": 3,
+      "win_rate": 0.2353,
+      "wilson95": [
+       0.0955,
+       0.4726
+      ],
+      "win_rate_exact": 0.23529411764705882,
+      "wilson_95_exact": [
+       0.0955488907167594,
+       0.47262245889171595
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.84,
+    "mean_word_difference_among_decided": 4.12,
+    "win_rate_exact": 0.35294117647058826,
+    "wilson_95_exact": [
+     0.23634305381259788,
+     0.49014195027189267
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 57,
+    "decided": 51,
+    "high_wins": 18,
+    "low_wins": 33,
+    "ties": 6,
+    "win_rate": 0.3529,
+    "wilson95": [
+     0.2363,
+     0.4901
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 33,
+      "high_wins": 13,
+      "low_wins": 20,
+      "ties": 3,
+      "win_rate": 0.3939,
+      "wilson95": [
+       0.2468,
+       0.5632
+      ],
+      "win_rate_exact": 0.3939393939393939,
+      "wilson_95_exact": [
+       0.24682882231508207,
+       0.5631685719348962
+      ]
+     },
+     "high_shorter": {
+      "pairs": 20,
+      "decided": 17,
+      "high_wins": 4,
+      "low_wins": 13,
+      "ties": 3,
+      "win_rate": 0.2353,
+      "wilson95": [
+       0.0955,
+       0.4726
+      ],
+      "win_rate_exact": 0.23529411764705882,
+      "wilson_95_exact": [
+       0.0955488907167594,
+       0.47262245889171595
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 3.84,
+    "mean_word_difference_among_decided": 4.12,
+    "win_rate_exact": 0.35294117647058826,
+    "wilson_95_exact": [
+     0.23634305381259788,
+     0.49014195027189267
+    ]
+   }
+  },
+  "both_single_block": {
+   "claude-opus-5-5|documented": {
+    "pairs": 44,
+    "decided": 41,
+    "high_wins": 14,
+    "low_wins": 27,
+    "ties": 3,
+    "win_rate": 0.3415,
+    "wilson95": [
+     0.2156,
+     0.4945
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 30,
+      "decided": 28,
+      "high_wins": 8,
+      "low_wins": 20,
+      "ties": 2,
+      "win_rate": 0.2857,
+      "wilson95": [
+       0.1525,
+       0.4706
+      ],
+      "win_rate_exact": 0.2857142857142857,
+      "wilson_95_exact": [
+       0.15253815848329969,
+       0.470596357370175
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 12,
+      "high_wins": 5,
+      "low_wins": 7,
+      "ties": 1,
+      "win_rate": 0.4167,
+      "wilson95": [
+       0.1933,
+       0.6805
+      ],
+      "win_rate_exact": 0.4166666666666667,
+      "wilson_95_exact": [
+       0.19325746190524656,
+       0.6804926643446272
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 5.43,
+    "mean_word_difference_among_decided": 5.66,
+    "win_rate_exact": 0.34146341463414637,
+    "wilson_95_exact": [
+     0.2155861736664346,
+     0.4945044564627312
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 44,
+    "decided": 38,
+    "high_wins": 12,
+    "low_wins": 26,
+    "ties": 6,
+    "win_rate": 0.3158,
+    "wilson95": [
+     0.1908,
+     0.4746
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 30,
+      "decided": 25,
+      "high_wins": 6,
+      "low_wins": 19,
+      "ties": 5,
+      "win_rate": 0.24,
+      "wilson95": [
+       0.115,
+       0.4343
+      ],
+      "win_rate_exact": 0.24,
+      "wilson_95_exact": [
+       0.11496157730326725,
+       0.43430059955238565
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 12,
+      "high_wins": 5,
+      "low_wins": 7,
+      "ties": 1,
+      "win_rate": 0.4167,
+      "wilson95": [
+       0.1933,
+       0.6805
+      ],
+      "win_rate_exact": 0.4166666666666667,
+      "wilson_95_exact": [
+       0.19325746190524656,
+       0.6804926643446272
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 5.43,
+    "mean_word_difference_among_decided": 3.89,
+    "win_rate_exact": 0.3157894736842105,
+    "wilson_95_exact": [
+     0.1908442002366664,
+     0.47456056439948513
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 44,
+    "decided": 40,
+    "high_wins": 13,
+    "low_wins": 27,
+    "ties": 4,
+    "win_rate": 0.325,
+    "wilson95": [
+     0.2008,
+     0.4798
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 30,
+      "decided": 29,
+      "high_wins": 9,
+      "low_wins": 20,
+      "ties": 1,
+      "win_rate": 0.3103,
+      "wilson95": [
+       0.1728,
+       0.4923
+      ],
+      "win_rate_exact": 0.3103448275862069,
+      "wilson_95_exact": [
+       0.17275424489768068,
+       0.49230470472718546
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 10,
+      "high_wins": 3,
+      "low_wins": 7,
+      "ties": 3,
+      "win_rate": 0.3,
+      "wilson95": [
+       0.1078,
+       0.6032
+      ],
+      "win_rate_exact": 0.3,
+      "wilson_95_exact": [
+       0.10778928748621183,
+       0.6032267800204347
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 5.43,
+    "mean_word_difference_among_decided": 6.97,
+    "win_rate_exact": 0.325,
+    "wilson_95_exact": [
+     0.20084316962661725,
+     0.4798254191110201
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 44,
+    "decided": 40,
+    "high_wins": 13,
+    "low_wins": 27,
+    "ties": 4,
+    "win_rate": 0.325,
+    "wilson95": [
+     0.2008,
+     0.4798
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 30,
+      "decided": 29,
+      "high_wins": 9,
+      "low_wins": 20,
+      "ties": 1,
+      "win_rate": 0.3103,
+      "wilson95": [
+       0.1728,
+       0.4923
+      ],
+      "win_rate_exact": 0.3103448275862069,
+      "wilson_95_exact": [
+       0.17275424489768068,
+       0.49230470472718546
+      ]
+     },
+     "high_shorter": {
+      "pairs": 13,
+      "decided": 10,
+      "high_wins": 3,
+      "low_wins": 7,
+      "ties": 3,
+      "win_rate": 0.3,
+      "wilson95": [
+       0.1078,
+       0.6032
+      ],
+      "win_rate_exact": 0.3,
+      "wilson_95_exact": [
+       0.10778928748621183,
+       0.6032267800204347
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 5.43,
+    "mean_word_difference_among_decided": 6.97,
+    "win_rate_exact": 0.325,
+    "wilson_95_exact": [
+     0.20084316962661725,
+     0.4798254191110201
+    ]
+   }
+  },
+  "both_multi_line": {
+   "claude-opus-5-5|documented": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 3,
+    "low_wins": 8,
+    "ties": 2,
+    "win_rate": 0.2727,
+    "wilson95": [
+     0.0975,
+     0.5657
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 5,
+      "high_wins": 3,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.6,
+      "wilson95": [
+       0.2307,
+       0.8824
+      ],
+      "win_rate_exact": 0.6,
+      "wilson_95_exact": [
+       0.23071993220883708,
+       0.8823817688407467
+      ]
+     },
+     "high_shorter": {
+      "pairs": 7,
+      "decided": 6,
+      "high_wins": 0,
+      "low_wins": 6,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3903
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.3903430336530645
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -1.54,
+    "mean_word_difference_among_decided": -0.73,
+    "win_rate_exact": 0.2727272727272727,
+    "wilson_95_exact": [
+     0.09745880573921467,
+     0.5656502930102463
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 3,
+    "low_wins": 8,
+    "ties": 2,
+    "win_rate": 0.2727,
+    "wilson95": [
+     0.0975,
+     0.5657
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 5,
+      "high_wins": 3,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.6,
+      "wilson95": [
+       0.2307,
+       0.8824
+      ],
+      "win_rate_exact": 0.6,
+      "wilson_95_exact": [
+       0.23071993220883708,
+       0.8823817688407467
+      ]
+     },
+     "high_shorter": {
+      "pairs": 7,
+      "decided": 6,
+      "high_wins": 0,
+      "low_wins": 6,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.3903
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.3903430336530645
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -1.54,
+    "mean_word_difference_among_decided": -0.73,
+    "win_rate_exact": 0.2727272727272727,
+    "wilson_95_exact": [
+     0.09745880573921467,
+     0.5656502930102463
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 5,
+    "low_wins": 6,
+    "ties": 2,
+    "win_rate": 0.4545,
+    "wilson95": [
+     0.2127,
+     0.7199
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 4,
+      "high_wins": 4,
+      "low_wins": 0,
+      "ties": 2,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.5101,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.5100999795960008,
+       1.0
+      ]
+     },
+     "high_shorter": {
+      "pairs": 7,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 0,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -1.54,
+    "mean_word_difference_among_decided": -6.27,
+    "win_rate_exact": 0.45454545454545453,
+    "wilson_95_exact": [
+     0.21270957543988045,
+     0.7199122443100118
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 5,
+    "low_wins": 6,
+    "ties": 2,
+    "win_rate": 0.4545,
+    "wilson95": [
+     0.2127,
+     0.7199
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 4,
+      "high_wins": 4,
+      "low_wins": 0,
+      "ties": 2,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.5101,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.5100999795960008,
+       1.0
+      ]
+     },
+     "high_shorter": {
+      "pairs": 7,
+      "decided": 7,
+      "high_wins": 1,
+      "low_wins": 6,
+      "ties": 0,
+      "win_rate": 0.1429,
+      "wilson95": [
+       0.0257,
+       0.5131
+      ],
+      "win_rate_exact": 0.14285714285714285,
+      "wilson_95_exact": [
+       0.02567895594897479,
+       0.51313450331903
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -1.54,
+    "mean_word_difference_among_decided": -6.27,
+    "win_rate_exact": 0.45454545454545453,
+    "wilson_95_exact": [
+     0.21270957543988045,
+     0.7199122443100118
+    ]
+   }
+  },
+  "different_layout": {
+   "claude-opus-5-5|documented": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 3,
+    "low_wins": 8,
+    "ties": 2,
+    "win_rate": 0.2727,
+    "wilson95": [
+     0.0975,
+     0.5657
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 7,
+      "decided": 5,
+      "high_wins": 1,
+      "low_wins": 4,
+      "ties": 2,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0362,
+       0.6245
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.03622316096978745,
+       0.6244717358814613
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -5.77,
+    "mean_word_difference_among_decided": -7.0,
+    "win_rate_exact": 0.2727272727272727,
+    "wilson_95_exact": [
+     0.09745880573921467,
+     0.5656502930102463
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 13,
+    "decided": 11,
+    "high_wins": 3,
+    "low_wins": 8,
+    "ties": 2,
+    "win_rate": 0.2727,
+    "wilson95": [
+     0.0975,
+     0.5657
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 7,
+      "decided": 5,
+      "high_wins": 1,
+      "low_wins": 4,
+      "ties": 2,
+      "win_rate": 0.2,
+      "wilson95": [
+       0.0362,
+       0.6245
+      ],
+      "win_rate_exact": 0.2,
+      "wilson_95_exact": [
+       0.03622316096978745,
+       0.6244717358814613
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -5.77,
+    "mean_word_difference_among_decided": -7.0,
+    "win_rate_exact": 0.2727272727272727,
+    "wilson_95_exact": [
+     0.09745880573921467,
+     0.5656502930102463
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 13,
+    "decided": 12,
+    "high_wins": 3,
+    "low_wins": 9,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 7,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 1,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -5.77,
+    "mean_word_difference_among_decided": -6.33,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.08894003962896138,
+     0.53231033912066
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 13,
+    "decided": 12,
+    "high_wins": 3,
+    "low_wins": 9,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 7,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 1,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -5.77,
+    "mean_word_difference_among_decided": -6.33,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.08894003962896138,
+     0.53231033912066
+    ]
+   }
+  },
+  "high_single_vs_low_multi": {
+   "claude-opus-5-5|documented": {
+    "pairs": 9,
+    "decided": 8,
+    "high_wins": 2,
+    "low_wins": 6,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 3,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.67,
+    "mean_word_difference_among_decided": -13.25,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 9,
+    "decided": 8,
+    "high_wins": 2,
+    "low_wins": 6,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 3,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.67,
+    "mean_word_difference_among_decided": -13.25,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 9,
+    "decided": 8,
+    "high_wins": 2,
+    "low_wins": 6,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 3,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.67,
+    "mean_word_difference_among_decided": -13.25,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 9,
+    "decided": 8,
+    "high_wins": 2,
+    "low_wins": 6,
+    "ties": 1,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 3,
+      "decided": 2,
+      "high_wins": 0,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.6576
+      ],
+      "win_rate_exact": 0.0,
+      "wilson_95_exact": [
+       0.0,
+       0.6576280471103807
+      ]
+     },
+     "high_shorter": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 2,
+      "low_wins": 4,
+      "ties": 0,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0968,
+       0.7
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.09676933255921683,
+       0.7000116786584712
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -11.67,
+    "mean_word_difference_among_decided": -13.25,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   }
+  },
+  "high_multi_vs_low_single": {
+   "claude-opus-5-5|documented": {
+    "pairs": 4,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 1,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 4,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 7.5,
+    "mean_word_difference_among_decided": 9.67,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 4,
+    "decided": 3,
+    "high_wins": 1,
+    "low_wins": 2,
+    "ties": 1,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 4,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 7.5,
+    "mean_word_difference_among_decided": 9.67,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.0614903152761605,
+     0.7923450448735121
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 4,
+    "decided": 4,
+    "high_wins": 1,
+    "low_wins": 3,
+    "ties": 0,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 7.5,
+    "mean_word_difference_among_decided": 7.5,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.045586062644636216,
+     0.6993639475573634
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 4,
+    "decided": 4,
+    "high_wins": 1,
+    "low_wins": 3,
+    "ties": 0,
+    "win_rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 7.5,
+    "mean_word_difference_among_decided": 7.5,
+    "win_rate_exact": 0.25,
+    "wilson_95_exact": [
+     0.045586062644636216,
+     0.6993639475573634
+    ]
+   }
+  },
+  "no_bold": {
+   "claude-opus-5-5|documented": {
+    "pairs": 56,
+    "decided": 51,
+    "high_wins": 17,
+    "low_wins": 34,
+    "ties": 5,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.2197,
+     0.4703
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 32,
+      "high_wins": 9,
+      "low_wins": 23,
+      "ties": 4,
+      "win_rate": 0.2812,
+      "wilson95": [
+       0.1556,
+       0.4537
+      ],
+      "win_rate_exact": 0.28125,
+      "wilson_95_exact": [
+       0.15564406845647866,
+       0.4537483693811179
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 18,
+      "high_wins": 7,
+      "low_wins": 11,
+      "ties": 1,
+      "win_rate": 0.3889,
+      "wilson95": [
+       0.203,
+       0.6138
+      ],
+      "win_rate_exact": 0.3888888888888889,
+      "wilson_95_exact": [
+       0.20304991926931162,
+       0.6138133141934384
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.48,
+    "mean_word_difference_among_decided": 2.55,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.21969755762722826,
+     0.4703187803351943
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 56,
+    "decided": 48,
+    "high_wins": 15,
+    "low_wins": 33,
+    "ties": 8,
+    "win_rate": 0.3125,
+    "wilson95": [
+     0.1995,
+     0.4533
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 29,
+      "high_wins": 7,
+      "low_wins": 22,
+      "ties": 7,
+      "win_rate": 0.2414,
+      "wilson95": [
+       0.1222,
+       0.4211
+      ],
+      "win_rate_exact": 0.2413793103448276,
+      "wilson_95_exact": [
+       0.12218268185062131,
+       0.4210795221832869
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 18,
+      "high_wins": 7,
+      "low_wins": 11,
+      "ties": 1,
+      "win_rate": 0.3889,
+      "wilson95": [
+       0.203,
+       0.6138
+      ],
+      "win_rate_exact": 0.3888888888888889,
+      "wilson_95_exact": [
+       0.20304991926931162,
+       0.6138133141934384
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.48,
+    "mean_word_difference_among_decided": 0.96,
+    "win_rate_exact": 0.3125,
+    "wilson_95_exact": [
+     0.19945512167731494,
+     0.4533333725049633
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 56,
+    "decided": 50,
+    "high_wins": 16,
+    "low_wins": 34,
+    "ties": 6,
+    "win_rate": 0.32,
+    "wilson95": [
+     0.2076,
+     0.4581
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 33,
+      "high_wins": 10,
+      "low_wins": 23,
+      "ties": 3,
+      "win_rate": 0.303,
+      "wilson95": [
+       0.1738,
+       0.4734
+      ],
+      "win_rate_exact": 0.30303030303030304,
+      "wilson_95_exact": [
+       0.17375347814547223,
+       0.4733845397473445
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 16,
+      "high_wins": 5,
+      "low_wins": 11,
+      "ties": 3,
+      "win_rate": 0.3125,
+      "wilson95": [
+       0.1416,
+       0.556
+      ],
+      "win_rate_exact": 0.3125,
+      "wilson_95_exact": [
+       0.14164435051961052,
+       0.5559606813326594
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.48,
+    "mean_word_difference_among_decided": 3.54,
+    "win_rate_exact": 0.32,
+    "wilson_95_exact": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 56,
+    "decided": 50,
+    "high_wins": 16,
+    "low_wins": 34,
+    "ties": 6,
+    "win_rate": 0.32,
+    "wilson95": [
+     0.2076,
+     0.4581
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 36,
+      "decided": 33,
+      "high_wins": 10,
+      "low_wins": 23,
+      "ties": 3,
+      "win_rate": 0.303,
+      "wilson95": [
+       0.1738,
+       0.4734
+      ],
+      "win_rate_exact": 0.30303030303030304,
+      "wilson_95_exact": [
+       0.17375347814547223,
+       0.4733845397473445
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 16,
+      "high_wins": 5,
+      "low_wins": 11,
+      "ties": 3,
+      "win_rate": 0.3125,
+      "wilson95": [
+       0.1416,
+       0.556
+      ],
+      "win_rate_exact": 0.3125,
+      "wilson_95_exact": [
+       0.14164435051961052,
+       0.5559606813326594
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.48,
+    "mean_word_difference_among_decided": 3.54,
+    "win_rate_exact": 0.32,
+    "wilson_95_exact": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   }
+  },
+  "clean_contrast": {
+   "claude-opus-5-5|documented": {
+    "pairs": 47,
+    "decided": 44,
+    "high_wins": 15,
+    "low_wins": 29,
+    "ties": 3,
+    "win_rate": 0.3409,
+    "wilson95": [
+     0.2188,
+     0.4886
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 27,
+      "decided": 26,
+      "high_wins": 9,
+      "low_wins": 17,
+      "ties": 1,
+      "win_rate": 0.3462,
+      "wilson95": [
+       0.1941,
+       0.5378
+      ],
+      "win_rate_exact": 0.34615384615384615,
+      "wilson_95_exact": [
+       0.19412014972852126,
+       0.5377977099036699
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 17,
+      "high_wins": 5,
+      "low_wins": 12,
+      "ties": 2,
+      "win_rate": 0.2941,
+      "wilson95": [
+       0.1328,
+       0.5313
+      ],
+      "win_rate_exact": 0.29411764705882354,
+      "wilson_95_exact": [
+       0.13279793865556402,
+       0.5313353332621391
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.45,
+    "mean_word_difference_among_decided": 3.3,
+    "win_rate_exact": 0.3409090909090909,
+    "wilson_95_exact": [
+     0.21875632628639946,
+     0.4886113202806049
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 47,
+    "decided": 42,
+    "high_wins": 14,
+    "low_wins": 28,
+    "ties": 5,
+    "win_rate": 0.3333,
+    "wilson95": [
+     0.2101,
+     0.4845
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 27,
+      "decided": 24,
+      "high_wins": 8,
+      "low_wins": 16,
+      "ties": 3,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.1797,
+       0.5329
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.17971978688379642,
+       0.5329404050591954
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 17,
+      "high_wins": 5,
+      "low_wins": 12,
+      "ties": 2,
+      "win_rate": 0.2941,
+      "wilson95": [
+       0.1328,
+       0.5313
+      ],
+      "win_rate_exact": 0.29411764705882354,
+      "wilson_95_exact": [
+       0.13279793865556402,
+       0.5313353332621391
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.45,
+    "mean_word_difference_among_decided": 2.21,
+    "win_rate_exact": 0.3333333333333333,
+    "wilson_95_exact": [
+     0.2101228076197232,
+     0.4844777298833308
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 47,
+    "decided": 43,
+    "high_wins": 15,
+    "low_wins": 28,
+    "ties": 4,
+    "win_rate": 0.3488,
+    "wilson95": [
+     0.2242,
+     0.4983
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 27,
+      "decided": 25,
+      "high_wins": 10,
+      "low_wins": 15,
+      "ties": 2,
+      "win_rate": 0.4,
+      "wilson95": [
+       0.234,
+       0.5926
+      ],
+      "win_rate_exact": 0.4,
+      "wilson_95_exact": [
+       0.23403057664190918,
+       0.5926087221487266
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 17,
+      "high_wins": 4,
+      "low_wins": 13,
+      "ties": 2,
+      "win_rate": 0.2353,
+      "wilson95": [
+       0.0955,
+       0.4726
+      ],
+      "win_rate_exact": 0.23529411764705882,
+      "wilson_95_exact": [
+       0.0955488907167594,
+       0.47262245889171595
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.45,
+    "mean_word_difference_among_decided": 2.14,
+    "win_rate_exact": 0.3488372093023256,
+    "wilson_95_exact": [
+     0.22418398748963103,
+     0.49828492902901905
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 47,
+    "decided": 43,
+    "high_wins": 15,
+    "low_wins": 28,
+    "ties": 4,
+    "win_rate": 0.3488,
+    "wilson95": [
+     0.2242,
+     0.4983
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 27,
+      "decided": 25,
+      "high_wins": 10,
+      "low_wins": 15,
+      "ties": 2,
+      "win_rate": 0.4,
+      "wilson95": [
+       0.234,
+       0.5926
+      ],
+      "win_rate_exact": 0.4,
+      "wilson_95_exact": [
+       0.23403057664190918,
+       0.5926087221487266
+      ]
+     },
+     "high_shorter": {
+      "pairs": 19,
+      "decided": 17,
+      "high_wins": 4,
+      "low_wins": 13,
+      "ties": 2,
+      "win_rate": 0.2353,
+      "wilson95": [
+       0.0955,
+       0.4726
+      ],
+      "win_rate_exact": 0.23529411764705882,
+      "wilson_95_exact": [
+       0.0955488907167594,
+       0.47262245889171595
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.45,
+    "mean_word_difference_among_decided": 2.14,
+    "win_rate_exact": 0.3488372093023256,
+    "wilson_95_exact": [
+     0.22418398748963103,
+     0.49828492902901905
+    ]
+   }
+  },
+  "high_passes_distilbert": {
+   "claude-opus-5-5|documented": {
+    "pairs": 60,
+    "decided": 53,
+    "high_wins": 18,
+    "low_wins": 35,
+    "ties": 7,
+    "win_rate": 0.3396,
+    "wilson95": [
+     0.2269,
+     0.4741
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 37,
+      "decided": 32,
+      "high_wins": 11,
+      "low_wins": 21,
+      "ties": 5,
+      "win_rate": 0.3438,
+      "wilson95": [
+       0.2041,
+       0.5169
+      ],
+      "win_rate_exact": 0.34375,
+      "wilson_95_exact": [
+       0.20410233354328552,
+       0.5168922649121406
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 6,
+      "low_wins": 14,
+      "ties": 2,
+      "win_rate": 0.3,
+      "wilson95": [
+       0.1455,
+       0.519
+      ],
+      "win_rate_exact": 0.3,
+      "wilson_95_exact": [
+       0.14547527396899385,
+       0.5189767762289793
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.28,
+    "mean_word_difference_among_decided": 2.64,
+    "win_rate_exact": 0.33962264150943394,
+    "wilson_95_exact": [
+     0.22686862857429074,
+     0.4740546388917903
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 60,
+    "decided": 50,
+    "high_wins": 16,
+    "low_wins": 34,
+    "ties": 10,
+    "win_rate": 0.32,
+    "wilson95": [
+     0.2076,
+     0.4581
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 37,
+      "decided": 29,
+      "high_wins": 9,
+      "low_wins": 20,
+      "ties": 8,
+      "win_rate": 0.3103,
+      "wilson95": [
+       0.1728,
+       0.4923
+      ],
+      "win_rate_exact": 0.3103448275862069,
+      "wilson_95_exact": [
+       0.17275424489768068,
+       0.49230470472718546
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 6,
+      "low_wins": 14,
+      "ties": 2,
+      "win_rate": 0.3,
+      "wilson95": [
+       0.1455,
+       0.519
+      ],
+      "win_rate_exact": 0.3,
+      "wilson_95_exact": [
+       0.14547527396899385,
+       0.5189767762289793
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.28,
+    "mean_word_difference_among_decided": 1.12,
+    "win_rate_exact": 0.32,
+    "wilson_95_exact": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 60,
+    "decided": 54,
+    "high_wins": 19,
+    "low_wins": 35,
+    "ties": 6,
+    "win_rate": 0.3519,
+    "wilson95": [
+     0.2382,
+     0.4852
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 37,
+      "decided": 33,
+      "high_wins": 13,
+      "low_wins": 20,
+      "ties": 4,
+      "win_rate": 0.3939,
+      "wilson95": [
+       0.2468,
+       0.5632
+      ],
+      "win_rate_exact": 0.3939393939393939,
+      "wilson_95_exact": [
+       0.24682882231508207,
+       0.5631685719348962
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 5,
+      "low_wins": 15,
+      "ties": 2,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.1119,
+       0.4687
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.11186005278940309,
+       0.4687050099580636
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.28,
+    "mean_word_difference_among_decided": 2.07,
+    "win_rate_exact": 0.35185185185185186,
+    "wilson_95_exact": [
+     0.23822831722420018,
+     0.4851541618220226
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 60,
+    "decided": 54,
+    "high_wins": 19,
+    "low_wins": 35,
+    "ties": 6,
+    "win_rate": 0.3519,
+    "wilson95": [
+     0.2382,
+     0.4852
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 37,
+      "decided": 33,
+      "high_wins": 13,
+      "low_wins": 20,
+      "ties": 4,
+      "win_rate": 0.3939,
+      "wilson95": [
+       0.2468,
+       0.5632
+      ],
+      "win_rate_exact": 0.3939393939393939,
+      "wilson_95_exact": [
+       0.24682882231508207,
+       0.5631685719348962
+      ]
+     },
+     "high_shorter": {
+      "pairs": 22,
+      "decided": 20,
+      "high_wins": 5,
+      "low_wins": 15,
+      "ties": 2,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.1119,
+       0.4687
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.11186005278940309,
+       0.4687050099580636
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 2.28,
+    "mean_word_difference_among_decided": 2.07,
+    "win_rate_exact": 0.35185185185185186,
+    "wilson_95_exact": [
+     0.23822831722420018,
+     0.4851541618220226
+    ]
+   }
+  },
+  "high_fails_distilbert": {
+   "claude-opus-5-5|documented": {
+    "pairs": 10,
+    "decided": 10,
+    "high_wins": 2,
+    "low_wins": 8,
+    "ties": 0,
+    "win_rate": 0.2,
+    "wilson95": [
+     0.0567,
+     0.5098
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.7,
+    "mean_word_difference_among_decided": 0.7,
+    "win_rate_exact": 0.2,
+    "wilson_95_exact": [
+     0.056680947980693314,
+     0.5098431532792765
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 10,
+    "decided": 10,
+    "high_wins": 2,
+    "low_wins": 8,
+    "ties": 0,
+    "win_rate": 0.2,
+    "wilson95": [
+     0.0567,
+     0.5098
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 4,
+      "high_wins": 1,
+      "low_wins": 3,
+      "ties": 0,
+      "win_rate": 0.25,
+      "wilson95": [
+       0.0456,
+       0.6994
+      ],
+      "win_rate_exact": 0.25,
+      "wilson_95_exact": [
+       0.045586062644636216,
+       0.6993639475573634
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.7,
+    "mean_word_difference_among_decided": 0.7,
+    "win_rate_exact": 0.2,
+    "wilson_95_exact": [
+     0.056680947980693314,
+     0.5098431532792765
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 10,
+    "decided": 9,
+    "high_wins": 2,
+    "low_wins": 7,
+    "ties": 1,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.0632,
+     0.5474
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.7,
+    "mean_word_difference_among_decided": 2.44,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.06322376231222723,
+     0.5474166563271946
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 10,
+    "decided": 9,
+    "high_wins": 2,
+    "low_wins": 7,
+    "ties": 1,
+    "win_rate": 0.2222,
+    "wilson95": [
+     0.0632,
+     0.5474
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 6,
+      "decided": 6,
+      "high_wins": 1,
+      "low_wins": 5,
+      "ties": 0,
+      "win_rate": 0.1667,
+      "wilson95": [
+       0.0301,
+       0.5635
+      ],
+      "win_rate_exact": 0.16666666666666666,
+      "wilson_95_exact": [
+       0.03005258587173032,
+       0.563509436563646
+      ]
+     },
+     "high_shorter": {
+      "pairs": 4,
+      "decided": 3,
+      "high_wins": 1,
+      "low_wins": 2,
+      "ties": 1,
+      "win_rate": 0.3333,
+      "wilson95": [
+       0.0615,
+       0.7923
+      ],
+      "win_rate_exact": 0.3333333333333333,
+      "wilson_95_exact": [
+       0.0614903152761605,
+       0.7923450448735121
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.7,
+    "mean_word_difference_among_decided": 2.44,
+    "win_rate_exact": 0.2222222222222222,
+    "wilson_95_exact": [
+     0.06322376231222723,
+     0.5474166563271946
+    ]
+   }
+  },
+  "high_longer": {
+   "claude-opus-5-5|documented": {
+    "pairs": 43,
+    "decided": 38,
+    "high_wins": 12,
+    "low_wins": 26,
+    "ties": 5,
+    "win_rate": 0.3158,
+    "wilson95": [
+     0.1908,
+     0.4746
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 38,
+      "high_wins": 12,
+      "low_wins": 26,
+      "ties": 5,
+      "win_rate": 0.3158,
+      "wilson95": [
+       0.1908,
+       0.4746
+      ],
+      "win_rate_exact": 0.3157894736842105,
+      "wilson_95_exact": [
+       0.1908442002366664,
+       0.47456056439948513
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 11.91,
+    "mean_word_difference_among_decided": 12.61,
+    "win_rate_exact": 0.3157894736842105,
+    "wilson_95_exact": [
+     0.1908442002366664,
+     0.47456056439948513
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 43,
+    "decided": 35,
+    "high_wins": 10,
+    "low_wins": 25,
+    "ties": 8,
+    "win_rate": 0.2857,
+    "wilson95": [
+     0.1633,
+     0.4506
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 35,
+      "high_wins": 10,
+      "low_wins": 25,
+      "ties": 8,
+      "win_rate": 0.2857,
+      "wilson95": [
+       0.1633,
+       0.4506
+      ],
+      "win_rate_exact": 0.2857142857142857,
+      "wilson_95_exact": [
+       0.16326363398295565,
+       0.45055248069821086
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 11.91,
+    "mean_word_difference_among_decided": 11.29,
+    "win_rate_exact": 0.2857142857142857,
+    "wilson_95_exact": [
+     0.16326363398295565,
+     0.45055248069821086
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 43,
+    "decided": 39,
+    "high_wins": 14,
+    "low_wins": 25,
+    "ties": 4,
+    "win_rate": 0.359,
+    "wilson95": [
+     0.2274,
+     0.5158
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 39,
+      "high_wins": 14,
+      "low_wins": 25,
+      "ties": 4,
+      "win_rate": 0.359,
+      "wilson95": [
+       0.2274,
+       0.5158
+      ],
+      "win_rate_exact": 0.358974358974359,
+      "wilson_95_exact": [
+       0.22741884696491105,
+       0.515821368153105
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 11.91,
+    "mean_word_difference_among_decided": 11.82,
+    "win_rate_exact": 0.358974358974359,
+    "wilson_95_exact": [
+     0.22741884696491105,
+     0.515821368153105
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 43,
+    "decided": 39,
+    "high_wins": 14,
+    "low_wins": 25,
+    "ties": 4,
+    "win_rate": 0.359,
+    "wilson95": [
+     0.2274,
+     0.5158
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 43,
+      "decided": 39,
+      "high_wins": 14,
+      "low_wins": 25,
+      "ties": 4,
+      "win_rate": 0.359,
+      "wilson95": [
+       0.2274,
+       0.5158
+      ],
+      "win_rate_exact": 0.358974358974359,
+      "wilson_95_exact": [
+       0.22741884696491105,
+       0.515821368153105
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 11.91,
+    "mean_word_difference_among_decided": 11.82,
+    "win_rate_exact": 0.358974358974359,
+    "wilson_95_exact": [
+     0.22741884696491105,
+     0.515821368153105
+    ]
+   }
+  },
+  "high_shorter": {
+   "claude-opus-5-5|documented": {
+    "pairs": 26,
+    "decided": 24,
+    "high_wins": 7,
+    "low_wins": 17,
+    "ties": 2,
+    "win_rate": 0.2917,
+    "wilson95": [
+     0.1491,
+     0.4917
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 24,
+      "high_wins": 7,
+      "low_wins": 17,
+      "ties": 2,
+      "win_rate": 0.2917,
+      "wilson95": [
+       0.1491,
+       0.4917
+      ],
+      "win_rate_exact": 0.2916666666666667,
+      "wilson_95_exact": [
+       0.14914460334164278,
+       0.49168063658709704
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -14.15,
+    "mean_word_difference_among_decided": -13.83,
+    "win_rate_exact": 0.2916666666666667,
+    "wilson_95_exact": [
+     0.14914460334164278,
+     0.49168063658709704
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 26,
+    "decided": 24,
+    "high_wins": 7,
+    "low_wins": 17,
+    "ties": 2,
+    "win_rate": 0.2917,
+    "wilson95": [
+     0.1491,
+     0.4917
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 24,
+      "high_wins": 7,
+      "low_wins": 17,
+      "ties": 2,
+      "win_rate": 0.2917,
+      "wilson95": [
+       0.1491,
+       0.4917
+      ],
+      "win_rate_exact": 0.2916666666666667,
+      "wilson_95_exact": [
+       0.14914460334164278,
+       0.49168063658709704
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -14.15,
+    "mean_word_difference_among_decided": -13.83,
+    "win_rate_exact": 0.2916666666666667,
+    "wilson_95_exact": [
+     0.14914460334164278,
+     0.49168063658709704
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 26,
+    "decided": 23,
+    "high_wins": 6,
+    "low_wins": 17,
+    "ties": 3,
+    "win_rate": 0.2609,
+    "wilson95": [
+     0.1255,
+     0.4647
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 23,
+      "high_wins": 6,
+      "low_wins": 17,
+      "ties": 3,
+      "win_rate": 0.2609,
+      "wilson95": [
+       0.1255,
+       0.4647
+      ],
+      "win_rate_exact": 0.2608695652173913,
+      "wilson_95_exact": [
+       0.1254844588924897,
+       0.4647039054375056
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -14.15,
+    "mean_word_difference_among_decided": -14.22,
+    "win_rate_exact": 0.2608695652173913,
+    "wilson_95_exact": [
+     0.1254844588924897,
+     0.4647039054375056
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 26,
+    "decided": 23,
+    "high_wins": 6,
+    "low_wins": 17,
+    "ties": 3,
+    "win_rate": 0.2609,
+    "wilson95": [
+     0.1255,
+     0.4647
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 26,
+      "decided": 23,
+      "high_wins": 6,
+      "low_wins": 17,
+      "ties": 3,
+      "win_rate": 0.2609,
+      "wilson95": [
+       0.1255,
+       0.4647
+      ],
+      "win_rate_exact": 0.2608695652173913,
+      "wilson_95_exact": [
+       0.1254844588924897,
+       0.4647039054375056
+      ]
+     },
+     "equal_length": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": -14.15,
+    "mean_word_difference_among_decided": -14.22,
+    "win_rate_exact": 0.2608695652173913,
+    "wilson_95_exact": [
+     0.1254844588924897,
+     0.4647039054375056
+    ]
+   }
+  },
+  "equal_length": {
+   "claude-opus-5-5|documented": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 1,
+    "low_wins": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 1.0,
+    "wilson_95_exact": [
+     0.20654329147389294,
+     1.0
+    ]
+   },
+   "claude-opus-5-5|strict": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 1,
+    "low_wins": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 1.0,
+    "wilson_95_exact": [
+     0.20654329147389294,
+     1.0
+    ]
+   },
+   "gpt-5.5|documented": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 1,
+    "low_wins": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 1.0,
+    "wilson_95_exact": [
+     0.20654329147389294,
+     1.0
+    ]
+   },
+   "gpt-5.5|strict": {
+    "pairs": 1,
+    "decided": 1,
+    "high_wins": 1,
+    "low_wins": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ],
+    "length_control": {
+     "high_longer": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "high_shorter": {
+      "pairs": 0,
+      "decided": 0,
+      "high_wins": 0,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": null,
+      "wilson95": [
+       null,
+       null
+      ],
+      "win_rate_exact": null,
+      "wilson_95_exact": [
+       null,
+       null
+      ]
+     },
+     "equal_length": {
+      "pairs": 1,
+      "decided": 1,
+      "high_wins": 1,
+      "low_wins": 0,
+      "ties": 0,
+      "win_rate": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ],
+      "win_rate_exact": 1.0,
+      "wilson_95_exact": [
+       0.20654329147389294,
+       1.0
+      ]
+     }
+    },
+    "mean_word_difference_high_minus_low": 0.0,
+    "mean_word_difference_among_decided": 0.0,
+    "win_rate_exact": 1.0,
+    "wilson_95_exact": [
+     0.20654329147389294,
+     1.0
+    ]
+   }
+  }
+ },
+ "post_hoc_for_0_6b": [
+  "same_layout",
+  "both_single_block",
+  "both_multi_line",
+  "different_layout",
+  "high_single_vs_low_multi",
+  "high_multi_vs_low_single"
+ ],
+ "model_ids_4b": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 163
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 163
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "cost_usd_4b": {
+  "spent_this_run": 2.3021,
+  "total_under_the_cap": 2.3021
+ }
+}

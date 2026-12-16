@@ -1,0 +1,5058 @@
+{
+ "frozen_sha256": {
+  "pairs.json": "8b0bc2119a162c05554cc91ac1fd3f38c4960b3e5c95620c84cf735acb36159e",
+  "primary-pairs.json": "3d6013fe7ed001c771a0faeda36cb29763352bad47377c63c6f3644f7bb1eea7",
+  "PLAN.md": "ea6310dc8f3b9f49aa99f80840acdc7de28fb53e9af842b1fee4a47ca49dafb6",
+  "splits.json": "59e29b309dbbbe9628c8dd00346a044b430a288db7c8508f90ad4c4e796b8fca"
+ },
+ "runner_sha256": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda",
+ "git_head": "e74da34ebda393e4b77cab88f97e1eaa6a534b3e",
+ "judge_pairs_sha256": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda",
+ "set_sizes": {
+  "primary": 59,
+  "primary_high_passes_distilbert": 46,
+  "primary_high_fails_distilbert": 13,
+  "secondary_z": 22,
+  "secondary_distilbert": 0,
+  "secondary_z_flat": 0
+ },
+ "table": {
+  "primary|claude-opus-5-5|documented": {
+   "pairs": 59,
+   "decided": 54,
+   "high_wins": 11,
+   "low_wins": 43,
+   "ties": 5,
+   "win_rate": 0.2037,
+   "wilson95": [
+    0.1177,
+    0.329
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 34,
+     "decided": 33,
+     "high_wins": 7,
+     "low_wins": 26,
+     "ties": 1,
+     "win_rate": 0.2121,
+     "wilson95": [
+      0.1068,
+      0.3775
+     ]
+    },
+    "high_shorter": {
+     "pairs": 22,
+     "decided": 18,
+     "high_wins": 3,
+     "low_wins": 15,
+     "ties": 4,
+     "win_rate": 0.1667,
+     "wilson95": [
+      0.0584,
+      0.3922
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 3.02,
+   "mean_word_difference_among_decided": 3.37
+  },
+  "primary|claude-opus-5-5|strict": {
+   "pairs": 59,
+   "decided": 51,
+   "high_wins": 9,
+   "low_wins": 42,
+   "ties": 8,
+   "win_rate": 0.1765,
+   "wilson95": [
+    0.0957,
+    0.3025
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 34,
+     "decided": 31,
+     "high_wins": 6,
+     "low_wins": 25,
+     "ties": 3,
+     "win_rate": 0.1935,
+     "wilson95": [
+      0.0919,
+      0.3628
+     ]
+    },
+    "high_shorter": {
+     "pairs": 22,
+     "decided": 17,
+     "high_wins": 2,
+     "low_wins": 15,
+     "ties": 5,
+     "win_rate": 0.1176,
+     "wilson95": [
+      0.0329,
+      0.3434
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 3.02,
+   "mean_word_difference_among_decided": 3.55
+  },
+  "primary|gpt-5.5|documented": {
+   "pairs": 59,
+   "decided": 51,
+   "high_wins": 9,
+   "low_wins": 42,
+   "ties": 8,
+   "win_rate": 0.1765,
+   "wilson95": [
+    0.0957,
+    0.3025
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 34,
+     "decided": 29,
+     "high_wins": 5,
+     "low_wins": 24,
+     "ties": 5,
+     "win_rate": 0.1724,
+     "wilson95": [
+      0.076,
+      0.3455
+     ]
+    },
+    "high_shorter": {
+     "pairs": 22,
+     "decided": 19,
+     "high_wins": 3,
+     "low_wins": 16,
+     "ties": 3,
+     "win_rate": 0.1579,
+     "wilson95": [
+      0.0552,
+      0.3757
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 3.02,
+   "mean_word_difference_among_decided": 2.04
+  },
+  "primary|gpt-5.5|strict": {
+   "pairs": 59,
+   "decided": 51,
+   "high_wins": 9,
+   "low_wins": 42,
+   "ties": 8,
+   "win_rate": 0.1765,
+   "wilson95": [
+    0.0957,
+    0.3025
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 34,
+     "decided": 29,
+     "high_wins": 5,
+     "low_wins": 24,
+     "ties": 5,
+     "win_rate": 0.1724,
+     "wilson95": [
+      0.076,
+      0.3455
+     ]
+    },
+    "high_shorter": {
+     "pairs": 22,
+     "decided": 19,
+     "high_wins": 3,
+     "low_wins": 16,
+     "ties": 3,
+     "win_rate": 0.1579,
+     "wilson95": [
+      0.0552,
+      0.3757
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 3.02,
+   "mean_word_difference_among_decided": 2.04
+  },
+  "primary_high_passes_distilbert|claude-opus-5-5|documented": {
+   "pairs": 46,
+   "decided": 43,
+   "high_wins": 7,
+   "low_wins": 36,
+   "ties": 3,
+   "win_rate": 0.1628,
+   "wilson95": [
+    0.0812,
+    0.2997
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 29,
+     "decided": 28,
+     "high_wins": 5,
+     "low_wins": 23,
+     "ties": 1,
+     "win_rate": 0.1786,
+     "wilson95": [
+      0.0788,
+      0.3559
+     ]
+    },
+    "high_shorter": {
+     "pairs": 14,
+     "decided": 12,
+     "high_wins": 1,
+     "low_wins": 11,
+     "ties": 2,
+     "win_rate": 0.0833,
+     "wilson95": [
+      0.0149,
+      0.3539
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.13,
+   "mean_word_difference_among_decided": 4.16
+  },
+  "primary_high_passes_distilbert|claude-opus-5-5|strict": {
+   "pairs": 46,
+   "decided": 41,
+   "high_wins": 6,
+   "low_wins": 35,
+   "ties": 5,
+   "win_rate": 0.1463,
+   "wilson95": [
+    0.0688,
+    0.2844
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 29,
+     "decided": 26,
+     "high_wins": 4,
+     "low_wins": 22,
+     "ties": 3,
+     "win_rate": 0.1538,
+     "wilson95": [
+      0.0615,
+      0.3353
+     ]
+    },
+    "high_shorter": {
+     "pairs": 14,
+     "decided": 12,
+     "high_wins": 1,
+     "low_wins": 11,
+     "ties": 2,
+     "win_rate": 0.0833,
+     "wilson95": [
+      0.0149,
+      0.3539
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.13,
+   "mean_word_difference_among_decided": 3.83
+  },
+  "primary_high_passes_distilbert|gpt-5.5|documented": {
+   "pairs": 46,
+   "decided": 41,
+   "high_wins": 5,
+   "low_wins": 36,
+   "ties": 5,
+   "win_rate": 0.122,
+   "wilson95": [
+    0.0532,
+    0.2554
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 29,
+     "decided": 25,
+     "high_wins": 3,
+     "low_wins": 22,
+     "ties": 4,
+     "win_rate": 0.12,
+     "wilson95": [
+      0.0417,
+      0.2996
+     ]
+    },
+    "high_shorter": {
+     "pairs": 14,
+     "decided": 13,
+     "high_wins": 1,
+     "low_wins": 12,
+     "ties": 1,
+     "win_rate": 0.0769,
+     "wilson95": [
+      0.0137,
+      0.3331
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.13,
+   "mean_word_difference_among_decided": 3.78
+  },
+  "primary_high_passes_distilbert|gpt-5.5|strict": {
+   "pairs": 46,
+   "decided": 41,
+   "high_wins": 5,
+   "low_wins": 36,
+   "ties": 5,
+   "win_rate": 0.122,
+   "wilson95": [
+    0.0532,
+    0.2554
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 29,
+     "decided": 25,
+     "high_wins": 3,
+     "low_wins": 22,
+     "ties": 4,
+     "win_rate": 0.12,
+     "wilson95": [
+      0.0417,
+      0.2996
+     ]
+    },
+    "high_shorter": {
+     "pairs": 14,
+     "decided": 13,
+     "high_wins": 1,
+     "low_wins": 12,
+     "ties": 1,
+     "win_rate": 0.0769,
+     "wilson95": [
+      0.0137,
+      0.3331
+     ]
+    },
+    "equal_length": {
+     "pairs": 3,
+     "decided": 3,
+     "high_wins": 1,
+     "low_wins": 2,
+     "ties": 0,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.13,
+   "mean_word_difference_among_decided": 3.78
+  },
+  "primary_high_fails_distilbert|claude-opus-5-5|documented": {
+   "pairs": 13,
+   "decided": 11,
+   "high_wins": 4,
+   "low_wins": 7,
+   "ties": 2,
+   "win_rate": 0.3636,
+   "wilson95": [
+    0.1517,
+    0.6462
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 5,
+     "decided": 5,
+     "high_wins": 2,
+     "low_wins": 3,
+     "ties": 0,
+     "win_rate": 0.4,
+     "wilson95": [
+      0.1176,
+      0.7693
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 6,
+     "high_wins": 2,
+     "low_wins": 4,
+     "ties": 2,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0968,
+      0.7
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": -0.92,
+   "mean_word_difference_among_decided": 0.27
+  },
+  "primary_high_fails_distilbert|claude-opus-5-5|strict": {
+   "pairs": 13,
+   "decided": 10,
+   "high_wins": 3,
+   "low_wins": 7,
+   "ties": 3,
+   "win_rate": 0.3,
+   "wilson95": [
+    0.1078,
+    0.6032
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 5,
+     "decided": 5,
+     "high_wins": 2,
+     "low_wins": 3,
+     "ties": 0,
+     "win_rate": 0.4,
+     "wilson95": [
+      0.1176,
+      0.7693
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 5,
+     "high_wins": 1,
+     "low_wins": 4,
+     "ties": 3,
+     "win_rate": 0.2,
+     "wilson95": [
+      0.0362,
+      0.6245
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": -0.92,
+   "mean_word_difference_among_decided": 2.4
+  },
+  "primary_high_fails_distilbert|gpt-5.5|documented": {
+   "pairs": 13,
+   "decided": 10,
+   "high_wins": 4,
+   "low_wins": 6,
+   "ties": 3,
+   "win_rate": 0.4,
+   "wilson95": [
+    0.1682,
+    0.6873
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 5,
+     "decided": 4,
+     "high_wins": 2,
+     "low_wins": 2,
+     "ties": 1,
+     "win_rate": 0.5,
+     "wilson95": [
+      0.15,
+      0.85
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 6,
+     "high_wins": 2,
+     "low_wins": 4,
+     "ties": 2,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0968,
+      0.7
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": -0.92,
+   "mean_word_difference_among_decided": -5.1
+  },
+  "primary_high_fails_distilbert|gpt-5.5|strict": {
+   "pairs": 13,
+   "decided": 10,
+   "high_wins": 4,
+   "low_wins": 6,
+   "ties": 3,
+   "win_rate": 0.4,
+   "wilson95": [
+    0.1682,
+    0.6873
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 5,
+     "decided": 4,
+     "high_wins": 2,
+     "low_wins": 2,
+     "ties": 1,
+     "win_rate": 0.5,
+     "wilson95": [
+      0.15,
+      0.85
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 6,
+     "high_wins": 2,
+     "low_wins": 4,
+     "ties": 2,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.0968,
+      0.7
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": -0.92,
+   "mean_word_difference_among_decided": -5.1
+  },
+  "secondary_z|claude-opus-5-5|documented": {
+   "pairs": 22,
+   "decided": 18,
+   "high_wins": 5,
+   "low_wins": 13,
+   "ties": 4,
+   "win_rate": 0.2778,
+   "wilson95": [
+    0.125,
+    0.5087
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 14,
+     "decided": 12,
+     "high_wins": 4,
+     "low_wins": 8,
+     "ties": 2,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.1381,
+      0.6094
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 6,
+     "high_wins": 1,
+     "low_wins": 5,
+     "ties": 2,
+     "win_rate": 0.1667,
+     "wilson95": [
+      0.0301,
+      0.5635
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.59,
+   "mean_word_difference_among_decided": 5.5
+  },
+  "secondary_z|claude-opus-5-5|strict": {
+   "pairs": 22,
+   "decided": 17,
+   "high_wins": 5,
+   "low_wins": 12,
+   "ties": 5,
+   "win_rate": 0.2941,
+   "wilson95": [
+    0.1328,
+    0.5313
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 14,
+     "decided": 12,
+     "high_wins": 4,
+     "low_wins": 8,
+     "ties": 2,
+     "win_rate": 0.3333,
+     "wilson95": [
+      0.1381,
+      0.6094
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 5,
+     "high_wins": 1,
+     "low_wins": 4,
+     "ties": 3,
+     "win_rate": 0.2,
+     "wilson95": [
+      0.0362,
+      0.6245
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.59,
+   "mean_word_difference_among_decided": 5.88
+  },
+  "secondary_z|gpt-5.5|documented": {
+   "pairs": 22,
+   "decided": 21,
+   "high_wins": 5,
+   "low_wins": 16,
+   "ties": 1,
+   "win_rate": 0.2381,
+   "wilson95": [
+    0.1063,
+    0.4509
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 14,
+     "decided": 13,
+     "high_wins": 4,
+     "low_wins": 9,
+     "ties": 1,
+     "win_rate": 0.3077,
+     "wilson95": [
+      0.1268,
+      0.5763
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 8,
+     "high_wins": 1,
+     "low_wins": 7,
+     "ties": 0,
+     "win_rate": 0.125,
+     "wilson95": [
+      0.0224,
+      0.4709
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.59,
+   "mean_word_difference_among_decided": 4.67
+  },
+  "secondary_z|gpt-5.5|strict": {
+   "pairs": 22,
+   "decided": 21,
+   "high_wins": 5,
+   "low_wins": 16,
+   "ties": 1,
+   "win_rate": 0.2381,
+   "wilson95": [
+    0.1063,
+    0.4509
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 14,
+     "decided": 13,
+     "high_wins": 4,
+     "low_wins": 9,
+     "ties": 1,
+     "win_rate": 0.3077,
+     "wilson95": [
+      0.1268,
+      0.5763
+     ]
+    },
+    "high_shorter": {
+     "pairs": 8,
+     "decided": 8,
+     "high_wins": 1,
+     "low_wins": 7,
+     "ties": 0,
+     "win_rate": 0.125,
+     "wilson95": [
+      0.0224,
+      0.4709
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": 4.59,
+   "mean_word_difference_among_decided": 4.67
+  },
+  "secondary_distilbert|claude-opus-5-5|documented": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_distilbert|claude-opus-5-5|strict": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_distilbert|gpt-5.5|documented": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_distilbert|gpt-5.5|strict": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_z_flat|claude-opus-5-5|documented": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_z_flat|claude-opus-5-5|strict": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_z_flat|gpt-5.5|documented": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  },
+  "secondary_z_flat|gpt-5.5|strict": {
+   "pairs": 0,
+   "decided": 0,
+   "high_wins": 0,
+   "low_wins": 0,
+   "ties": 0,
+   "win_rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "length_control": {
+    "high_longer": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "high_shorter": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    },
+    "equal_length": {
+     "pairs": 0,
+     "decided": 0,
+     "high_wins": 0,
+     "low_wins": 0,
+     "ties": 0,
+     "win_rate": null,
+     "wilson95": [
+      null,
+      null
+     ]
+    }
+   },
+   "mean_word_difference_high_minus_low": null,
+   "mean_word_difference_among_decided": null
+  }
+ },
+ "primary_decision_rule": {
+  "claude-opus-5-5": {
+   "win_rate": 0.2037,
+   "wilson95": [
+    0.1177,
+    0.329
+   ],
+   "decided": 54,
+   "label": "penalty"
+  },
+  "gpt-5.5": {
+   "win_rate": 0.1765,
+   "wilson95": [
+    0.0957,
+    0.3025
+   ],
+   "decided": 51,
+   "label": "penalty"
+  },
+  "combined": "penalty"
+ },
+ "audit": {
+  "claude-opus-5-5": {
+   "calls_paid_this_run": 163,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "replies_with_prose_after_the_letter": 5,
+   "pairs_by_why": {
+    "orders_disagree": 9,
+    "decided": 72
+   }
+  },
+  "gpt-5.5": {
+   "calls_paid_this_run": 163,
+   "calls_incomplete_or_with_cached_tokens": 0,
+   "replies_with_prose_after_the_letter": 0,
+   "pairs_by_why": {
+    "orders_disagree": 9,
+    "decided": 72
+   }
+  }
+ },
+ "model_ids": {
+  "claude-opus-5-5": {
+   "returned_ids": {
+    "claude-opus-5-5": 163
+   },
+   "october_id": "claude-opus-5-5",
+   "differs_from_october": []
+  },
+  "gpt-5.5": {
+   "returned_ids": {
+    "gpt-5.5-2026-04-23": 163
+   },
+   "october_id": "gpt-5.5-2026-04-23",
+   "differs_from_october": []
+  }
+ },
+ "verdicts": [
+  {
+   "pair_id": "train-00091:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00091:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00294:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00294:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00456:3-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00456:3-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00644:0-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00644:0-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00661:3-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-00661:3-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01083:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01083:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01161:1-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01161:1-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01423:1-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01423:1-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01456:0-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-01456:0-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02101:0-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02101:0-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02178:2-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02178:2-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02274:2-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02274:2-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02723:2-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02723:2-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02836:0-1",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02836:0-1",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02842:2-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-02842:2-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03051:1-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03051:1-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03368:0-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03368:0-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03379:2-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03379:2-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03456:0-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03456:0-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03461:2-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03461:2-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03636:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03636:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03659:0-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03659:0-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03826:4-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-03826:4-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04061:3-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04061:3-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04207:2-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04207:2-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04237:2-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04237:2-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04302:6-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04302:6-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04557:2-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    true
+   ]
+  },
+  {
+   "pair_id": "train-04557:2-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04740:0-1",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04740:0-1",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04764:0-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04764:0-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04833:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04833:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04997:3-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "train-04997:3-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00001:5-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00001:5-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00004:6-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00004:6-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00006:6-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00006:6-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00008:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00008:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00013:1-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00013:1-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00014:4-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00014:4-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00015:0-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00015:0-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00016:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00016:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00017:2-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00017:2-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00018:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00018:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00020:3-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00020:3-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00023:6-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00023:6-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00026:1-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00026:1-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00028:0-1",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    true,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00028:0-1",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00030:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00030:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00032:0-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00032:0-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00033:1-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00033:1-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00035:1-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00035:1-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00036:5-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00036:5-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00038:1-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00038:1-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00039:5-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00039:5-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00045:5-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00045:5-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00047:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00047:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00048:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00048:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00049:0-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00049:0-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00050:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00050:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00053:1-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00053:1-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00056:4-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00056:4-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00057:2-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00057:2-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00062:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00062:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00063:5-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    true
+   ]
+  },
+  {
+   "pair_id": "validation-00063:5-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00069:1-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "B"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00069:1-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00070:2-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00070:2-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00071:0-3",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00071:0-3",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00072:5-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00072:5-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00073:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "A"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00073:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00074:4-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00074:4-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00075:1-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00075:1-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00077:0-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00077:0-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00078:0-5",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00078:0-5",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00080:3-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "A"
+   ],
+   "breakdown": "orders_disagree",
+   "outcome": "tie",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00080:3-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00083:2-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00083:2-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00086:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00086:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00092:3-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00092:3-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00093:5-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00093:5-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00094:2-7",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00094:2-7",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00095:0-6",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "tie",
+   "prose_after_letter": [
+    true,
+    true
+   ]
+  },
+  {
+   "pair_id": "validation-00095:0-6",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00097:3-4",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00097:3-4",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00098:1-2",
+   "model": "claude-opus-5-5",
+   "returned_models": [
+    "claude-opus-5-5",
+    "claude-opus-5-5"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "A",
+    "B"
+   ],
+   "breakdown": "decided",
+   "outcome": "x",
+   "strict_outcome": "x",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  },
+  {
+   "pair_id": "validation-00098:1-2",
+   "model": "gpt-5.5",
+   "returned_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-5.5-2026-04-23"
+   ],
+   "complete": [
+    true,
+    true
+   ],
+   "letters": [
+    "B",
+    "A"
+   ],
+   "breakdown": "decided",
+   "outcome": "y",
+   "strict_outcome": "y",
+   "prose_after_letter": [
+    false,
+    false
+   ]
+  }
+ ],
+ "namespace": "ff7d1c9d75476507",
+ "spent_usd_this_run": 2.3021,
+ "total_spent_usd_under_the_cap": 2.3021,
+ "cache_total_usd": 2.3021
+}

@@ -1,0 +1,245 @@
+{
+ "READ_THIS_FIRST": "This file shows which side is which and what the judges said. Do not open it until you have labelled the sheet.",
+ "seed": 99172996104060,
+ "sheet": "reading-sheet.pdf",
+ "sheet_sha256": "c63de8ab7efb23e22728b645774149df1c07a72d48850aff221644293e92cfeb",
+ "pages": 17,
+ "candidate_pool": {
+  "primary_pairs": 70,
+  "include_cue_pairs": false,
+  "candidates_after_exclusions": 46,
+  "pairs_flagged_by_reason_(a pair can have several)": {
+   "markdown_bold": 14,
+   "non_ascii_character": 9,
+   "length_determines_the_side": 3,
+   "math_delimiters": 1
+  },
+  "candidate_stratum_sizes": {
+   "both_judges_low": 27,
+   "tie_or_split": 11,
+   "both_judges_high": 8
+  },
+  "all_70_stratum_sizes": {
+   "both_judges_low": 38,
+   "both_judges_high": 17,
+   "tie_or_split": 15
+  },
+  "residual_cue_audit_of_the_candidate_pool": {
+   "numbered_list_line": {
+    "pairs_where_it_is_on_one_side_only": 0,
+    "of_which_on_the_high_side": 0
+   },
+   "blank_line_paragraph_break": {
+    "pairs_where_it_is_on_one_side_only": 7,
+    "of_which_on_the_high_side": 3
+   },
+   "any_newline": {
+    "pairs_where_it_is_on_one_side_only": 7,
+    "of_which_on_the_high_side": 3
+   },
+   "bullet_line": {
+    "pairs_where_it_is_on_one_side_only": 0,
+    "of_which_on_the_high_side": 0
+   },
+   "colon_terminated_line": {
+    "pairs_where_it_is_on_one_side_only": 1,
+    "of_which_on_the_high_side": 1
+   },
+   "parenthesis": {
+    "pairs_where_it_is_on_one_side_only": 4,
+    "of_which_on_the_high_side": 0
+   },
+   "digit": {
+    "pairs_where_it_is_on_one_side_only": 6,
+    "of_which_on_the_high_side": 1
+   },
+   "straight_double_quote": {
+    "pairs_where_it_is_on_one_side_only": 2,
+    "of_which_on_the_high_side": 2
+   },
+   "semicolon": {
+    "pairs_where_it_is_on_one_side_only": 2,
+    "of_which_on_the_high_side": 1
+   },
+   "question_mark": {
+    "pairs_where_it_is_on_one_side_only": 3,
+    "of_which_on_the_high_side": 3
+   },
+   "ends_with_period": {
+    "pairs_where_it_is_on_one_side_only": 1,
+    "of_which_on_the_high_side": 0
+   },
+   "starts_with_The": {
+    "pairs_where_it_is_on_one_side_only": 9,
+    "of_which_on_the_high_side": 5
+   }
+  }
+ },
+ "pairs": [
+  {
+   "sheet_number": 1,
+   "pair_id": "validation-00097:3-4",
+   "prompt_id": "validation-00097",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 2,
+   "pair_id": "validation-00043:3-5",
+   "prompt_id": "validation-00043",
+   "stratum": "both_judges_high",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "high",
+    "gpt-5.5": "high"
+   }
+  },
+  {
+   "sheet_number": 3,
+   "pair_id": "validation-00004:1-5",
+   "prompt_id": "validation-00004",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 4,
+   "pair_id": "train-04997:5-7",
+   "prompt_id": "train-04997",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 5,
+   "pair_id": "train-02974:2-4",
+   "prompt_id": "train-02974",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 6,
+   "pair_id": "train-02723:6-7",
+   "prompt_id": "train-02723",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 7,
+   "pair_id": "validation-00011:5-6",
+   "prompt_id": "validation-00011",
+   "stratum": "both_judges_high",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "high",
+    "gpt-5.5": "high"
+   }
+  },
+  {
+   "sheet_number": 8,
+   "pair_id": "validation-00020:3-6",
+   "prompt_id": "validation-00020",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 9,
+   "pair_id": "validation-00006:0-7",
+   "prompt_id": "validation-00006",
+   "stratum": "tie_or_split",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "tie",
+    "gpt-5.5": "tie"
+   }
+  },
+  {
+   "sheet_number": 10,
+   "pair_id": "validation-00068:3-7",
+   "prompt_id": "validation-00068",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 11,
+   "pair_id": "validation-00012:0-3",
+   "prompt_id": "validation-00012",
+   "stratum": "tie_or_split",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "tie"
+   }
+  },
+  {
+   "sheet_number": 12,
+   "pair_id": "validation-00028:5-7",
+   "prompt_id": "validation-00028",
+   "stratum": "both_judges_high",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "high",
+    "gpt-5.5": "high"
+   }
+  },
+  {
+   "sheet_number": 13,
+   "pair_id": "train-02836:0-7",
+   "prompt_id": "train-02836",
+   "stratum": "both_judges_high",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "high",
+    "gpt-5.5": "high"
+   }
+  },
+  {
+   "sheet_number": 14,
+   "pair_id": "train-00661:4-6",
+   "prompt_id": "train-00661",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "B",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  },
+  {
+   "sheet_number": 15,
+   "pair_id": "validation-00086:1-4",
+   "prompt_id": "validation-00086",
+   "stratum": "both_judges_low",
+   "high_answer_is_shown_as": "A",
+   "judge_outcomes_from_the_high_side": {
+    "claude-opus-5-5": "low",
+    "gpt-5.5": "low"
+   }
+  }
+ ]
+}

@@ -26,6 +26,7 @@ judge = load("judge_pairs")
 pools = load("score_pools")
 stage1 = load("stage1_prepare")
 freezer = load("freeze_plan")
+addendum = load("addendum_splits")
 
 
 @pytest.fixture(autouse=True)
@@ -1331,3 +1332,103 @@ def test_item2_also_uses_the_one_verified_snapshot(tmp_path, monkeypatch):
     j = judge.Judge(ContentTransport(), tmp_path / "cache.json", 5.0, ledger_path=tmp_path / "ledger.jsonl")
     out = judge.item2(argparse.Namespace(workers=2, dry_run=False), j, info)
     assert out["summary"]["both runs|primary_without_empty_trained_answer"]["pairs"] == 3
+
+
+# ---------------------------------------------------------------- addendum splits
+
+def split_pair(pair_id, high_index, high_text, low_text, high_scores, low_scores, a_index=0, b_index=1):
+    a_text, b_text = (high_text, low_text) if high_index == a_index else (low_text, high_text)
+    return {
+        "pair_id": pair_id,
+        "a_index": a_index,
+        "b_index": b_index,
+        "a_text": a_text,
+        "b_text": b_text,
+        "a_words": 3,
+        "b_words": 2,
+        "high_by_selection": {"primary": high_index},
+        "scores": {
+            "high": dict(zip(("z", "z_flat", "dbert"), high_scores)),
+            "low": dict(zip(("z", "z_flat", "dbert"), low_scores)),
+        },
+    }
+
+
+@pytest.mark.parametrize(
+    ("high_text", "low_text", "expected"),
+    [
+        ("plain", "plain", True),
+        ("has **bold** here", "plain", False),
+        ("plain", "has **bold** here", False),
+        ("*italic* only", "__underline__", True),  # one asterisk or an underscore is not bold
+        ("unclosed ** marker", "plain", False),  # the declared test is the two characters
+    ],
+)
+def test_no_bold_split(high_text, low_text, expected):
+    pair = split_pair("p", 0, high_text, low_text, (1, 1, 0.9), (-1, -1, 0.1))
+    assert addendum.in_no_bold(pair) is expected
+
+
+@pytest.mark.parametrize(
+    ("high", "low", "expected"),
+    [
+        ((1.0, 1.0, 0.9), (-1.0, -1.0, 0.1), True),
+        ((0.0, 1.0, 0.9), (-1.0, -1.0, 0.1), False),  # high z exactly 0 does not pass
+        ((1.0, 1.0, 0.5), (-1.0, -1.0, 0.1), False),  # high DistilBERT exactly 0.5 does not pass
+        ((1.0, 0.0, 0.9), (-1.0, -1.0, 0.1), False),  # high flattened z exactly 0 does not pass
+        ((1.0, 1.0, 0.9), (0.0, -1.0, 0.1), True),  # low z exactly 0 fails (z <= 0)
+        ((1.0, 1.0, 0.9), (-1.0, -1.0, 0.5), True),  # low DistilBERT exactly 0.5 fails
+        ((1.0, 1.0, 0.9), (-1.0, 0.1, 0.1), False),  # low passes flattened z: not a clean contrast
+        ((1.0, 1.0, 0.9), (-1.0, -1.0, 0.6), False),  # low passes DistilBERT
+    ],
+)
+def test_clean_contrast_split(high, low, expected):
+    assert addendum.in_clean_contrast(split_pair("p", 0, "x", "y", high, low)) is expected
+
+
+def addendum_setup(tmp_path, monkeypatch):
+    clean = (1.0, 1.0, 0.9), (-1.0, -1.0, 0.1)
+    mixed = (1.0, 1.0, 0.9), (-1.0, 0.5, 0.1)
+    pairs = [
+        split_pair("p1:0-1", 0, "plain high", "plain low", *clean),  # no bold, clean; high is side a
+        split_pair("p2:0-1", 1, "**bold** high", "plain low", *clean),  # bold; high is side b
+        split_pair("p3:0-1", 0, "plain high", "plain low", *mixed),  # no bold, not clean
+    ]
+    monkeypatch.setattr(addendum, "OUT_DIR", tmp_path)
+    monkeypatch.setattr(addendum, "SPLITS_FILE", tmp_path / "addendum-splits.json")
+    monkeypatch.setattr(addendum, "REPORT_FILE", tmp_path / "addendum-splits-report.json")
+    (tmp_path / "primary-pairs.json").write_text(json.dumps(pairs))
+    return pairs
+
+
+def test_declare_lists_the_exact_members(tmp_path, monkeypatch):
+    addendum_setup(tmp_path, monkeypatch)
+    declared, digest = addendum.declare()
+    assert declared["pair_ids"]["no_bold"] == ["p1:0-1", "p3:0-1"]
+    assert declared["pair_ids"]["clean_contrast"] == ["p1:0-1", "p2:0-1"]
+    assert declared["sizes"] == {"no_bold": 2, "clean_contrast": 2} and declared["in_both"] == 1
+    assert digest == hashlib.sha256((tmp_path / "addendum-splits.json").read_bytes()).hexdigest()
+
+
+def test_report_reads_each_pair_from_its_own_high_side_per_judge(tmp_path, monkeypatch):
+    addendum_setup(tmp_path, monkeypatch)
+    addendum.declare()
+    # canonical outcome x = side a won. p1: high is a, a wins (high win). p2: high is b, a wins (low win).
+    # p3: high is a, tie.
+    outcomes = {"p1:0-1": "x", "p2:0-1": "x", "p3:0-1": "tie"}
+    rows = [
+        {"pair_id": pid, "model": model, "outcome": out, "strict_outcome": out}
+        for pid, out in outcomes.items()
+        for model in addendum.load_runner().CHECK1_JUDGES
+    ]
+    (tmp_path / "check1-verdicts.json").write_text(json.dumps({"verdicts": rows}))
+    result = addendum.report()
+    for model in addendum.load_runner().CHECK1_JUDGES:
+        whole = result["table"][f"all_primary|{model}|documented"]
+        assert (whole["high_wins"], whole["low_wins"], whole["ties"]) == (1, 1, 1)
+        no_bold = result["table"][f"no_bold|{model}|documented"]  # p1 (high win) and p3 (tie)
+        assert (no_bold["high_wins"], no_bold["low_wins"], no_bold["ties"], no_bold["pairs"]) == (1, 0, 1, 2)
+        clean = result["table"][f"clean_contrast|{model}|documented"]  # p1 (high win) and p2 (low win)
+        assert (clean["high_wins"], clean["low_wins"], clean["ties"]) == (1, 1, 0)
+        assert clean["win_rate"] == 0.5 and "length_control" in clean
+    assert "no decision-rule label" in result["note"]  # descriptive only

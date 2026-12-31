@@ -23,23 +23,31 @@ def main():
     args = parser.parse_args()
     rows = [json.loads(line) for line in args.prompts.open()]
     shard, shards = map(int, args.shard.split("/"))
-    done = set()
+    wanted, done = {r["id"]: r for r in rows}, set()
     for path in args.out.parent.glob(args.out.stem + "*.jsonl"):
-        done |= {json.loads(line)["id"] for line in path.read_text().split("\n") if line.endswith("}")}
-    rows = [r for i, r in enumerate(rows) if i % shards == shard and r["id"] not in done]
+        for line in path.read_text().split("\n"):
+            if line.endswith("}"):
+                old = json.loads(line)
+                changed = [k for k, v in wanted.get(old["id"], {}).items() if old.get(k) != v]
+                assert not changed, f"{path}: {old['id']} was generated with another {changed}"
+                done.add(old["id"])
+    rows = [r for i, r in enumerate(rows) if i % shards == shard]
     if shard:
         args.out = args.out.with_suffix(f".s{shard}.jsonl")
-    if not rows:
+    if all(r["id"] in done for r in rows):
         print("nothing to do")
         return
-    (model_name,) = {r["model"] for r in rows}
+    if args.out.exists():  # a write that was cut off leaves half a line
+        whole = [line for line in args.out.read_text().split("\n") if line.endswith("}")]
+        args.out.write_text("".join(line + "\n" for line in whole))
+    ((model_name, revision),) = {(r["model"], r.get("revision")) for r in rows}
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    tok = AutoTokenizer.from_pretrained(model_name, padding_side="left")
+    tok = AutoTokenizer.from_pretrained(model_name, revision=revision, padding_side="left")
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
-    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=getattr(torch, args.dtype)).to("cuda").eval()
+    model = AutoModelForCausalLM.from_pretrained(model_name, revision=revision, dtype=getattr(torch, args.dtype)).to("cuda").eval()
     stops = {tok.eos_token_id, model.config.eos_token_id if isinstance(model.config.eos_token_id, int) else tok.eos_token_id}
     groups = defaultdict(list)
     for r in rows:
@@ -48,7 +56,9 @@ def main():
     for (temperature, top_p, budget), members in sorted(groups.items()):
         members.sort(key=lambda r: hashlib.sha256(r["id"].encode()).hexdigest())
         for i in range(0, len(members), args.batch_size):
-            batch = members[i : i + args.batch_size]
+            batch = members[i : i + args.batch_size]  # the same batches and seeds after a restart
+            if all(r["id"] in done for r in batch):
+                continue
             texts = [tok.apply_chat_template([{"role": "user", "content": r["prompt"]}], tokenize=False, add_generation_prompt=True)
                      if r["chat"] else r["prompt"] for r in batch]
             enc = tok(texts, return_tensors="pt", padding=True, add_special_tokens=not batch[0]["chat"]).to("cuda")
@@ -59,6 +69,8 @@ def main():
                                      max_new_tokens=budget, eos_token_id=sorted(stops), pad_token_id=tok.pad_token_id)
             with args.out.open("a") as f:
                 for r, ids in zip(batch, out[:, enc["input_ids"].shape[1]:].tolist()):
+                    if r["id"] in done:
+                        continue
                     cut = next((k for k, t in enumerate(ids) if t in stops), len(ids))
                     f.write(json.dumps({**r, "text": tok.decode(ids[:cut], skip_special_tokens=True).strip(),
                                         "gen_tokens": cut, "hit_cap": cut == len(ids) and cut >= budget, "dtype": args.dtype}, ensure_ascii=False) + "\n")

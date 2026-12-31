@@ -83,3 +83,45 @@ def test_window_can_pick_every_run_within_the_tolerance():
     text = " ".join([sentence(99, "aa"), sentence(100, "bb"), sentence(102, "cc")])
     seen = {t.sentence_window(text, 100, random.Random(s))[0] for s in range(40)}
     assert seen == {"A", "B", "C"}
+
+
+def step2():
+    import importlib
+
+    return importlib.import_module("12_step2_score"), importlib.import_module("13_step2_tables")
+
+
+def sentences(n, words=10):
+    return " ".join(f"Sentence {'abcdefghijklmnopqrstuvwxyz'[i % 26]}{i} has " + " ".join(f"w{i}x{j}" for j in range(words - 4)) + " end." for i in range(n))
+
+
+def test_step2_shape_records_what_was_cut():
+    score, _ = step2()
+    count = lambda text: len(text.split())
+    full = score.shape(sentences(20), False, count)
+    assert full["finished"] and full["words"] == 200 and full["cut_by"] is None and not full["thrown_out"]
+    long = score.shape(sentences(40), False, count)
+    assert (long["words"], long["cut_by"], long["ended_itself"], long["over_300"], long["finished"]) == (300, "length rule", True, True, False)
+    capped = score.shape(sentences(20) + " And then it", True, count)
+    assert (capped["words"], capped["cut_by"], capped["ended_itself"], capped["unfinished_tail"]) == (200, "token limit", False, True)
+    assert score.shape(sentences(20) + " And then it", False, count)["cut_by"] == "unfinished last sentence"
+    assert score.shape(sentences(5), False, count)["thrown_out"] == "under 150 words"
+    assert score.shape("", False, count)["thrown_out"] == "empty"
+    assert score.shape(sentences(30), False, lambda t: 2 * count(t))["over_511_tokens"]
+
+
+def test_step2_loop_and_second_item():
+    score, _ = step2()
+    assert not score.is_loop(sentences(20)) and score.is_loop("the cat sat on the mat today and " * 20)
+    assert score.SECOND_ITEM.search("That is all. A reader asks: why?") and not score.SECOND_ITEM.search("Our correspondent replies: yes.")
+
+
+def test_step2_bootstrap_and_cut_mark():
+    _, tables = step2()
+    assert tables.boot([0] * 200, [2] * 200)["ci"] == [0, 0.0183]
+    c = tables.boot([1, 0] * 100, [2] * 200)
+    assert c["rate"] == 0.25 and c["ci"][0] < 0.25 < c["ci"][1]
+    raw = "# Head\n\n" + sentences(40).replace("Sentence b1 ", "**Sentence** b1 ")
+    text = " ".join(t.canonicalise(raw).split()[:101])
+    marked = tables.mark({"raw": raw, "text": text, "words": 101})
+    assert t.canonicalise(marked.split(" **[CUT]**")[0]) == text

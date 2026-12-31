@@ -1,0 +1,3224 @@
+{
+ "seed": 20270101,
+ "eli5_dropped": {
+  "link, edit note, quote or Reddit talk": 4231,
+  "title as written not found": 8596,
+  "not a question of 5-40 words": 1994,
+  "unfinished end": 709,
+  "already used in step 1": 13,
+  "script or tokens": 4
+ },
+ "eli5_questions_eligible": {
+  "150-199": 3824,
+  "200-249": 1670,
+  "250-300": 959
+ },
+ "human_texts": {
+  "eli5_answer": 200,
+  "eli5_reference": 1200,
+  "reserved_reference": 1575
+ },
+ "human_jsonl_sha256": "d604f8408a43eded457b9d2fb20e41f5935d4b88cc80f767df2152a8b960b73e",
+ "questions": [
+  {
+   "qid": "reserved:test-00363",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to linear equation concepts?",
+   "group": "openstax:openstax-osbooks-statistics-modules/m79686/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00518",
+   "set": "reserved",
+   "question": "What factors shape software library update compatibility, and how do they interact in practice?",
+   "group": "stackexchange:stackoverflow-answer-72310650",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00372",
+   "set": "reserved",
+   "question": "What should someone know about programming code support?",
+   "group": "stackexchange:stackoverflow-answer-65904343",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00343",
+   "set": "reserved",
+   "question": "What should a thorough explanation of computer programming functions cover?",
+   "group": "stackexchange:stackoverflow-answer-74298473",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00508",
+   "set": "reserved",
+   "question": "How can literary character portrayals be understood in practical terms?",
+   "group": "gutenberg:gutenberg-318",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00374",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in software version control?",
+   "group": "stackexchange:stackoverflow-answer-7167659",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00954",
+   "set": "reserved",
+   "question": "What are the main considerations in film production companies?",
+   "group": "wikimedia:wikipedia-61293007-rev-1128472946",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00836",
+   "set": "reserved",
+   "question": "How can ancient coastal regions be understood in practical terms?",
+   "group": "wikimedia:wikipedia-839658-rev-1113585638",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00102",
+   "set": "reserved",
+   "question": "How can someone analyze catholic priesthood practices from both theoretical and practical perspectives?",
+   "group": "wikimedia:wikipedia-8655005-rev-1127429000",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00565",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in industrialization effects?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m80609/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00971",
+   "set": "reserved",
+   "question": "How can someone analyze government elections process from both theoretical and practical perspectives?",
+   "group": "wikimedia:wikipedia-59979451-rev-1128453021",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00710",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of programming distribution software, and how can they be corrected?",
+   "group": "personal-blog:2014-06-27-python_data_entry_point",
+   "source": "personal-blog"
+  },
+  {
+   "qid": "reserved:test-00355",
+   "set": "reserved",
+   "question": "How can someone analyze marketing techniques from both theoretical and practical perspectives?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67747/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00588",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of software usage, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-1676690",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00648",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in programming object manipulation?",
+   "group": "stackexchange:stackoverflow-answer-68664471",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00854",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to artificial intelligence updates?",
+   "group": "blog:blog-2023-03-23-keeping-up-with-ai",
+   "source": "blog"
+  },
+  {
+   "qid": "reserved:test-00432",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to data integration principles?",
+   "group": "pmc:pmc-pmc4847581",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00833",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in statistical mean calculations?",
+   "group": "openstax:openstax-osbooks-statistics-modules/m79713/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00837",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to travel adventures?",
+   "group": "gutenberg:gutenberg-322",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00482",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in computer programming help?",
+   "group": "stackexchange:stackoverflow-answer-69517932",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00501",
+   "set": "reserved",
+   "question": "How can someone analyze programming and software development from both theoretical and practical perspectives?",
+   "group": "stackexchange:stackoverflow-answer-65132651",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00855",
+   "set": "reserved",
+   "question": "How can someone analyze software scripting operations from both theoretical and practical perspectives?",
+   "group": "stackexchange:stackoverflow-answer-67000475",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00072",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to software build troubleshooting processes?",
+   "group": "stackexchange:stackoverflow-answer-70068793",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00846",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of computing errors and solutions, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-62258285",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00186",
+   "set": "reserved",
+   "question": "How can someone analyze array slicing extraction methods from both theoretical and practical perspectives?",
+   "group": "stackexchange:stackoverflow-answer-8495740",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00281",
+   "set": "reserved",
+   "question": "How can someone analyze novel character relationships from both theoretical and practical perspectives?",
+   "group": "gutenberg:gutenberg-161",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00340",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to atomic structure?",
+   "group": "openstax:openstax-osbooks-physics-modules/m54582/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00180",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to translation challenges?",
+   "group": "gutenberg:gutenberg-272",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00391",
+   "set": "reserved",
+   "question": "What should someone know about sales technology platforms?",
+   "group": "wikimedia:wikipedia-32768675-rev-1070753033",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00553",
+   "set": "reserved",
+   "question": "What common challenges arise in national voting elections?",
+   "group": "wikimedia:wikipedia-7123326-rev-1129916966",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00953",
+   "set": "reserved",
+   "question": "What should a thorough explanation of religious education institutions cover?",
+   "group": "wikimedia:wikipedia-4469725-rev-1116637655",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00686",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing population health proximity to industrial sites?",
+   "group": "pmc:pmc-pmc5963578",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00486",
+   "set": "reserved",
+   "question": "What common challenges arise in neurological information benefits?",
+   "group": "pmc:pmc-pmc2851033",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00606",
+   "set": "reserved",
+   "question": "What factors are most important in blood vessel structure research?",
+   "group": "plos:plos-pmc3875518",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00249",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in macroeconomic objectives?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67635/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00424",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to virus detection in commercial reagents?",
+   "group": "plos:plos-pmc3243700",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00585",
+   "set": "reserved",
+   "question": "What are the main considerations in archaeological discoveries?",
+   "group": "wikimedia:wikipedia-58705639-rev-1084921889",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00168",
+   "set": "reserved",
+   "question": "What factors shape historical events, and how do they interact in practice?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m76404/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00810",
+   "set": "reserved",
+   "question": "Which core ideas help explain medical blood flow studies?",
+   "group": "plos:plos-pmc6188758",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00978",
+   "set": "reserved",
+   "question": "What should someone know about financial system optimization?",
+   "group": "arxiv:arxiv-2201.03519",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00412",
+   "set": "reserved",
+   "question": "What should a thorough explanation of web design customization cover?",
+   "group": "stackexchange:stackoverflow-answer-60099856",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00719",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of caching functionality in web development, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-70613486",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00089",
+   "set": "reserved",
+   "question": "What should a thorough explanation of cell migration mechanisms cover?",
+   "group": "plos:plos-pmc300690",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00254",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in web application rendering?",
+   "group": "stackexchange:stackoverflow-answer-36623117",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00048",
+   "set": "reserved",
+   "question": "What factors shape ssh signature types, and how do they interact in practice?",
+   "group": "stackexchange:stackoverflow-answer-69875803",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00776",
+   "set": "reserved",
+   "question": "What should a thorough explanation of software development methods cover?",
+   "group": "stackexchange:stackoverflow-answer-60820156",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00405",
+   "set": "reserved",
+   "question": "Which core ideas help explain programming questions?",
+   "group": "stackexchange:stackoverflow-answer-71699829",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00743",
+   "set": "reserved",
+   "question": "What factors are most important in environmental health safety?",
+   "group": "pmc:pmc-pmc5132643",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00544",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to biomarker analysis?",
+   "group": "pmc:pmc-pmc4937852",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00154",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to biographical stories?",
+   "group": "gutenberg:gutenberg-334",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00384",
+   "set": "reserved",
+   "question": "Which core ideas help explain disease testing methods?",
+   "group": "plos:plos-pmc3532478",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00963",
+   "set": "reserved",
+   "question": "What factors are most important in television character gender representation issues?",
+   "group": "wikimedia:wikipedia-60995601-rev-1101309328",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00209",
+   "set": "reserved",
+   "question": "What should someone know about grid stability modeling?",
+   "group": "arxiv:arxiv-2108.06585",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00214",
+   "set": "reserved",
+   "question": "How can spread syntax in programming be understood in practical terms?",
+   "group": "stackexchange:stackoverflow-answer-61683996",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00571",
+   "set": "reserved",
+   "question": "How can someone analyze athletic competition events from both theoretical and practical perspectives?",
+   "group": "wikimedia:wikipedia-47094752-rev-1106963372",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00922",
+   "set": "reserved",
+   "question": "What factors shape religious history, and how do they interact in practice?",
+   "group": "wikimedia:wikipedia-31485205-rev-1108434053",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00721",
+   "set": "reserved",
+   "question": "What factors are most important in software installation for code verification?",
+   "group": "stackexchange:stackoverflow-answer-66027571",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00005",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing votational groups and policy changes?",
+   "group": "wikimedia:wikipedia-2095450-rev-1128212550",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00602",
+   "set": "reserved",
+   "question": "How can safety study debates be understood in practical terms?",
+   "group": "pmc:pmc-pmc3261995",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00426",
+   "set": "reserved",
+   "question": "How can someone analyze react code safety practices from both theoretical and practical perspectives?",
+   "group": "stackexchange:stackoverflow-answer-66963712",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00223",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in employee motivation strategies?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67717/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00347",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to fictional novels and stories?",
+   "group": "wikimedia:wikipedia-22304534-rev-1119170617",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00546",
+   "set": "reserved",
+   "question": "What factors shape file handling systems, and how do they interact in practice?",
+   "group": "stackexchange:stackoverflow-answer-66466855",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00630",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to cell death mechanisms in sperm formation?",
+   "group": "plos:plos-pmc300886",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00025",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to programming language features?",
+   "group": "stackexchange:stackoverflow-answer-73909657",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00591",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in software programming question answering?",
+   "group": "stackexchange:stackoverflow-answer-491832",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00718",
+   "set": "reserved",
+   "question": "How can someone analyze impact of arsenicals on protein synthesis from both theoretical and practical perspectives?",
+   "group": "pmc:pmc-pmc1849912",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00367",
+   "set": "reserved",
+   "question": "Which core ideas help explain solar system formation theories?",
+   "group": "openstax:openstax-osbooks-astronomy-modules/m59823/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00136",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to neurological health research?",
+   "group": "pmc:pmc-pmc3339450",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00763",
+   "set": "reserved",
+   "question": "What should someone know about software development practice?",
+   "group": "stackexchange:stackoverflow-answer-24933117",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00381",
+   "set": "reserved",
+   "question": "How can someone analyze political union repair from both theoretical and practical perspectives?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m83528/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00289",
+   "set": "reserved",
+   "question": "What are the main considerations in military equipment historical use?",
+   "group": "wikimedia:wikipedia-5970417-rev-1088819614",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00383",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to physics theory consequences?",
+   "group": "openstax:openstax-osbooks-physics-modules/m54282/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00126",
+   "set": "reserved",
+   "question": "What factors are most important in polish village information?",
+   "group": "wikimedia:wikipedia-21732759-rev-897237581",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00411",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing software authentication methods?",
+   "group": "stackexchange:stackoverflow-answer-1571900",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00740",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing metallic material pollution consequences?",
+   "group": "pmc:pmc-pmc2799476",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00380",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing database management programming?",
+   "group": "personal-blog:2014-03-07-sqlite_in_python_tutorial",
+   "source": "personal-blog"
+  },
+  {
+   "qid": "reserved:test-00187",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to financial investment decision making strategies?",
+   "group": "arxiv:arxiv-2103.13806",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00502",
+   "set": "reserved",
+   "question": "How can statistical analysis methods be understood in practical terms?",
+   "group": "ml-q-and-ai:ml-q-and-ai-ch24",
+   "source": "ml-q-and-ai"
+  },
+  {
+   "qid": "reserved:test-00936",
+   "set": "reserved",
+   "question": "What common challenges arise in movement testing?",
+   "group": "arxiv:arxiv-2201.01323",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00185",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in computer program optimization techniques?",
+   "group": "wikimedia:wikipedia-464793-rev-1089941473",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00165",
+   "set": "reserved",
+   "question": "What are the main considerations in mathematical statistics?",
+   "group": "openstax:openstax-osbooks-statistics-modules/m79668/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00213",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in homelessness prevention programs?",
+   "group": "wikimedia:wikipedia-64958410-rev-1126648442",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00651",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of database port configuration, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-59572350",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00320",
+   "set": "reserved",
+   "question": "What common challenges arise in pain management research?",
+   "group": "pmc:pmc-pmc4695384",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00956",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of international swimming competitions, and how can they be corrected?",
+   "group": "wikimedia:wikipedia-16614891-rev-1118585706",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00359",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in brain cell activity patterns?",
+   "group": "pmc:pmc-pmc4733037",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00328",
+   "set": "reserved",
+   "question": "What should a thorough explanation of quantum information systems cover?",
+   "group": "arxiv:arxiv-2109.09571",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00608",
+   "set": "reserved",
+   "question": "What factors shape chromosome mutation study, and how do they interact in practice?",
+   "group": "plos:plos-pmc2585797",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00850",
+   "set": "reserved",
+   "question": "What should someone know about geographical locations in qatar?",
+   "group": "wikimedia:wikipedia-47141128-rev-942589338",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00143",
+   "set": "reserved",
+   "question": "What factors shape astronomical numbers, and how do they interact in practice?",
+   "group": "openstax:openstax-osbooks-astronomy-modules/m59751/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00404",
+   "set": "reserved",
+   "question": "What are the main considerations in unfinished romantic novels about personal interactions?",
+   "group": "gutenberg:gutenberg-380",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00068",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing database management systems?",
+   "group": "stackexchange:stackoverflow-answer-66375522",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00872",
+   "set": "reserved",
+   "question": "What are the main considerations in trade unions?",
+   "group": "wikimedia:wikipedia-3713524-rev-1077057970",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00118",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing programming language flow control?",
+   "group": "stackexchange:stackoverflow-answer-71763041",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00410",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to sports achievements in sicily?",
+   "group": "wikimedia:wikipedia-63926961-rev-1121131986",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00447",
+   "set": "reserved",
+   "question": "What should a thorough explanation of overwritten function usage rules cover?",
+   "group": "stackexchange:stackoverflow-answer-4471202",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00027",
+   "set": "reserved",
+   "question": "What common challenges arise in cloud computing management?",
+   "group": "stackexchange:stackoverflow-answer-73159361",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00696",
+   "set": "reserved",
+   "question": "How can someone analyze professional wrestling careers from both theoretical and practical perspectives?",
+   "group": "wikimedia:wikipedia-67351955-rev-1123067865",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00937",
+   "set": "reserved",
+   "question": "Which core ideas help explain historical policy analysis?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m84611/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00507",
+   "set": "reserved",
+   "question": "What should a thorough explanation of artificial intelligence advancements cover?",
+   "group": "arxiv-preprints:arxiv-2002.04803",
+   "source": "arxiv-preprints"
+  },
+  {
+   "qid": "reserved:test-00216",
+   "set": "reserved",
+   "question": "How can government role during industrial era be understood in practical terms?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m80624/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00966",
+   "set": "reserved",
+   "question": "What factors are most important in data collection methods?",
+   "group": "stackexchange:stackoverflow-answer-67083153",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00071",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of chromosome evolution mechanisms, and how can they be corrected?",
+   "group": "plos:plos-pmc536008",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00684",
+   "set": "reserved",
+   "question": "How can medical disease surveys be understood in practical terms?",
+   "group": "plos:plos-pmc5747442",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00059",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to energy generation education?",
+   "group": "openstax:openstax-osbooks-physics-modules/m54450/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00795",
+   "set": "reserved",
+   "question": "What should a thorough explanation of aircraft engineering cover?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67683/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00832",
+   "set": "reserved",
+   "question": "What factors shape social welfare business ventures, and how do they interact in practice?",
+   "group": "wikimedia:wikipedia-64322705-rev-1091082594",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00964",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to future day narrative descriptions?",
+   "group": "gutenberg:gutenberg-494",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00773",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing country music artists?",
+   "group": "wikimedia:wikipedia-33291536-rev-1111713868",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00520",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of human-robot collaborative manipulation safety, and how can they be corrected?",
+   "group": "arxiv:arxiv-2103.05676",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00478",
+   "set": "reserved",
+   "question": "What should someone know about weather health effects?",
+   "group": "pmc:pmc-pmc3948034",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00632",
+   "set": "reserved",
+   "question": "How can genomic binding site distribution analysis methods be understood in practical terms?",
+   "group": "plos:plos-pmc3012110",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00191",
+   "set": "reserved",
+   "question": "What should a thorough explanation of superhero graphic narratives cover?",
+   "group": "wikimedia:wikipedia-7558989-rev-1120476670",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00311",
+   "set": "reserved",
+   "question": "What should a thorough explanation of bladder health issues cover?",
+   "group": "plos:plos-pmc2588654",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00594",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of international literature exhibition event, and how can they be corrected?",
+   "group": "wikimedia:wikipedia-18688552-rev-1115918400",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00016",
+   "set": "reserved",
+   "question": "How can machine learning algorithms be explained clearly to someone encountering it for the first time?",
+   "group": "personal-blog:2015-01-11-ensemble_classifier",
+   "source": "personal-blog"
+  },
+  {
+   "qid": "reserved:test-00935",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to programming methods?",
+   "group": "stackexchange:stackoverflow-answer-541506",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00756",
+   "set": "reserved",
+   "question": "What should someone know about historical social reform?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m78842/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00064",
+   "set": "reserved",
+   "question": "What factors are most important in environmental exposure effects?",
+   "group": "pmc:pmc-pmc2137129",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00941",
+   "set": "reserved",
+   "question": "What should someone know about programming functions?",
+   "group": "stackexchange:stackoverflow-answer-1986909",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00492",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to string pattern recognition methods?",
+   "group": "stackexchange:stackoverflow-answer-9513423",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00189",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of mathematical diffusion processes, and how can they be corrected?",
+   "group": "arxiv:arxiv-2112.15129",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00901",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to virus infection mechanisms?",
+   "group": "plos:plos-pmc5231391",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00420",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in biological reproduction evolution?",
+   "group": "plos:plos-pmc539060",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00992",
+   "set": "reserved",
+   "question": "How can someone analyze biological data identification techniques from both theoretical and practical perspectives?",
+   "group": "pmc:pmc-pmc4421769",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00642",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to natural history research networks?",
+   "group": "wikimedia:wikipedia-21589040-rev-1116048524",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00314",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of s historical events, and how can they be corrected?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m84514/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00724",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to portrayal of early american culture?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m78838/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00455",
+   "set": "reserved",
+   "question": "Which core ideas help explain international relations?",
+   "group": "gutenberg:gutenberg-491",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00816",
+   "set": "reserved",
+   "question": "What common challenges arise in hockey coaching careers?",
+   "group": "wikimedia:wikipedia-69153449-rev-1052759592",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00735",
+   "set": "reserved",
+   "question": "Which core ideas help explain fictional adventure stories?",
+   "group": "gutenberg:gutenberg-308",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00243",
+   "set": "reserved",
+   "question": "How can someone analyze nutritional health science from both theoretical and practical perspectives?",
+   "group": "pmc:pmc-pmc9769400",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00596",
+   "set": "reserved",
+   "question": "What should a thorough explanation of computer science hardware acceleration cover?",
+   "group": "stackexchange:stackoverflow-answer-65333085",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00312",
+   "set": "reserved",
+   "question": "What factors shape coral reef damage effects, and how do they interact in practice?",
+   "group": "pmc:pmc-pmc5119242",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00738",
+   "set": "reserved",
+   "question": "What factors are most important in react programming framework concepts?",
+   "group": "stackexchange:stackoverflow-answer-69264685",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00547",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of css styling methods, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-72330724",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00556",
+   "set": "reserved",
+   "question": "How can someone analyze environmental disease research from both theoretical and practical perspectives?",
+   "group": "pmc:pmc-pmc3094423",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00998",
+   "set": "reserved",
+   "question": "What should a thorough explanation of human character cover?",
+   "group": "gutenberg:gutenberg-70",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00820",
+   "set": "reserved",
+   "question": "What should a thorough explanation of film production credits cover?",
+   "group": "wikimedia:wikipedia-33466552-rev-1108775487",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00169",
+   "set": "reserved",
+   "question": "Which core ideas help explain computing support services?",
+   "group": "stackexchange:stackoverflow-answer-72460696",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00468",
+   "set": "reserved",
+   "question": "Which core ideas help explain safe attribute access?",
+   "group": "stackexchange:stackoverflow-answer-684692",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00887",
+   "set": "reserved",
+   "question": "What are the main considerations in sports competitions?",
+   "group": "wikimedia:wikipedia-53730462-rev-1078068131",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00082",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing geometric mathematical structures?",
+   "group": "arxiv:arxiv-2109.05648",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00928",
+   "set": "reserved",
+   "question": "How can someone analyze diabetes research methods from both theoretical and practical perspectives?",
+   "group": "plos:plos-pmc1184228",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00579",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing laser technology development?",
+   "group": "arxiv:arxiv-2110.12117",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00352",
+   "set": "reserved",
+   "question": "What common challenges arise in historical events?",
+   "group": "wikimedia:wikipedia-173620-rev-1128500561",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00943",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to locale settings?",
+   "group": "stackexchange:stackoverflow-answer-62825776",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00250",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing software resource management?",
+   "group": "stackexchange:stackoverflow-answer-73211621",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00509",
+   "set": "reserved",
+   "question": "What common challenges arise in financial portfolio analysis?",
+   "group": "arxiv:arxiv-2112.15448",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00554",
+   "set": "reserved",
+   "question": "Which core ideas help explain legal courtroom cases?",
+   "group": "gutenberg:gutenberg-488",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00487",
+   "set": "reserved",
+   "question": "Which core ideas help explain efficient artificial intelligence training?",
+   "group": "blog:blog-2023-06-16-falcon-finetuning",
+   "source": "blog"
+  },
+  {
+   "qid": "reserved:test-00197",
+   "set": "reserved",
+   "question": "How can historical astronomy be understood in practical terms?",
+   "group": "openstax:openstax-osbooks-astronomy-modules/m59765/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00147",
+   "set": "reserved",
+   "question": "How can someone analyze knowledge organization systems from both theoretical and practical perspectives?",
+   "group": "pmc:pmc-pmc7759237",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00362",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing political leaders biography?",
+   "group": "wikimedia:wikipedia-4237840-rev-1121221908",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00803",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of educational resources, and how can they be corrected?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67653/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00152",
+   "set": "reserved",
+   "question": "Which core ideas help explain software instructions?",
+   "group": "stackexchange:stackoverflow-answer-59601778",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00939",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to probability distribution theory?",
+   "group": "openstax:openstax-osbooks-statistics-modules/m79635/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00683",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of software programming techniques, and how can they be corrected?",
+   "group": "stackexchange:stackoverflow-answer-28719292",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00693",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing wave behavior?",
+   "group": "openstax:openstax-osbooks-physics-modules/m54369/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00115",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to physics laws integration history?",
+   "group": "openstax:openstax-osbooks-astronomy-modules/m59776/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00252",
+   "set": "reserved",
+   "question": "Which core ideas help explain freight contract strategies?",
+   "group": "arxiv:arxiv-2202.02367",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00829",
+   "set": "reserved",
+   "question": "Which core ideas help explain container dependency conditions?",
+   "group": "stackexchange:stackoverflow-answer-70327319",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00495",
+   "set": "reserved",
+   "question": "What common challenges arise in opera performance?",
+   "group": "wikimedia:wikipedia-2632940-rev-1122682339",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00466",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to compiler trust mechanisms?",
+   "group": "stackexchange:stackoverflow-answer-59552002",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00049",
+   "set": "reserved",
+   "question": "What factors shape physics measurement units, and how do they interact in practice?",
+   "group": "openstax:openstax-osbooks-physics-modules/m54599/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00898",
+   "set": "reserved",
+   "question": "What are the main considerations in computer document formatting procedures?",
+   "group": "stackexchange:stackoverflow-answer-70984767",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00402",
+   "set": "reserved",
+   "question": "What are the main considerations in science fiction space exploration settings?",
+   "group": "wikimedia:wikipedia-12996382-rev-1126406772",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00210",
+   "set": "reserved",
+   "question": "How can internet history be understood in practical terms?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m84578/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00400",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing monkey attention and memory processing in brain regions?",
+   "group": "plos:plos-pmc524249",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00332",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of political compromise events, and how can they be corrected?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m78821/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00435",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in programming techniques?",
+   "group": "arxiv:arxiv-2007.04973",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00444",
+   "set": "reserved",
+   "question": "What factors are most important in dietary pattern impact?",
+   "group": "pmc:pmc-pmc8698852",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00563",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in musical artist collaborations?",
+   "group": "wikimedia:wikipedia-40120682-rev-1115843506",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00273",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to web event handling?",
+   "group": "stackexchange:stackoverflow-answer-5963688",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00221",
+   "set": "reserved",
+   "question": "How should someone evaluate competing explanations or approaches related to speech recognition technology?",
+   "group": "arxiv:arxiv-2112.05820",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00917",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of genetic research, and how can they be corrected?",
+   "group": "wikimedia:wikipedia-29966572-rev-1127758582",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00294",
+   "set": "reserved",
+   "question": "What are the main considerations in medical vaccination methods?",
+   "group": "arxiv:arxiv-2109.06453",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00952",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in programming variable behavior?",
+   "group": "stackexchange:stackoverflow-answer-500459",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00058",
+   "set": "reserved",
+   "question": "What should a thorough explanation of software development challenges cover?",
+   "group": "stackexchange:stackoverflow-answer-68866812",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00849",
+   "set": "reserved",
+   "question": "How can statistical analysis methods be explained clearly to someone encountering it for the first time?",
+   "group": "pmc:pmc-pmc4844517",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00361",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to software build errors?",
+   "group": "stackexchange:stackoverflow-answer-69935118",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00201",
+   "set": "reserved",
+   "question": "How can software development be understood in practical terms?",
+   "group": "stackexchange:stackoverflow-answer-65637213",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00103",
+   "set": "reserved",
+   "question": "What should someone know about dice gambling mechanics?",
+   "group": "openstax:openstax-osbooks-statistics-modules/m79611/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00051",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in cpp variable copying rules?",
+   "group": "stackexchange:stackoverflow-answer-4172724",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00108",
+   "set": "reserved",
+   "question": "What factors shape lynching campaign history, and how do they interact in practice?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m80611/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00561",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of government leadership roles, and how can they be corrected?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m83545/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00784",
+   "set": "reserved",
+   "question": "How can someone analyze professional sports players from both theoretical and practical perspectives?",
+   "group": "wikimedia:wikipedia-37949491-rev-1117868671",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00423",
+   "set": "reserved",
+   "question": "What should someone know about chess competition history?",
+   "group": "wikimedia:wikipedia-54234043-rev-1069016940",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00365",
+   "set": "reserved",
+   "question": "What common misconceptions affect discussions of political career history, and how can they be corrected?",
+   "group": "wikimedia:wikipedia-36693591-rev-1093145608",
+   "source": "wikimedia"
+  },
+  {
+   "qid": "reserved:test-00066",
+   "set": "reserved",
+   "question": "Which examples best illustrate the key ideas and tradeoffs in particle decay physics?",
+   "group": "arxiv:arxiv-2106.06626",
+   "source": "arxiv"
+  },
+  {
+   "qid": "reserved:test-00385",
+   "set": "reserved",
+   "question": "What should a thorough explanation of computer text processing cover?",
+   "group": "stackexchange:stackoverflow-answer-67536258",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "reserved:test-00524",
+   "set": "reserved",
+   "question": "What background, current approaches, and unresolved questions are relevant to protein aggregation treatment?",
+   "group": "pmc:pmc-pmc5743427",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00142",
+   "set": "reserved",
+   "question": "What should someone know about gene family evolution?",
+   "group": "plos:plos-pmc3528684",
+   "source": "plos"
+  },
+  {
+   "qid": "reserved:test-00047",
+   "set": "reserved",
+   "question": "How can someone analyze african american history from both theoretical and practical perspectives?",
+   "group": "openstax:openstax-osbooks-life-liberty-and-pursuit-happiness-modules/m79365/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00062",
+   "set": "reserved",
+   "question": "How can broadcast television programming be understood in practical terms?",
+   "group": "pmc:pmc-pmc1253675",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00750",
+   "set": "reserved",
+   "question": "What are the main considerations in water contamination kidney disease?",
+   "group": "pmc:pmc-pmc9770039",
+   "source": "pmc"
+  },
+  {
+   "qid": "reserved:test-00864",
+   "set": "reserved",
+   "question": "What factors are most important in accounting practices?",
+   "group": "openstax:openstax-osbooks-introduction-business-modules/m67766/index.cnxml",
+   "source": "openstax"
+  },
+  {
+   "qid": "reserved:test-00637",
+   "set": "reserved",
+   "question": "Which principles, challenges, and practical implications are most important when discussing population statistics?",
+   "group": "gutenberg:gutenberg-29",
+   "source": "gutenberg"
+  },
+  {
+   "qid": "reserved:test-00046",
+   "set": "reserved",
+   "question": "What common challenges arise in debugging object printing?",
+   "group": "stackexchange:stackoverflow-answer-957633",
+   "source": "stackexchange"
+  },
+  {
+   "qid": "eli5:clk4ps3",
+   "set": "eli5",
+   "question": "Why do we consider female chests worthy of censorship, but not male chests?",
+   "group": "eli5:clk4ps3",
+   "source": "eli5",
+   "human_words": 150,
+   "human_sha256": "45316fad5eb6cd2ce7ee33c87c61331ba55ee697e6c6a29bbc4d743a4b77fc44"
+  },
+  {
+   "qid": "eli5:cpw97ih",
+   "set": "eli5",
+   "question": "How does international law determine \"war crimes\"? Why don't they just forbid all warfare, and require diplomacy to settle all disputes?",
+   "group": "eli5:cpw97ih",
+   "source": "eli5",
+   "human_words": 192,
+   "human_sha256": "33228502842cdde087193430dfd33877b392781be6a856398cc0e6c32c86b16a"
+  },
+  {
+   "qid": "eli5:d6en701",
+   "set": "eli5",
+   "question": "Since the major network channels are already free with an antenna, why are they so restrictive for streaming?",
+   "group": "eli5:d6en701",
+   "source": "eli5",
+   "human_words": 161,
+   "human_sha256": "abacbd38038400a15d3de3a5cf6163c672142fe78cacd042693e548e66c4579f"
+  },
+  {
+   "qid": "eli5:c81ymjp",
+   "set": "eli5",
+   "question": "What is embezzlement and why is it illegal?",
+   "group": "eli5:c81ymjp",
+   "source": "eli5",
+   "human_words": 150,
+   "human_sha256": "ded7d6fe436ae1f2f07c52c5cab37d10c339b3bb7e23b0b98d344159f68795c3"
+  },
+  {
+   "qid": "eli5:dyv9x6i",
+   "set": "eli5",
+   "question": "Why do software companies (especially social media ones) change their UI very often even though it is perfectly fine, often leading to objectively worse design?",
+   "group": "eli5:dyv9x6i",
+   "source": "eli5",
+   "human_words": 174,
+   "human_sha256": "3bf8d9d2f1c1d8cf43f86f62f73cfdc8608931dc1898da368d2c9dd6510ed782"
+  },
+  {
+   "qid": "eli5:d50h3x4",
+   "set": "eli5",
+   "question": "Why do companies need to put the ® or ™ symbols beside their product names every time it is written?",
+   "group": "eli5:d50h3x4",
+   "source": "eli5",
+   "human_words": 162,
+   "human_sha256": "882e914eb96daa313214baa1b13c1b63bd63ec66dcc92fcab2fc0b799c6ce7b6"
+  },
+  {
+   "qid": "eli5:d72i3zf",
+   "set": "eli5",
+   "question": "If a brain transplant was successful, wouldn't you be saving the donor and not the recipient, because you are literally your brain?",
+   "group": "eli5:d72i3zf",
+   "source": "eli5",
+   "human_words": 181,
+   "human_sha256": "199a2681df5b4337d3eae68bd5f42ce968472f85872f30709c40fc0d9b8301c9"
+  },
+  {
+   "qid": "eli5:c5k3ur0",
+   "set": "eli5",
+   "question": "What are ketone bodies? Are they good for the brain?",
+   "group": "eli5:c5k3ur0",
+   "source": "eli5",
+   "human_words": 150,
+   "human_sha256": "0b186efc18e94fed99e9ad92fdb060b85f3c2daafedf66d15af19c0569399550"
+  },
+  {
+   "qid": "eli5:cvda92m",
+   "set": "eli5",
+   "question": "What's the difference between someone who has a learning disability and someone who's just stupid/slow/dumb?",
+   "group": "eli5:cvda92m",
+   "source": "eli5",
+   "human_words": 181,
+   "human_sha256": "5d2cd5e1f61dbf59fd9155b8ed0d853e56de149023e04a311298d886de2b41d6"
+  },
+  {
+   "qid": "eli5:ckvh1hv",
+   "set": "eli5",
+   "question": "Is there a practical reason why some brands make phones without removable battery/SDcard, or they're just fucking with us?",
+   "group": "eli5:ckvh1hv",
+   "source": "eli5",
+   "human_words": 194,
+   "human_sha256": "6caebe4e86c8fe762e54c13aed069279b68e04ff5cc3a18a84e42d1186fc5899"
+  },
+  {
+   "qid": "eli5:cz4xwi6",
+   "set": "eli5",
+   "question": "If you get shot why is it better for the bullet to go threw than to stay in the body?",
+   "group": "eli5:cz4xwi6",
+   "source": "eli5",
+   "human_words": 182,
+   "human_sha256": "5c9d72dcaed745254f13b6bcaa3cfb0e01d34a9721de7aa47bee9eb2104d51fe"
+  },
+  {
+   "qid": "eli5:ecv2x5k",
+   "set": "eli5",
+   "question": "How do tsunamis work? Like when they say to run when \"the water is receding,\" what do they mean?",
+   "group": "eli5:ecv2x5k",
+   "source": "eli5",
+   "human_words": 151,
+   "human_sha256": "234b7479be4d748d0f988e8fb957be8691d46c61d6f0b6071f314842b8eaab42"
+  },
+  {
+   "qid": "eli5:ehsafk5",
+   "set": "eli5",
+   "question": "How are our Phones so resistant to bugs, viruses, and crashing, when compared to a Computer?",
+   "group": "eli5:ehsafk5",
+   "source": "eli5",
+   "human_words": 161,
+   "human_sha256": "6653023defb1f71294d5e466cd82697a14d17972ee9594b733edb1b4c29c75a7"
+  },
+  {
+   "qid": "eli5:ee043cg",
+   "set": "eli5",
+   "question": "What factors could prevent a cult from registering as a religion?",
+   "group": "eli5:ee043cg",
+   "source": "eli5",
+   "human_words": 151,
+   "human_sha256": "9e61129167dfb4759f23c2c26b6048e5bd1b4d6aa5b07806e74d5b1f7e6bdf30"
+  },
+  {
+   "qid": "eli5:ctqfofm",
+   "set": "eli5",
+   "question": "There's always allegations about sportsmen 'doping' before an event. Why not allow doping so everyone has the same advantage?",
+   "group": "eli5:ctqfofm",
+   "source": "eli5",
+   "human_words": 150,
+   "human_sha256": "a12ed713647b42035ed4ef1bf5464e301ecc7b116478783b011698466eb025fe"
+  },
+  {
+   "qid": "eli5:dd83zay",
+   "set": "eli5",
+   "question": "Why Does Every Contemporary Christian Rock Band Sound Like A U2 Tribute?",
+   "group": "eli5:dd83zay",
+   "source": "eli5",
+   "human_words": 173,
+   "human_sha256": "c7b24fb3680b3dec9636c56a95bfa2ba0368b1e34137fe28f96c7b1e86f8cc65"
+  },
+  {
+   "qid": "eli5:e8g235h",
+   "set": "eli5",
+   "question": "Why does diamond conduct heat better than graphite?",
+   "group": "eli5:e8g235h",
+   "source": "eli5",
+   "human_words": 173,
+   "human_sha256": "9197c5cbaf41fd81a6cbc51ddc7ca178cefcdda7f56e1602d44b9975bd864f36"
+  },
+  {
+   "qid": "eli5:d8crdyj",
+   "set": "eli5",
+   "question": "How do Eastern European countries provide blazing fast internet at cheap prices to their citizens, while I pay Comcast and arm and a leg for crappy internet that is much slower than advertised?",
+   "group": "eli5:d8crdyj",
+   "source": "eli5",
+   "human_words": 194,
+   "human_sha256": "2e8a29d72bf2e3f81ed7e67297ce0c0330ebc50005254db7b24c2c1b8517d4da"
+  },
+  {
+   "qid": "eli5:d71gf3o",
+   "set": "eli5",
+   "question": "Why is the back of my tongue a greyish yellow color?",
+   "group": "eli5:d71gf3o",
+   "source": "eli5",
+   "human_words": 172,
+   "human_sha256": "cfa386ea703e7431a9586cf7b82ffe239d0d0e7389b485a7578f13fae2b52592"
+  },
+  {
+   "qid": "eli5:ct9gdff",
+   "set": "eli5",
+   "question": "How do animators with different styles still make their cartoon consistent with the rest of their team?",
+   "group": "eli5:ct9gdff",
+   "source": "eli5",
+   "human_words": 184,
+   "human_sha256": "69cac476bbe2aa8bdc5e9680b609f2700c3363317116bf8cb9a4d67c9a094497"
+  },
+  {
+   "qid": "eli5:dierd6v",
+   "set": "eli5",
+   "question": "What are annuities, what are the different types, and what are the differences within them? How can they be used to advance one financially?",
+   "group": "eli5:dierd6v",
+   "source": "eli5",
+   "human_words": 184,
+   "human_sha256": "3c80d1d488c4e3d1d030692642a9cdcbed445f6d179103cda23e0baa2a0b3301"
+  },
+  {
+   "qid": "eli5:devsbhe",
+   "set": "eli5",
+   "question": "How does Flint, MI still not have clean water?",
+   "group": "eli5:devsbhe",
+   "source": "eli5",
+   "human_words": 151,
+   "human_sha256": "3e20baf21929eafe8a4a1b5df3c06235fb9f6914a82fcb56712b78dea764a184"
+  },
+  {
+   "qid": "eli5:ect0vp8",
+   "set": "eli5",
+   "question": "About what pixelation do my eyes see at?",
+   "group": "eli5:ect0vp8",
+   "source": "eli5",
+   "human_words": 158,
+   "human_sha256": "0a601bd15d8d74ed07a2a7a27ff43016b6dc5c9c6a766b21242e1f5cc86f991a"
+  },
+  {
+   "qid": "eli5:cplatbw",
+   "set": "eli5",
+   "question": "What is going on with Isreal and why are we talking about them so much lately?",
+   "group": "eli5:cplatbw",
+   "source": "eli5",
+   "human_words": 155,
+   "human_sha256": "38d4c1f709f783cd5dd44787a36c893f006db8bc9e76cc111682664a1a8fc336"
+  },
+  {
+   "qid": "eli5:dlrmhmc",
+   "set": "eli5",
+   "question": "How do people who find glitches and cheats in games that you need to do a sequence of completely random and irrelevant stuff, find the glitches?",
+   "group": "eli5:dlrmhmc",
+   "source": "eli5",
+   "human_words": 183,
+   "human_sha256": "2423eb153be8e7b701eeed37656c0a6b6a82500e2f16a2478934442dd202226d"
+  },
+  {
+   "qid": "eli5:cbsecic",
+   "set": "eli5",
+   "question": "Why is it so hard to keep endangered species from going extinct? Can't we just capture and inseminate them to create more?",
+   "group": "eli5:cbsecic",
+   "source": "eli5",
+   "human_words": 155,
+   "human_sha256": "74be14933d478b001071f6dbb5bf0889e901f961f5673b785ad5632f4649e910"
+  },
+  {
+   "qid": "eli5:d17t529",
+   "set": "eli5",
+   "question": "Article says that more coin flips are required to get 'two in a row' than 'heads followed by tails'. Why?",
+   "group": "eli5:d17t529",
+   "source": "eli5",
+   "human_words": 158,
+   "human_sha256": "52b5fb39fddd2a515ad6bfce40aefe8e9d3e0671ec2c589e92b82db5f4f25e09"
+  },
+  {
+   "qid": "eli5:d1vuml0",
+   "set": "eli5",
+   "question": "What exactly are the men in the DOT (dept of transportation) doing when they set up their tripods on the side of the roads?",
+   "group": "eli5:d1vuml0",
+   "source": "eli5",
+   "human_words": 153,
+   "human_sha256": "ca246fd59c352455dc906456ab6cac9a629d283e3a676aab7cacd329fe7dcf5a"
+  },
+  {
+   "qid": "eli5:e21ktov",
+   "set": "eli5",
+   "question": "What is vision like for animals with eyes that face directly away from each other (i.e. fish, some birds)?",
+   "group": "eli5:e21ktov",
+   "source": "eli5",
+   "human_words": 152,
+   "human_sha256": "8686188db82c9983f75faef900db09d54aa40a5cf31c927455d4f65413b2448f"
+  },
+  {
+   "qid": "eli5:dp70arx",
+   "set": "eli5",
+   "question": "How does video and image stabilization technology work in our smartphones on such a small scale?",
+   "group": "eli5:dp70arx",
+   "source": "eli5",
+   "human_words": 195,
+   "human_sha256": "4fa3a059b89b6461d8d74012ac4f85b881d9211d05fe36d5050252383b2f3394"
+  },
+  {
+   "qid": "eli5:errn3wd",
+   "set": "eli5",
+   "question": "Why, with all our advancements in telecommunications and phone technology, has phone call audio quality stayed virtually the same as ten or twenty years ago?",
+   "group": "eli5:errn3wd",
+   "source": "eli5",
+   "human_words": 163,
+   "human_sha256": "5f91f2357cf30cb355e967cd01899d41c053b7e9f404142c9ca867e9f9e80580"
+  },
+  {
+   "qid": "eli5:c9zw9ff",
+   "set": "eli5",
+   "question": "Why are objects in my car mirror closer than they appear? What's the point of that?",
+   "group": "eli5:c9zw9ff",
+   "source": "eli5",
+   "human_words": 164,
+   "human_sha256": "2e7d16c1036dc92243e834d71e4a7ed4484035504cd9c50467d8a3afbd4808f4"
+  },
+  {
+   "qid": "eli5:dzaiode",
+   "set": "eli5",
+   "question": "I understand that plants (specifically flowers) are killed when we cut them from their original location, but how does placing them in vases of water and plant food keep them alive for a little longer?",
+   "group": "eli5:dzaiode",
+   "source": "eli5",
+   "human_words": 151,
+   "human_sha256": "96917d4615473ea1395ed3e309285c10d58ccd71f097b77461c56d3e890d315e"
+  },
+  {
+   "qid": "eli5:c89580n",
+   "set": "eli5",
+   "question": "What is \"eye movement desensitization and reprocessing?\" treatment for PTSD?",
+   "group": "eli5:c89580n",
+   "source": "eli5",
+   "human_words": 181,
+   "human_sha256": "d92b4796620a48a62af46e875dcb44e6daa38ba342318728a8e39a949a6bb763"
+  },
+  {
+   "qid": "eli5:csccilw",
+   "set": "eli5",
+   "question": "Why do I need electrolytes? What do they do? Why would I spend extra on special water?",
+   "group": "eli5:csccilw",
+   "source": "eli5",
+   "human_words": 199,
+   "human_sha256": "54bbd8a5b2caa9e00bc09c374d0ef022deebcacdd38336f965a652408896e7a0"
+  },
+  {
+   "qid": "eli5:ed5cuo5",
+   "set": "eli5",
+   "question": "Why is some abstract art like a Jackson Pollock is considered a masterpiece by experts, but to most people is just splashy paint on a sheet?",
+   "group": "eli5:ed5cuo5",
+   "source": "eli5",
+   "human_words": 152,
+   "human_sha256": "ee4e93f59ad04bff0c1c0b66b7e9eece74693e0af3568b04ea029b5799ad8dd8"
+  },
+  {
+   "qid": "eli5:ctfyehs",
+   "set": "eli5",
+   "question": "Why doesn't/can't Russia annex Eastern-Ukraine the same way they annexed Crimea?",
+   "group": "eli5:ctfyehs",
+   "source": "eli5",
+   "human_words": 184,
+   "human_sha256": "e7f81c8d6178d7fe40524df6d7d1fa12a50e17cb977cf1d63cc4194ece3a544c"
+  },
+  {
+   "qid": "eli5:cknv3e2",
+   "set": "eli5",
+   "question": "How planet's rotation affects on day length? How is that related? And If I lived on 12-days-planet, then my age will be half?",
+   "group": "eli5:cknv3e2",
+   "source": "eli5",
+   "human_words": 174,
+   "human_sha256": "9119fc11fac7f3ceca5984ce495bbc0f476039de9ffc6660c6b53aabf0f15456"
+  },
+  {
+   "qid": "eli5:e1oo4w8",
+   "set": "eli5",
+   "question": "Why do US cities expand outward and not upward?",
+   "group": "eli5:e1oo4w8",
+   "source": "eli5",
+   "human_words": 156,
+   "human_sha256": "50086613bc3a315e088595a603ebfdb4383d3ce571c3711c0818ea582d7039ba"
+  },
+  {
+   "qid": "eli5:dab57jd",
+   "set": "eli5",
+   "question": "Why do airlines ask you to turn off/airplane mode your phone during a flight when? Does it actually affect the flight?",
+   "group": "eli5:dab57jd",
+   "source": "eli5",
+   "human_words": 165,
+   "human_sha256": "9fe8014b3eb15dccb408e7dc9948451c3ea5bb932269d00a9ffe3adf31f6cfb1"
+  },
+  {
+   "qid": "eli5:d2k8umt",
+   "set": "eli5",
+   "question": "How do room key cards at hotels get reprogrammed and door locks given new codes?",
+   "group": "eli5:d2k8umt",
+   "source": "eli5",
+   "human_words": 151,
+   "human_sha256": "64041dbfd62706b697e2ef6a120b43d61cadd0539d443d46e2561acc9b42172a"
+  },
+  {
+   "qid": "eli5:dnimg5i",
+   "set": "eli5",
+   "question": "American School lunches. Are they as unhealthy as portrayed by Jamie Oliver, do kids eat outside, is it free, are there healthy options, is commercial fast food actually available?",
+   "group": "eli5:dnimg5i",
+   "source": "eli5",
+   "human_words": 159,
+   "human_sha256": "311b1414373a31b92dcc1cf902e66a076273b5be0c960953208bb40e70b03cb1"
+  },
+  {
+   "qid": "eli5:cdk72jf",
+   "set": "eli5",
+   "question": "Why does the United States have among the highest rates of poverty and income inequality of any developed nation?",
+   "group": "eli5:cdk72jf",
+   "source": "eli5",
+   "human_words": 170,
+   "human_sha256": "0d4d49a2272ac95c21feef9d2526966e7ce6be6a4cdfd9e80c1b1bec5adcadb0"
+  },
+  {
+   "qid": "eli5:dbvls7y",
+   "set": "eli5",
+   "question": "It's been 12 years since the tallest roller coaster was built. Is there a limit to roller coaster heights, or what is the reason why there hasn't been more competition?",
+   "group": "eli5:dbvls7y",
+   "source": "eli5",
+   "human_words": 180,
+   "human_sha256": "95ae65d172f809148ba8c9abeaf62c7c6e8442ce8342782dbdfc93717b43b106"
+  },
+  {
+   "qid": "eli5:dxl2dhl",
+   "set": "eli5",
+   "question": "Why are we able to put on weight a lot faster than we lose it?",
+   "group": "eli5:dxl2dhl",
+   "source": "eli5",
+   "human_words": 172,
+   "human_sha256": "3a14ee8c3c23b153a261bced1532370025ead488c8a69ccf5fa7fbd256e3a422"
+  },
+  {
+   "qid": "eli5:cqj5as1",
+   "set": "eli5",
+   "question": "Why do football fans give Tim Tebow so much attention?",
+   "group": "eli5:cqj5as1",
+   "source": "eli5",
+   "human_words": 192,
+   "human_sha256": "1a175beb3e9fdd20da13ca6a3316db12f08751c2fd0e612d3bf51daa2e0df79d"
+  },
+  {
+   "qid": "eli5:c5o06ro",
+   "set": "eli5",
+   "question": "Why don't smartphones (or any cell phones for that matter), when using its autofill/autocorrect feature while you're texting, detect over time which words you use more often and stop prompting is to correct the words we NEVER use?",
+   "group": "eli5:c5o06ro",
+   "source": "eli5",
+   "human_words": 164,
+   "human_sha256": "80df86a0bda79fcfcf71e5e2270c4dd386342c74d6fc368645c5ff78ca23f77f"
+  },
+  {
+   "qid": "eli5:d64sbw1",
+   "set": "eli5",
+   "question": "What are IMAX cameras and why are they so special?",
+   "group": "eli5:d64sbw1",
+   "source": "eli5",
+   "human_words": 182,
+   "human_sha256": "c7305903e492276962ba30d9beb6d9aeda0af3c27bc05ea5a3501aa5d0b2c665"
+  },
+  {
+   "qid": "eli5:cr5prj5",
+   "set": "eli5",
+   "question": "Why does 0 come after 9 on the keyboard and not before 1?",
+   "group": "eli5:cr5prj5",
+   "source": "eli5",
+   "human_words": 196,
+   "human_sha256": "e79ccf8f0e6089bef522c4ec64821c7ec848962d2d10c49f385be4fb31662b52"
+  },
+  {
+   "qid": "eli5:d1ebv0x",
+   "set": "eli5",
+   "question": "Why do Costco and Sam's organize as clubs instead of regular stores?",
+   "group": "eli5:d1ebv0x",
+   "source": "eli5",
+   "human_words": 164,
+   "human_sha256": "89f66666c98af422928695d98bc3a0ec58e285e9b03f2e541c70d2672539b1b0"
+  },
+  {
+   "qid": "eli5:cekm2zg",
+   "set": "eli5",
+   "question": "Why does Weed in Uruguay cost around $1 dollar a Gram but in Colorado it's More Expensive than Illegal Weed?",
+   "group": "eli5:cekm2zg",
+   "source": "eli5",
+   "human_words": 181,
+   "human_sha256": "55dcc359d96624ac6041512696a27403d3e3d2a06e2e7f753b3c6caead01d7ab"
+  },
+  {
+   "qid": "eli5:dww1s5h",
+   "set": "eli5",
+   "question": "Why are Latin words so commonly used in medicine, law, and taxonomy?",
+   "group": "eli5:dww1s5h",
+   "source": "eli5",
+   "human_words": 159,
+   "human_sha256": "5f6eaab502c8af9bee800b833e69559df220403f6316b2846996d7f18738f825"
+  },
+  {
+   "qid": "eli5:cmgmntc",
+   "set": "eli5",
+   "question": "How come British colonization fucked Africa up but led the Americas to greatness?",
+   "group": "eli5:cmgmntc",
+   "source": "eli5",
+   "human_words": 168,
+   "human_sha256": "62c784e9bb9e78f493d19c760499d0a8971ec0a9a9775c84a70debe6da0e1b42"
+  },
+  {
+   "qid": "eli5:djiker1",
+   "set": "eli5",
+   "question": "Why did money become a thing and trading goods stop?",
+   "group": "eli5:djiker1",
+   "source": "eli5",
+   "human_words": 178,
+   "human_sha256": "41b96899d848170cf3fb155794363f339a488a3b8d923955e532f2ac707a53cb"
+  },
+  {
+   "qid": "eli5:cprtna6",
+   "set": "eli5",
+   "question": "Why does the educational system today focus so much on attaining \"grades\" or meeting some sort of standard, rather than focusing on actually helping us to gain knowledge in a particular area of study?",
+   "group": "eli5:cprtna6",
+   "source": "eli5",
+   "human_words": 181,
+   "human_sha256": "273301aea1bb904783e0fb7cabe667b66a025d7094fa4e9a4508808ec31fa28b"
+  },
+  {
+   "qid": "eli5:cquqop3",
+   "set": "eli5",
+   "question": "Do I use the same amount of energy to go up a hill on my bike using the lowest gear vs the highest?",
+   "group": "eli5:cquqop3",
+   "source": "eli5",
+   "human_words": 176,
+   "human_sha256": "f67d2ba8c30115eac29e177e1e1b1f191373935ec2707436e23864cdad5b0408"
+  },
+  {
+   "qid": "eli5:dn1oho9",
+   "set": "eli5",
+   "question": "Why do mobile games have such a boom in popularity and then inevitably become abandoned in a relatively short period of time?",
+   "group": "eli5:dn1oho9",
+   "source": "eli5",
+   "human_words": 157,
+   "human_sha256": "881d7e63e26281098e911ca01fedc66e0fa0287121ed51436732a18838e5f26e"
+  },
+  {
+   "qid": "eli5:dxfpb6p",
+   "set": "eli5",
+   "question": "What makes a substance greasy or sticky on a molecular level?",
+   "group": "eli5:dxfpb6p",
+   "source": "eli5",
+   "human_words": 170,
+   "human_sha256": "6fa2de147d8a80c2d66badf0575f51c3a6e06289d9a9e0511d86b1ed8ba422e0"
+  },
+  {
+   "qid": "eli5:dw6b2l9",
+   "set": "eli5",
+   "question": "Why do you often hit a motivational wall before doing the last part of a task?",
+   "group": "eli5:dw6b2l9",
+   "source": "eli5",
+   "human_words": 152,
+   "human_sha256": "60e112bcd333d447b908251937e5de1737aca977bb775f7b89db647e5df172ef"
+  },
+  {
+   "qid": "eli5:cqsgrog",
+   "set": "eli5",
+   "question": "Why is it socially acceptable to shame things like drug abuse and smoking but it's not socially acceptable to shame people for being obese/morbidly obese?",
+   "group": "eli5:cqsgrog",
+   "source": "eli5",
+   "human_words": 153,
+   "human_sha256": "3ab87c561a9bf6aaae6bd8139c090b22407f4866cc006e56e9d0d9d9f41e4f29"
+  },
+  {
+   "qid": "eli5:cnfs4ex",
+   "set": "eli5",
+   "question": "Under communism, who gets to decide who is a miner or a doctor if they all get paid the same?",
+   "group": "eli5:cnfs4ex",
+   "source": "eli5",
+   "human_words": 156,
+   "human_sha256": "fec929f50d66c91a505bb61dd4d954ae8a1df733790d4b54687187c08e8541f4"
+  },
+  {
+   "qid": "eli5:dv6nljp",
+   "set": "eli5",
+   "question": "Why are smartphone fingerprint scanners so quick and responsive, but laptop fingerprint scanners always seem to be so gimmicky and ineffective?",
+   "group": "eli5:dv6nljp",
+   "source": "eli5",
+   "human_words": 153,
+   "human_sha256": "c3820c003f8a84497f410554c28893ec83c6118362f79170f08352f4a0050f2f"
+  },
+  {
+   "qid": "eli5:citz0p4",
+   "set": "eli5",
+   "question": "What happens when someone objects to a marrige when the priest asks if anyone objects to the marrige and should speak now or forever hold your peace?",
+   "group": "eli5:citz0p4",
+   "source": "eli5",
+   "human_words": 188,
+   "human_sha256": "2d554fe9d4f80ff96e6e95c3bf0002f68524ddc16413e62a80c9bb71369c45a7"
+  },
+  {
+   "qid": "eli5:e93wyay",
+   "set": "eli5",
+   "question": "With sites like 538 projecting that democrats taking control of the House, but republicans maintaining control of the Senate, how does this impact policy? And what kind of impact does that have on the republican's agenda moving forward?",
+   "group": "eli5:e93wyay",
+   "source": "eli5",
+   "human_words": 155,
+   "human_sha256": "a7a825e646511c9bbb74ba33e81659982cee1db0c8aa2556f439ef56d8dd418c"
+  },
+  {
+   "qid": "eli5:elvo8b4",
+   "set": "eli5",
+   "question": "How are new atoms created? Like when people, plants, or basically anything grows, how are those new atoms formed?",
+   "group": "eli5:elvo8b4",
+   "source": "eli5",
+   "human_words": 191,
+   "human_sha256": "2ea968ca6f2d73fb9f606e8604c020b938a7bed84bfe673a281bacdbd1bf34fa"
+  },
+  {
+   "qid": "eli5:d3x7kfk",
+   "set": "eli5",
+   "question": "Are cyborg enhancements ever going to be a thing, and if so how far are we from it?",
+   "group": "eli5:d3x7kfk",
+   "source": "eli5",
+   "human_words": 155,
+   "human_sha256": "7a8747547129ed6c25621d4d3f776c9b25ce97f083564ef1565006b68d7331a9"
+  },
+  {
+   "qid": "eli5:cm8sqgx",
+   "set": "eli5",
+   "question": "Why does it seem like the last 15 minutes of sleep after my alarm goes off is the best and deepest I've had all night?",
+   "group": "eli5:cm8sqgx",
+   "source": "eli5",
+   "human_words": 186,
+   "human_sha256": "b98beb06ea14feb73ec402dbcf36ea8050bc5dfb3979dd65fea342facc6f7d11"
+  },
+  {
+   "qid": "eli5:cb8p3we",
+   "set": "eli5",
+   "question": "Why are video games so expensive in Australia?",
+   "group": "eli5:cb8p3we",
+   "source": "eli5",
+   "human_words": 232,
+   "human_sha256": "1182b2410a2503c9cd120b6df27fc41841568c372af24df0f49fb882984865e7"
+  },
+  {
+   "qid": "eli5:e4c7lq5",
+   "set": "eli5",
+   "question": "Why is an increase from $24 to $30 a 25% increase, but a decrease from $30 to $24 a 20% decrease?",
+   "group": "eli5:e4c7lq5",
+   "source": "eli5",
+   "human_words": 207,
+   "human_sha256": "b7984d40c276b6e87dba5b1a5caac5ff3c66c3d0186fc5aea3da15215972596e"
+  },
+  {
+   "qid": "eli5:cim6p1z",
+   "set": "eli5",
+   "question": "Why is confidence so attractive?",
+   "group": "eli5:cim6p1z",
+   "source": "eli5",
+   "human_words": 247,
+   "human_sha256": "0196b00aba89f42a49f354c3107f64a0512a1800e98ebdd2c3ffac5e721650e2"
+  },
+  {
+   "qid": "eli5:d7z4o49",
+   "set": "eli5",
+   "question": "Why do we rock our head to music that we like?",
+   "group": "eli5:d7z4o49",
+   "source": "eli5",
+   "human_words": 202,
+   "human_sha256": "e441feee01c630d2abfc292d3d0c7bd953db59a7a015a9150e70138dc4bd24c2"
+  },
+  {
+   "qid": "eli5:clehd5u",
+   "set": "eli5",
+   "question": "Why is Picasso considered to be a great artist?",
+   "group": "eli5:clehd5u",
+   "source": "eli5",
+   "human_words": 231,
+   "human_sha256": "6096571669722716142d022a64197b9fef4fbfed613ba126d6c7596d11f9133e"
+  },
+  {
+   "qid": "eli5:es7l5to",
+   "set": "eli5",
+   "question": "Why does it take 24 hours for muscles to start hurting after a workout? Why not straight away?",
+   "group": "eli5:es7l5to",
+   "source": "eli5",
+   "human_words": 223,
+   "human_sha256": "f5de625ca5438b2bb7973e71872ba2d5dda70e3717e78fff6734f3caa75764cb"
+  },
+  {
+   "qid": "eli5:dg5my5n",
+   "set": "eli5",
+   "question": "Why do video games have leftover or unused content in the data? Is there a purpose in leaving it in?",
+   "group": "eli5:dg5my5n",
+   "source": "eli5",
+   "human_words": 205,
+   "human_sha256": "89878ff54839971de22c3beaba5ba3ebb39a30adee46588658977bbad0a0e882"
+  },
+  {
+   "qid": "eli5:cx703t5",
+   "set": "eli5",
+   "question": "How do American schools get away with searching students without a parents consent/search warrant?",
+   "group": "eli5:cx703t5",
+   "source": "eli5",
+   "human_words": 228,
+   "human_sha256": "c99a5787e833048137d335355e2e2637b02fca3e5ffcbcda6592e3cf1f99c84a"
+  },
+  {
+   "qid": "eli5:d4lop3c",
+   "set": "eli5",
+   "question": "Why are airport fire trucks so different from \"regular\" fire trucks?",
+   "group": "eli5:d4lop3c",
+   "source": "eli5",
+   "human_words": 203,
+   "human_sha256": "2a3060bde9663483e6da1e5cea1c2b196d34c8ef435caa5cd73f11ace1cb5742"
+  },
+  {
+   "qid": "eli5:cyy9j3g",
+   "set": "eli5",
+   "question": "Why do some countries governments (like russia and mexico) openly admit to having UFO tracking and contact attempts while others (like the US) flat out deny their existence?",
+   "group": "eli5:cyy9j3g",
+   "source": "eli5",
+   "human_words": 243,
+   "human_sha256": "2ac0586e9075ba1482090f81b6a808580856ca2e61901b068fee735afb970d4d"
+  },
+  {
+   "qid": "eli5:djf68ys",
+   "set": "eli5",
+   "question": "If there's \"good\" bacteria in both our mouths and gut, why are antibiotics seen as bad for digestion while mouthwash is recommended daily/frequently?",
+   "group": "eli5:djf68ys",
+   "source": "eli5",
+   "human_words": 201,
+   "human_sha256": "0f4b54a77e9b4db486201503330aca0f45fe0f92e48797a07ef1c73791ac011a"
+  },
+  {
+   "qid": "eli5:dclmtg7",
+   "set": "eli5",
+   "question": "Tesla released all its patent on their car in 2014 so that anyone can use them. Why isn't there any other Car Co. using them ATM?",
+   "group": "eli5:dclmtg7",
+   "source": "eli5",
+   "human_words": 225,
+   "human_sha256": "c2e63d38a66bcf96dc59dfe1a93f5659cd62bf4f138b5458a386e9b44c05bddf"
+  },
+  {
+   "qid": "eli5:duu6di4",
+   "set": "eli5",
+   "question": "If the games aren't \"rigged\" how do gambling casinos make massive profits? If house and player odds are the same, wouldn't they just break even in the end?",
+   "group": "eli5:duu6di4",
+   "source": "eli5",
+   "human_words": 230,
+   "human_sha256": "cc011beb1d2596d85e0688e395dd2224540a0d786dea22494113ad4b79349720"
+  },
+  {
+   "qid": "eli5:d7558gt",
+   "set": "eli5",
+   "question": "Why do firefighters \"make it rain\" on a fire instead of pointing the hose at the ground or directly into the fire?",
+   "group": "eli5:d7558gt",
+   "source": "eli5",
+   "human_words": 246,
+   "human_sha256": "66270ed6deb5517d82353f2733b1ea921a6107211a809d0692e7d375400a220a"
+  },
+  {
+   "qid": "eli5:drqbl0c",
+   "set": "eli5",
+   "question": "Why do parents work so hard to manage the sleep of young children (and is there an alternative)?",
+   "group": "eli5:drqbl0c",
+   "source": "eli5",
+   "human_words": 223,
+   "human_sha256": "b10ca21ad3e35ac933ce16edb8d685f693b366b5cdaea5c2197a58db1b96fe14"
+  },
+  {
+   "qid": "eli5:cgoa9w6",
+   "set": "eli5",
+   "question": "Why do the best college football players often stay in school, while the best college basketball players are 'one and done'?",
+   "group": "eli5:cgoa9w6",
+   "source": "eli5",
+   "human_words": 210,
+   "human_sha256": "452d9307d111478fab74470a4fe56d91f08d52d279c771a375f07af441f311a8"
+  },
+  {
+   "qid": "eli5:d7n3c6e",
+   "set": "eli5",
+   "question": "Why does it require a bill to be passed in order for 9/11 victims to be allowed to sue Saudi Arabia? How does the process of suing a country work?",
+   "group": "eli5:d7n3c6e",
+   "source": "eli5",
+   "human_words": 232,
+   "human_sha256": "4ebe7a426c2995149c16fb8affc21e0809dd91d11de7d6a54d9e25b498c81292"
+  },
+  {
+   "qid": "eli5:dcff3hs",
+   "set": "eli5",
+   "question": "If someone really did have multiple personalities and each personality had no idea what the others do, what would happen if one of the personalities murdered someone or committed another terrible crime?",
+   "group": "eli5:dcff3hs",
+   "source": "eli5",
+   "human_words": 218,
+   "human_sha256": "ac361f515ec1a15a41ada9adc71e3f9657495c0e4e055f5038d0025675930fda"
+  },
+  {
+   "qid": "eli5:eh7rxdx",
+   "set": "eli5",
+   "question": "How does adding money to be circulated affect the economy?",
+   "group": "eli5:eh7rxdx",
+   "source": "eli5",
+   "human_words": 246,
+   "human_sha256": "022a1f0543c0cadf512e52cc33f2f5743bd91a90534affb07101ecbeb07a0b5e"
+  },
+  {
+   "qid": "eli5:cuihxb8",
+   "set": "eli5",
+   "question": "Why are American houses often of such poor quality?",
+   "group": "eli5:cuihxb8",
+   "source": "eli5",
+   "human_words": 214,
+   "human_sha256": "44a94f92ef3eb67d3002639beb56fad0534fb17c566665740d93252c2ac0e2f0"
+  },
+  {
+   "qid": "eli5:d9mv9i2",
+   "set": "eli5",
+   "question": "Why did facebook become the king of social media rather than myspace?",
+   "group": "eli5:d9mv9i2",
+   "source": "eli5",
+   "human_words": 227,
+   "human_sha256": "28a5f5cdcf57951ed695a95a77404f1c44d77824ca0ccece694e191a52a2bc25"
+  },
+  {
+   "qid": "eli5:dyp28tg",
+   "set": "eli5",
+   "question": "I am confused about how many KB are in 1 MB. Some sources seem to say 1000 and others say 1024. Which is it?",
+   "group": "eli5:dyp28tg",
+   "source": "eli5",
+   "human_words": 242,
+   "human_sha256": "0a6868c7032baf8af00850c2cfc79e1917df21458632c63505fc3ff3c54e2d7a"
+  },
+  {
+   "qid": "eli5:cyzqfwo",
+   "set": "eli5",
+   "question": "Is it possible for the entire population of a country to be self employed?",
+   "group": "eli5:cyzqfwo",
+   "source": "eli5",
+   "human_words": 205,
+   "human_sha256": "57097a376df45b10acc9d142b581f75d986e37d9738f7cda23d6c0ad328abf28"
+  },
+  {
+   "qid": "eli5:e45fhot",
+   "set": "eli5",
+   "question": "Why do those who suffer from ADHD may be overly sensitive?",
+   "group": "eli5:e45fhot",
+   "source": "eli5",
+   "human_words": 231,
+   "human_sha256": "ce56867f64bddf69ca84d3a3594fa3cc1ac770c5e113c6ba7f124d90b9e720ad"
+  },
+  {
+   "qid": "eli5:evd5b30",
+   "set": "eli5",
+   "question": "Why dont we raise space ships with balloons before using rocket engines to escape earths gravity?",
+   "group": "eli5:evd5b30",
+   "source": "eli5",
+   "human_words": 206,
+   "human_sha256": "6260e8897a155ea8d14fb9d8469f4025e41f356ba80dd0f3edad58bfcb413f5c"
+  },
+  {
+   "qid": "eli5:dlszp9c",
+   "set": "eli5",
+   "question": "Why does a smart phone touch screen work after the glass has been broken?",
+   "group": "eli5:dlszp9c",
+   "source": "eli5",
+   "human_words": 244,
+   "human_sha256": "f68a166293e3ceba998470f68db753a4f22c663ecc7e1cc983c7c59124f1745d"
+  },
+  {
+   "qid": "eli5:cutmezy",
+   "set": "eli5",
+   "question": "How does Gandalf turn from the grey to the white wizard? What exactly happens to him?",
+   "group": "eli5:cutmezy",
+   "source": "eli5",
+   "human_words": 233,
+   "human_sha256": "aa68e0cd21c97cef913e98a54b1adcf7c94e7708d190c8cba976dcd0587d3306"
+  },
+  {
+   "qid": "eli5:dbb2an3",
+   "set": "eli5",
+   "question": "If an atom can fit between my pinched fingertips, are my fingertips not actually touching at all?",
+   "group": "eli5:dbb2an3",
+   "source": "eli5",
+   "human_words": 201,
+   "human_sha256": "d09b63f7e51d9db85e63b9bbec713f3da8504d6748fb8539f1f8042d9d381555"
+  },
+  {
+   "qid": "eli5:dby1n2f",
+   "set": "eli5",
+   "question": "How come things like turn signals and windshield wipers initially seem like they'll align with a beat of a song but then steadily fall off pace? Is there a certain time signature that can consistently match these items?",
+   "group": "eli5:dby1n2f",
+   "source": "eli5",
+   "human_words": 223,
+   "human_sha256": "c5975856ccf9b604aab80b75fb36caa2551a904630bc41ca4574ea23b1599f21"
+  },
+  {
+   "qid": "eli5:c2syjr3",
+   "set": "eli5",
+   "question": "Why do PC's need to be upgraded for newer games while consoles can handle newer games just fine?",
+   "group": "eli5:c2syjr3",
+   "source": "eli5",
+   "human_words": 243,
+   "human_sha256": "3a16b95b461ceda9b4b7f6aa60d188b076de90baef41361be12db17d815c9a7e"
+  },
+  {
+   "qid": "eli5:d217sd4",
+   "set": "eli5",
+   "question": "Do the pictures we see of space appear how we would see them in real life?",
+   "group": "eli5:d217sd4",
+   "source": "eli5",
+   "human_words": 224,
+   "human_sha256": "c0e0e16fa1f786e6836d5637cf5dff46179fb18be2ef4901ca56ead3f4bd92ab"
+  },
+  {
+   "qid": "eli5:erymztk",
+   "set": "eli5",
+   "question": "Why is it important for websites to verify that you're not a robot?",
+   "group": "eli5:erymztk",
+   "source": "eli5",
+   "human_words": 200,
+   "human_sha256": "5e7f17a7aeba372373c603e315d1d1e02fae565825440d865084ef510a004c48"
+  },
+  {
+   "qid": "eli5:dg1axqn",
+   "set": "eli5",
+   "question": "Why does 101 mean the basics of something rather than just 1 or 001?",
+   "group": "eli5:dg1axqn",
+   "source": "eli5",
+   "human_words": 209,
+   "human_sha256": "a9d36de2ad1321bf75560e5e14b1c3729601dc5f55b59dce43ef890d95ad5b1d"
+  },
+  {
+   "qid": "eli5:d4iqy2r",
+   "set": "eli5",
+   "question": "Would an object fully submerged in water be considered wet?",
+   "group": "eli5:d4iqy2r",
+   "source": "eli5",
+   "human_words": 230,
+   "human_sha256": "a137cd1c03164d08e3f152e2b78b2a947ac96424acc5667ed2746021ee1c2df3"
+  },
+  {
+   "qid": "eli5:cnrf8wu",
+   "set": "eli5",
+   "question": "Why are newer goods worse than goods manufactured 20 years ago?",
+   "group": "eli5:cnrf8wu",
+   "source": "eli5",
+   "human_words": 206,
+   "human_sha256": "061df75ab9cab6f89d37d9ae78c52452fc89051cbefcaca698fff9201b6d24f3"
+  },
+  {
+   "qid": "eli5:e85t8us",
+   "set": "eli5",
+   "question": "How do people get drunk from absorbing alcohol through their rectum or vagina?",
+   "group": "eli5:e85t8us",
+   "source": "eli5",
+   "human_words": 235,
+   "human_sha256": "e14fb5e86db060687e9cc9722bb6fd13a970a7c592d89a56d5a01128f0e6722e"
+  },
+  {
+   "qid": "eli5:dygtr4o",
+   "set": "eli5",
+   "question": "How are nukes used? Are they fired from a silo or dropped by a bomber plane?",
+   "group": "eli5:dygtr4o",
+   "source": "eli5",
+   "human_words": 216,
+   "human_sha256": "ccb9247d24aa82def5adabd90c924fac8648c963527ff5b697a21a0ad10c34ed"
+  },
+  {
+   "qid": "eli5:d6926f2",
+   "set": "eli5",
+   "question": "Why is it that humans have no knowledge of reproduction at birth, while most animals have it hardwired into their genetics?",
+   "group": "eli5:d6926f2",
+   "source": "eli5",
+   "human_words": 212,
+   "human_sha256": "1538b2fe41c8912f9625bc28d394e90845a9e39bd2f35e64d618251bd89c123e"
+  },
+  {
+   "qid": "eli5:cbmfet6",
+   "set": "eli5",
+   "question": "When I am falling asleep, why do I suddenly know that turning over will be more comfortable and can't sleep until I do?",
+   "group": "eli5:cbmfet6",
+   "source": "eli5",
+   "human_words": 228,
+   "human_sha256": "2bae179ca9280d165303e2b86fbf29846b2d2fc8b911c10ea581dd2e5c3c96b6"
+  },
+  {
+   "qid": "eli5:dddqha8",
+   "set": "eli5",
+   "question": "Why is talking on your phone (not texting) while driving more dangerous than talking to a passenger?",
+   "group": "eli5:dddqha8",
+   "source": "eli5",
+   "human_words": 205,
+   "human_sha256": "86ee380c67a936d60793c7d372ff5219b1f6ff19e9b5f07f93995304ff6f2979"
+  },
+  {
+   "qid": "eli5:d77zyoq",
+   "set": "eli5",
+   "question": "Why does playing any two black piano keys sound nice while playing some 2 white piano keys doesn't?",
+   "group": "eli5:d77zyoq",
+   "source": "eli5",
+   "human_words": 214,
+   "human_sha256": "d8869bdfe50fd99f224f89cdd0e2e32afc5385306daccba192dcaae73c1f64bb"
+  },
+  {
+   "qid": "eli5:c391i1q",
+   "set": "eli5",
+   "question": "Why do people (or news organizations) focus so much on polls during elections?",
+   "group": "eli5:c391i1q",
+   "source": "eli5",
+   "human_words": 247,
+   "human_sha256": "6966625e6655891deca72033a4c641fea4febe1c480f68a43e12d1eb8a36f1da"
+  },
+  {
+   "qid": "eli5:ca8z0rh",
+   "set": "eli5",
+   "question": "Why do almost all life forms have to eat another form of life to survive? Why can't we survive off of non-living organisms?",
+   "group": "eli5:ca8z0rh",
+   "source": "eli5",
+   "human_words": 201,
+   "human_sha256": "e28209e33d5a5a23b11fc93a2d735ddd8373b4ee94aacd358908f2b26aef6762"
+  },
+  {
+   "qid": "eli5:cwskya5",
+   "set": "eli5",
+   "question": "What dimension does science say we exist in presently? How do scientist know?",
+   "group": "eli5:cwskya5",
+   "source": "eli5",
+   "human_words": 208,
+   "human_sha256": "0df9d73865e2400f68c7c6f838388d7e13372ad30773c627df9e7fbeb8c40bac"
+  },
+  {
+   "qid": "eli5:dacnek4",
+   "set": "eli5",
+   "question": "What is actually happening to our body when we sleep? And if most of our organs in our body remain \"in operation\" while we sleep (brain, heart, etc.), how is sleep beneficial to them?",
+   "group": "eli5:dacnek4",
+   "source": "eli5",
+   "human_words": 249,
+   "human_sha256": "b57827ed870bee079fdfc715bf152b8b4277dcf10fa0cac53d8ff5c5f732e81b"
+  },
+  {
+   "qid": "eli5:dmq45bk",
+   "set": "eli5",
+   "question": "Why do people often mix up left and right but not top and bottom?",
+   "group": "eli5:dmq45bk",
+   "source": "eli5",
+   "human_words": 249,
+   "human_sha256": "bf83aa9ae338d72401a6375b67ca9b98ac50f105e0302b828847127e0f2f2867"
+  },
+  {
+   "qid": "eli5:dnfvs68",
+   "set": "eli5",
+   "question": "Why is it that Racecar tires wear out with a few laps while the tires on a regular car can last years?",
+   "group": "eli5:dnfvs68",
+   "source": "eli5",
+   "human_words": 237,
+   "human_sha256": "328066b153178036b0aa87b81a584038d7965ba9f9f8b0215bbd49a35527c96b"
+  },
+  {
+   "qid": "eli5:dnuuc83",
+   "set": "eli5",
+   "question": "Why do we tend to \"like\" negative news/information more than positive one?",
+   "group": "eli5:dnuuc83",
+   "source": "eli5",
+   "human_words": 208,
+   "human_sha256": "9f7c40ac1b405e3942aaa2e81f0cb490c12a804de2e380a61339a88bcbcf3cda"
+  },
+  {
+   "qid": "eli5:ctg273u",
+   "set": "eli5",
+   "question": "Why does the discovery of Kepler-452b is such a big news even though it is so far that we wont ever reach it?",
+   "group": "eli5:ctg273u",
+   "source": "eli5",
+   "human_words": 214,
+   "human_sha256": "f8fb8253b7f662952c4954851914fe86edcc9986a716d575f5097d22fac97a54"
+  },
+  {
+   "qid": "eli5:e8sta60",
+   "set": "eli5",
+   "question": "Light travels at a constant speed in a vacuum. How do we not know our absolute speed in the universe?",
+   "group": "eli5:e8sta60",
+   "source": "eli5",
+   "human_words": 208,
+   "human_sha256": "fdad20049b31e7abc9803a639e8bc8fcb4f65383a7a4ff532bc299d3e07157ca"
+  },
+  {
+   "qid": "eli5:ch6yz5a",
+   "set": "eli5",
+   "question": "Why don't we eat grass?",
+   "group": "eli5:ch6yz5a",
+   "source": "eli5",
+   "human_words": 209,
+   "human_sha256": "fac2bd4e0ab565e16a3c7f19472d640a37eba233691f4e8dee3d0718b7f44d55"
+  },
+  {
+   "qid": "eli5:c3hr2zy",
+   "set": "eli5",
+   "question": "What is PIPA and how is it different from SOPA?",
+   "group": "eli5:c3hr2zy",
+   "source": "eli5",
+   "human_words": 225,
+   "human_sha256": "4fed479a02bf52c0410ca1a93965ab52716b63999bdabbfc242ba8914b12720e"
+  },
+  {
+   "qid": "eli5:d9k48fv",
+   "set": "eli5",
+   "question": "What is the difference between programming & scripting? Also, is \"coding\" the act you're performing while programming or scripting, or is coding something totally different?",
+   "group": "eli5:d9k48fv",
+   "source": "eli5",
+   "human_words": 214,
+   "human_sha256": "c332064967418350d80c32363ad884629f882200fd3f7fce66a1d51346785b96"
+  },
+  {
+   "qid": "eli5:dwb7yhn",
+   "set": "eli5",
+   "question": "If 60 Russian diplomats are kicked out of the US, how exactly is that a punishment to Russia? What do these diplomats do in the US?",
+   "group": "eli5:dwb7yhn",
+   "source": "eli5",
+   "human_words": 246,
+   "human_sha256": "3f9c3a02577a9682c7e0f3e81d0ae6b4d248424abc0e1e44f6cd9479ac098805"
+  },
+  {
+   "qid": "eli5:d20e0qe",
+   "set": "eli5",
+   "question": "Why do people say the wage gap is a \"myth\" and what are the counter arguments?",
+   "group": "eli5:d20e0qe",
+   "source": "eli5",
+   "human_words": 229,
+   "human_sha256": "034791d25d00ee132e09940658d671567219f0b5b30b1cfe6d8ab2fc90f80464"
+  },
+  {
+   "qid": "eli5:cd7nq3a",
+   "set": "eli5",
+   "question": "Why did it take ~200,000 years for humans to become civilized, by our standards?",
+   "group": "eli5:cd7nq3a",
+   "source": "eli5",
+   "human_words": 243,
+   "human_sha256": "7853cebb2ecface13e4d977fe118fb71037d8eb85a130455d89d782a2169fdbf"
+  },
+  {
+   "qid": "eli5:cxluv6h",
+   "set": "eli5",
+   "question": "What is the protocol if a prison catches fire?",
+   "group": "eli5:cxluv6h",
+   "source": "eli5",
+   "human_words": 239,
+   "human_sha256": "8703570c5ad14819089eeeae6714bbee30cf588e20ce67f6fc5a986687654241"
+  },
+  {
+   "qid": "eli5:eu70tj0",
+   "set": "eli5",
+   "question": "Do memories occupy a physical space in the brain?",
+   "group": "eli5:eu70tj0",
+   "source": "eli5",
+   "human_words": 243,
+   "human_sha256": "723b9312e2eb681cfad36d650f5be3e68eed1785604bc17c7c7b8183a3d7ce7a"
+  },
+  {
+   "qid": "eli5:dcw3phu",
+   "set": "eli5",
+   "question": "If a spider falls onto the web of another spider's, will it be able to walk normally?",
+   "group": "eli5:dcw3phu",
+   "source": "eli5",
+   "human_words": 249,
+   "human_sha256": "ba15cc20462f7d84b51cfd33155018bcce4b606d4a8862d91be2f898874feef4"
+  },
+  {
+   "qid": "eli5:cdca13u",
+   "set": "eli5",
+   "question": "If there are reports of concentration/death camps in North Korea, why doesn't anybody do anything about them?",
+   "group": "eli5:cdca13u",
+   "source": "eli5",
+   "human_words": 249,
+   "human_sha256": "de6f987024cb730f0b48d07bb965e84ba7f4ad95948cde28062dfd32e2f8c1a1"
+  },
+  {
+   "qid": "eli5:ee7bii2",
+   "set": "eli5",
+   "question": "Can you use a GPU as a CPU? Why/why not? If not, what's the difference between them that makes it impossible?",
+   "group": "eli5:ee7bii2",
+   "source": "eli5",
+   "human_words": 249,
+   "human_sha256": "b86a39f514f2f3b7754bf45829109d62b79b4f6ad5c6085ad3b4a202c6d5a669"
+  },
+  {
+   "qid": "eli5:cbt3bw6",
+   "set": "eli5",
+   "question": "Why is the bit size of encryption keys seemingly so stingy? Why do we deal with 256-bit, 2048-bit, etc. rather than mega-bit, giga-bit, or larger keys?",
+   "group": "eli5:cbt3bw6",
+   "source": "eli5",
+   "human_words": 206,
+   "human_sha256": "d3215654ecde33f2ff6d792147b649573186232aa8e432d6cd23ee803e7c5f46"
+  },
+  {
+   "qid": "eli5:dlprxx6",
+   "set": "eli5",
+   "question": "Why is eating raw food like steak tartare or sushi okay when we're warned to cook other foods to a minimal temperature so that it's safe?",
+   "group": "eli5:dlprxx6",
+   "source": "eli5",
+   "human_words": 209,
+   "human_sha256": "a3ffe8e28b9bbd2cba1ae7add6b951d509218c0e6a63419287a3714ffc6bf3e7"
+  },
+  {
+   "qid": "eli5:ckyk5gg",
+   "set": "eli5",
+   "question": "What exactly is dry cleaning?",
+   "group": "eli5:ckyk5gg",
+   "source": "eli5",
+   "human_words": 227,
+   "human_sha256": "eb847083700f750e71cea244b76052b33a0b7b18d03c99ab8fa95dfaa62b8f07"
+  },
+  {
+   "qid": "eli5:d4vz2rw",
+   "set": "eli5",
+   "question": "How does a sweet scent (such as in soaps or perfumes) smell, but not taste sweet?",
+   "group": "eli5:d4vz2rw",
+   "source": "eli5",
+   "human_words": 245,
+   "human_sha256": "671f94ff397227d8d07bca96c0636c9851bfdc3ba9db4ccb9ce185587ddf628b"
+  },
+  {
+   "qid": "eli5:dywe3uv",
+   "set": "eli5",
+   "question": "Why is sauce more likely to go bad when you put it in the fridge while it's still warm than if you let it cool before putting it in there?",
+   "group": "eli5:dywe3uv",
+   "source": "eli5",
+   "human_words": 208,
+   "human_sha256": "87efcf3d78bb0ec819b6c63b9f92fb141ff06d69e2393e0f90876460193a1dd1"
+  },
+  {
+   "qid": "eli5:d63zaez",
+   "set": "eli5",
+   "question": "Why does breaking the sound barrier create a sonic boom?",
+   "group": "eli5:d63zaez",
+   "source": "eli5",
+   "human_words": 235,
+   "human_sha256": "c5167d8aca520ee610d56fc3fbc4c05ee5d472af10aa9ae3ab899f0f1033e730"
+  },
+  {
+   "qid": "eli5:crpi31j",
+   "set": "eli5",
+   "question": "Why doesn't everyone who plays roulette just continually bet on one color and double their stake each time they lose? Are their rules against it or are the odds less favourable than they appear?",
+   "group": "eli5:crpi31j",
+   "source": "eli5",
+   "human_words": 288,
+   "human_sha256": "da226ce67ae9a30bdab109b10a040d22fa155301cd3e97761d910ed5cb576d4f"
+  },
+  {
+   "qid": "eli5:dcwi9xm",
+   "set": "eli5",
+   "question": "How will the proposed wall solve any of America's problems?",
+   "group": "eli5:dcwi9xm",
+   "source": "eli5",
+   "human_words": 257,
+   "human_sha256": "2c91c55eb48efe854b1bcaaa2c223072d32e75b123e6aa198f12f2281368ccd5"
+  },
+  {
+   "qid": "eli5:cwhfa6j",
+   "set": "eli5",
+   "question": "Why are everyone in '50s & '60s photos so thin?",
+   "group": "eli5:cwhfa6j",
+   "source": "eli5",
+   "human_words": 252,
+   "human_sha256": "87ea2df6484de5205daf24e19210c83221a887f5b048a27f262aee65457f38c9"
+  },
+  {
+   "qid": "eli5:chgo7dg",
+   "set": "eli5",
+   "question": "If Spotify pays so little, why do artists still let them use their music?",
+   "group": "eli5:chgo7dg",
+   "source": "eli5",
+   "human_words": 262,
+   "human_sha256": "03080ab210806ee97d7e167ee372e35526e26a6ea6b3b670d02abea01e343059"
+  },
+  {
+   "qid": "eli5:celyae8",
+   "set": "eli5",
+   "question": "If humans evolved to better survive, why would we develop an urge to kill ourselves?",
+   "group": "eli5:celyae8",
+   "source": "eli5",
+   "human_words": 267,
+   "human_sha256": "0bd10142c41b93ce204fedbad97305cfeb0683c695eb55509922f74eb9bfc172"
+  },
+  {
+   "qid": "eli5:dkxy300",
+   "set": "eli5",
+   "question": "How did \"lucifer\", which means \"lightbringer\" in Latin, become one of the names associated with Satan?",
+   "group": "eli5:dkxy300",
+   "source": "eli5",
+   "human_words": 280,
+   "human_sha256": "b237643581215426009b1b409c14bac08a5c722840d06f037151bb84a2667267"
+  },
+  {
+   "qid": "eli5:czyykzn",
+   "set": "eli5",
+   "question": "Why is Putin a hardcore pro-Assad?",
+   "group": "eli5:czyykzn",
+   "source": "eli5",
+   "human_words": 264,
+   "human_sha256": "756d887a582e662d0b2899569c204c8d64346645a36cab0ecbbb07fbc63d7b7b"
+  },
+  {
+   "qid": "eli5:dx5zwv6",
+   "set": "eli5",
+   "question": "What is the biology behind being a light sleeper vs a heavy sleeper?",
+   "group": "eli5:dx5zwv6",
+   "source": "eli5",
+   "human_words": 259,
+   "human_sha256": "eafb89fae0f9afcc419236a285878a120fbc9f3de92e1740a5b98c506ecabfdd"
+  },
+  {
+   "qid": "eli5:cd0stl3",
+   "set": "eli5",
+   "question": "If neo-nazis follow nazism as an ideology and see nazists as heroes, why do they deny the Holocaust?",
+   "group": "eli5:cd0stl3",
+   "source": "eli5",
+   "human_words": 277,
+   "human_sha256": "204dc0706c0b72790fd66523d8156baca4010b76639e0c0894d3ff7cb90fbf25"
+  },
+  {
+   "qid": "eli5:dcy2vnw",
+   "set": "eli5",
+   "question": "Is it feasible to build a wall like the US president is suggesting along the Mexican border?",
+   "group": "eli5:dcy2vnw",
+   "source": "eli5",
+   "human_words": 250,
+   "human_sha256": "fd48b12d6e5b18e0c64e66e57d51589b959c6811539a95745930e79b52ececf0"
+  },
+  {
+   "qid": "eli5:eibb8ei",
+   "set": "eli5",
+   "question": "What makes a beer belly how it is, round and hard? What makes it different from a normal stomach or a soft(fat) stomach?",
+   "group": "eli5:eibb8ei",
+   "source": "eli5",
+   "human_words": 298,
+   "human_sha256": "2777547f547c81e599d65e3a9507caee7d134c97d245f04198d254dcb56e7fa1"
+  },
+  {
+   "qid": "eli5:emsd9ih",
+   "set": "eli5",
+   "question": "If fruits exist to entice animals to eat them (and thereby spread the seeds), did fruit develop in response to the existence of animals? Or did fruit exist prior to animals (and if so, why)?",
+   "group": "eli5:emsd9ih",
+   "source": "eli5",
+   "human_words": 279,
+   "human_sha256": "d6d23cab64c14b217e884263e52826e29b8b2fae83fa5382f624ffe0347b67e4"
+  },
+  {
+   "qid": "eli5:e68pmly",
+   "set": "eli5",
+   "question": "If 2 rivers meet, who decides which one is the main river and which one a tributary, on what basis?",
+   "group": "eli5:e68pmly",
+   "source": "eli5",
+   "human_words": 259,
+   "human_sha256": "348e402cbe90e98a8dcd117c43b81a81bd7eeaf8586736117fb05c8f1747bf21"
+  },
+  {
+   "qid": "eli5:dof5xlk",
+   "set": "eli5",
+   "question": "Why is it that heavier people generally can initially lift more weight than people of same overall health but less body weight?",
+   "group": "eli5:dof5xlk",
+   "source": "eli5",
+   "human_words": 252,
+   "human_sha256": "8e10111e847250d3406b279c8841b134832957df0b9f442f0817303a7d131613"
+  },
+  {
+   "qid": "eli5:cr91s00",
+   "set": "eli5",
+   "question": "Why can't consoles/PCs read or play CDs designed for other platforms?",
+   "group": "eli5:cr91s00",
+   "source": "eli5",
+   "human_words": 290,
+   "human_sha256": "7e0cf4a0111d268e4f61ef8250f2e42dd4b558d815158ef4a43003d7d9576aad"
+  },
+  {
+   "qid": "eli5:csv7e7p",
+   "set": "eli5",
+   "question": "Why is it more commonly accepted for women to have, talk about, and use sex toys, but looked down upon or considered strange if a man uses a fleshlight or similar?",
+   "group": "eli5:csv7e7p",
+   "source": "eli5",
+   "human_words": 257,
+   "human_sha256": "6ac3c9caf2bbb75fcabbfcfec1a29bf546f15afe0be6c728c12e535be185ddd5"
+  },
+  {
+   "qid": "eli5:epxwvzm",
+   "set": "eli5",
+   "question": "The economics of skyscrapers. With all the advances in transportation, networking, and the rise of inner city costs, why do companies still find it financially beneficial to set up shop in congested areas?",
+   "group": "eli5:epxwvzm",
+   "source": "eli5",
+   "human_words": 256,
+   "human_sha256": "eb711b5505b44de846374f7f0691af010ae532a4c71a773438d395f928d7b510"
+  },
+  {
+   "qid": "eli5:dkfklg6",
+   "set": "eli5",
+   "question": "How is car GPS usage free?",
+   "group": "eli5:dkfklg6",
+   "source": "eli5",
+   "human_words": 290,
+   "human_sha256": "83c84f6635a681a6ee39c1d758bf87a5c66269eb5d5a33db2d8264a43b229972"
+  },
+  {
+   "qid": "eli5:dnpjs6a",
+   "set": "eli5",
+   "question": "The market crash of 2008 was about the housing market. So how was it able to impact the entire market as a whole?",
+   "group": "eli5:dnpjs6a",
+   "source": "eli5",
+   "human_words": 284,
+   "human_sha256": "b662b9528ed1761bf6a859ba508529464856e7dbd5f7d54dcb295ef3f01026f7"
+  },
+  {
+   "qid": "eli5:d7t94cc",
+   "set": "eli5",
+   "question": "Because science and medicine has been wrong for so much of history, how do we know science today is correct?",
+   "group": "eli5:d7t94cc",
+   "source": "eli5",
+   "human_words": 267,
+   "human_sha256": "f4df04d2ecb83f00cde564bd4d26f09c67d35cdd9edcba973ff5f0f0d0fe4b05"
+  },
+  {
+   "qid": "eli5:dl6euu5",
+   "set": "eli5",
+   "question": "How does buying a house \"build equity\"?",
+   "group": "eli5:dl6euu5",
+   "source": "eli5",
+   "human_words": 272,
+   "human_sha256": "5ad7bffb4db9b84873d0e61451b4480e280af160f50463ae4168804bce2727ff"
+  },
+  {
+   "qid": "eli5:easrkwg",
+   "set": "eli5",
+   "question": "Why must you drag a new program into the application folder (on a Mac) for it to work properly?",
+   "group": "eli5:easrkwg",
+   "source": "eli5",
+   "human_words": 255,
+   "human_sha256": "54a74fd2767485616cde6a4397397f73a951409d1abad83cbf4d8bad6b348c19"
+  },
+  {
+   "qid": "eli5:c3nuxft",
+   "set": "eli5",
+   "question": "Why does it hurt like hell when you hit your elbow?",
+   "group": "eli5:c3nuxft",
+   "source": "eli5",
+   "human_words": 254,
+   "human_sha256": "8bf0eb3f728330af7bb4c2fcbbcc2b4f22d7097671d242800cba61b2d7f64d12"
+  },
+  {
+   "qid": "eli5:cqxlxb6",
+   "set": "eli5",
+   "question": "How bad would the damage be if an Earthquake with the magnitude of the one that just hit Nepal, instead hit New York?",
+   "group": "eli5:cqxlxb6",
+   "source": "eli5",
+   "human_words": 256,
+   "human_sha256": "a1d5ea0904822ee424dbdff5343a9d06889e27a13373a344d0f05333bdd8f281"
+  },
+  {
+   "qid": "eli5:cbw9nh6",
+   "set": "eli5",
+   "question": "How do password crackers work. Don't servers reject after X amount of attempts?",
+   "group": "eli5:cbw9nh6",
+   "source": "eli5",
+   "human_words": 271,
+   "human_sha256": "eaa73851f0337c75ab70637bb1f8beb8b52d9ee5e03d3154031fb7826e5f9c9c"
+  },
+  {
+   "qid": "eli5:e2of1wf",
+   "set": "eli5",
+   "question": "Why do Dead animals stay preserved in alcohol instead of rotting like it would in water?",
+   "group": "eli5:e2of1wf",
+   "source": "eli5",
+   "human_words": 285,
+   "human_sha256": "81b15531fa6e17cec8e1cfb4e41c21ba45b314edb5124895cea5bf5fd26ba394"
+  },
+  {
+   "qid": "eli5:e8unqx7",
+   "set": "eli5",
+   "question": "Why do obviously guilty criminals plead not guilty (i.e. Pittsburgh synagogue shooter)?",
+   "group": "eli5:e8unqx7",
+   "source": "eli5",
+   "human_words": 296,
+   "human_sha256": "6c0707305ee8ac3b17cf2cd674c3eb7516b7dd7fc02832a21a0fd0b7858724b9"
+  },
+  {
+   "qid": "eli5:cnhs6q4",
+   "set": "eli5",
+   "question": "Can someone help my wrap my brain around a double and triple agent? Is there such thing as a quadruple agent?",
+   "group": "eli5:cnhs6q4",
+   "source": "eli5",
+   "human_words": 283,
+   "human_sha256": "08b63b4685633350cc36ebd5d7bf2e14e693f038c4686a5277cc11fccd87597c"
+  },
+  {
+   "qid": "eli5:da1rlwy",
+   "set": "eli5",
+   "question": "What makes certain notes or melodies in music sound \"evil\" or \"ominous\"?",
+   "group": "eli5:da1rlwy",
+   "source": "eli5",
+   "human_words": 291,
+   "human_sha256": "90e56d9bc7dd0a7143ac88297d76e0b461cf7296f36a36b5bd701a56ca59ab98"
+  },
+  {
+   "qid": "eli5:d6qb761",
+   "set": "eli5",
+   "question": "Why we only feel like we've gotten better from viruses after sleeping?",
+   "group": "eli5:d6qb761",
+   "source": "eli5",
+   "human_words": 265,
+   "human_sha256": "b42ab65c8ba3da6d71d90cefafeac9ad26dacb3c5f6c56e3b7c4a4d51929d061"
+  },
+  {
+   "qid": "eli5:cj498o7",
+   "set": "eli5",
+   "question": "Why I have to draw in CMYK instead of RGB for my art prints; What is CMYK? What is RGB? Why don't we just use CMYK if it's easier?",
+   "group": "eli5:cj498o7",
+   "source": "eli5",
+   "human_words": 264,
+   "human_sha256": "02371b582eb232cd88f086b44f585f0b700ef2f68545d1da5d5c30ae744a6eeb"
+  },
+  {
+   "qid": "eli5:cj3sio6",
+   "set": "eli5",
+   "question": "How do surgeons control bleeding once they cut a person open?",
+   "group": "eli5:cj3sio6",
+   "source": "eli5",
+   "human_words": 270,
+   "human_sha256": "4661deea25fb8e2b0e5b73effd61f2053cdd52ab28f4fc7a2450e2bb686151f1"
+  },
+  {
+   "qid": "eli5:c7xm42i",
+   "set": "eli5",
+   "question": "Binary. How are a bunch of 0s and 1s able to make everything I know and love?",
+   "group": "eli5:c7xm42i",
+   "source": "eli5",
+   "human_words": 281,
+   "human_sha256": "61833d10778c719ce94ecd4a150154a88f826ece22ecf3da007925a152a8adbf"
+  },
+  {
+   "qid": "eli5:c7fs7n0",
+   "set": "eli5",
+   "question": "Why does my 160GB iPod only have a capacity of 148,79GB? Isn't this false advertising?",
+   "group": "eli5:c7fs7n0",
+   "source": "eli5",
+   "human_words": 250,
+   "human_sha256": "56b86447b280f9ab3b18b58a76a169900cd79342600068bef7b8dedcfd6f92a9"
+  },
+  {
+   "qid": "eli5:cc33dh0",
+   "set": "eli5",
+   "question": "Why does Putin back Syria to the point that he will arm them against the US?",
+   "group": "eli5:cc33dh0",
+   "source": "eli5",
+   "human_words": 267,
+   "human_sha256": "6c52ea74b3a51841f11fb637c2e3aaa02e8527aaa1f6dc77cc3e13b83dc45903"
+  },
+  {
+   "qid": "eli5:e76ibus",
+   "set": "eli5",
+   "question": "How is \"Voluntary Manslaughter\" not \"Murder\"?",
+   "group": "eli5:e76ibus",
+   "source": "eli5",
+   "human_words": 262,
+   "human_sha256": "ce7a9064e576dab135531f9bb93a9dbde7ee90872d9336623ef1929c719c8e16"
+  },
+  {
+   "qid": "eli5:dhxjuhi",
+   "set": "eli5",
+   "question": "Why do people say they will treat bombs as a terrorist attack until proven otherwise? Isn't a bombing in nature an act of terrorism regardless of who did it?",
+   "group": "eli5:dhxjuhi",
+   "source": "eli5",
+   "human_words": 276,
+   "human_sha256": "c75fc55fbb084847a4ac3078bb67e7b2ac2eec486e20126f8cc28cad3630ea75"
+  },
+  {
+   "qid": "eli5:d9fq6g4",
+   "set": "eli5",
+   "question": "Before computers, how were newspapers able to write, typeset and layout fully-justified pages every 24 hours?",
+   "group": "eli5:d9fq6g4",
+   "source": "eli5",
+   "human_words": 284,
+   "human_sha256": "8bf14ed5602866bc979620e352ae0cc7dcc3ed8f0cb8c4028444ee0f1fc301ad"
+  },
+  {
+   "qid": "eli5:dpjlib8",
+   "set": "eli5",
+   "question": "Where does the bank interest on a savings account actually come from?",
+   "group": "eli5:dpjlib8",
+   "source": "eli5",
+   "human_words": 285,
+   "human_sha256": "b446881263b90b1036b28109827e32f8cf49c6f5fcc5efb110dd256b67d643e1"
+  },
+  {
+   "qid": "eli5:e95rn5k",
+   "set": "eli5",
+   "question": "Why are vets so quick to euthanize race horses over what the general public would perceive as a minor \"injury\"?",
+   "group": "eli5:e95rn5k",
+   "source": "eli5",
+   "human_words": 250,
+   "human_sha256": "883d4658e5c4c2aeff53f44dc080ce69b9feab16b4d30815755454578acda42c"
+  },
+  {
+   "qid": "eli5:czkloi8",
+   "set": "eli5",
+   "question": "Why does music change over time? Today's music is easily distinguisable from the 90's and the 80's and so on. What creates that different \"feel\"? And what keeping the musician from creating the music like in the 80's?",
+   "group": "eli5:czkloi8",
+   "source": "eli5",
+   "human_words": 260,
+   "human_sha256": "49ddd2095546e8e6b74e4c47907db401568fe718321221ae70a537be7364d346"
+  },
+  {
+   "qid": "eli5:cqu2j1h",
+   "set": "eli5",
+   "question": "Why does the US economy depend so much on growth? Isn't that unsustainable over time?",
+   "group": "eli5:cqu2j1h",
+   "source": "eli5",
+   "human_words": 277,
+   "human_sha256": "0fac83e70dbb0ceb6fe726b5ad5c215e619e56e8b2f68d15e1d0c1ec8861b499"
+  },
+  {
+   "qid": "eli5:eqcaz2r",
+   "set": "eli5",
+   "question": "Did old films really looked that bad back when filmed or it's just because it's deterioration over time?",
+   "group": "eli5:eqcaz2r",
+   "source": "eli5",
+   "human_words": 276,
+   "human_sha256": "6ae14cc02ab98365f90d69a614e2accf81f1ce9270e815a1267587e9daeb2cf1"
+  },
+  {
+   "qid": "eli5:egl64ox",
+   "set": "eli5",
+   "question": "How do anti radiation pills work?",
+   "group": "eli5:egl64ox",
+   "source": "eli5",
+   "human_words": 262,
+   "human_sha256": "cfbb340b27ea263c715c766f1089f985047eee775166d2439b3d50fb81d6c3bc"
+  },
+  {
+   "qid": "eli5:ebsjs22",
+   "set": "eli5",
+   "question": "The Earth is constantly exposed to energy from the sun. But the average temperature on earth is always the same. Does earth send out equal amounts of energy as it absorbs from space? And how so?",
+   "group": "eli5:ebsjs22",
+   "source": "eli5",
+   "human_words": 263,
+   "human_sha256": "61b06dc0d289dcaa8651751312b9279b0e9940850ebb43a43dafd59ee1e741da"
+  },
+  {
+   "qid": "eli5:e36uqa2",
+   "set": "eli5",
+   "question": "Why cant we feel our organs rubbing against each other?",
+   "group": "eli5:e36uqa2",
+   "source": "eli5",
+   "human_words": 281,
+   "human_sha256": "40a72cedb1bd41ee1a65f7cd0b687d644523bb09b0aa42296b2cdf2fea16f83f"
+  },
+  {
+   "qid": "eli5:e8m0hry",
+   "set": "eli5",
+   "question": "Who comes up with names for prescription meds, and why do they all sound similar?",
+   "group": "eli5:e8m0hry",
+   "source": "eli5",
+   "human_words": 256,
+   "human_sha256": "9d97384b139db825c32fb05b6feda4817da94e3bac92f32967803debb41ccb07"
+  },
+  {
+   "qid": "eli5:c3o80eq",
+   "set": "eli5",
+   "question": "Why does gravity state matter attracts yet the universe is expanding?",
+   "group": "eli5:c3o80eq",
+   "source": "eli5",
+   "human_words": 267,
+   "human_sha256": "594f7201a63eaede85f9d8665430f3f0d6242de53e82f5ba686bd26ddded8e1c"
+  },
+  {
+   "qid": "eli5:dcf5s1c",
+   "set": "eli5",
+   "question": "If I'm about to starve to death but food was present at the very last moment, would it save me?",
+   "group": "eli5:dcf5s1c",
+   "source": "eli5",
+   "human_words": 281,
+   "human_sha256": "139e06502a6978d1dc73bbf5e730c37bf4fbe915ae51f783f2479fbb4075b62c"
+  },
+  {
+   "qid": "eli5:eoqguim",
+   "set": "eli5",
+   "question": "What do anti-histamines do to the body that reduces allergies?",
+   "group": "eli5:eoqguim",
+   "source": "eli5",
+   "human_words": 287,
+   "human_sha256": "1801e9d22e475f849dffa8ba28739363ee7999d80eb7fe63971a87278aa17ceb"
+  },
+  {
+   "qid": "eli5:dfnhwsc",
+   "set": "eli5",
+   "question": "Why do rural communities consistently vote conservative?",
+   "group": "eli5:dfnhwsc",
+   "source": "eli5",
+   "human_words": 292,
+   "human_sha256": "ce06c3a4c26f718e69cc3aba484b80d380b7dca4dcf9265bbf63968c48bebf3d"
+  },
+  {
+   "qid": "eli5:d9r8ob5",
+   "set": "eli5",
+   "question": "Why are lines at the polls in the US that long?",
+   "group": "eli5:d9r8ob5",
+   "source": "eli5",
+   "human_words": 251,
+   "human_sha256": "f284b228ba8bf138201485fe92bd83fc1fde627270a1e2b70f37752c4a15c2d2"
+  },
+  {
+   "qid": "eli5:cr5ldx2",
+   "set": "eli5",
+   "question": "Why are humans attracted to gold, diamonds, and other valuable materials?",
+   "group": "eli5:cr5ldx2",
+   "source": "eli5",
+   "human_words": 286,
+   "human_sha256": "e337f1bd0d4c18d38376657dc10ccef16f8a89141173db62839ccf16eeb5ecec"
+  },
+  {
+   "qid": "eli5:cjjflc9",
+   "set": "eli5",
+   "question": "Why do we get jealous and how can we overcome it?",
+   "group": "eli5:cjjflc9",
+   "source": "eli5",
+   "human_words": 272,
+   "human_sha256": "5c912d7cd80e478d2a351d67d852e4d7f73a3a82f72119d650d7019d50d8910a"
+  },
+  {
+   "qid": "eli5:ci009aj",
+   "set": "eli5",
+   "question": "Why do people think Marijuana/Cannabis is 'dangerous'?",
+   "group": "eli5:ci009aj",
+   "source": "eli5",
+   "human_words": 252,
+   "human_sha256": "5a3ab13c86ab660a4dd997d85c2cc648ba2b4e5178c4fe3f56a963e4c028d6ab"
+  },
+  {
+   "qid": "eli5:e0qcd9j",
+   "set": "eli5",
+   "question": "Why when you have a cold, if you walk around or eat food your nose clears up, but as soon as you sit back down again it blocks back up?",
+   "group": "eli5:e0qcd9j",
+   "source": "eli5",
+   "human_words": 255,
+   "human_sha256": "e7db312969a72c1143825652c39d58fe79cced8728889c93ff15439baebd1f92"
+  },
+  {
+   "qid": "eli5:epvtvhn",
+   "set": "eli5",
+   "question": "Why are busses significantly safer than cars when they have far fewer safety features (eg airbags, seatbelt etc)?",
+   "group": "eli5:epvtvhn",
+   "source": "eli5",
+   "human_words": 285,
+   "human_sha256": "db186de12746c791cef679634a2ceb1fcf412afbd73163634815eebaabc0d3ec"
+  },
+  {
+   "qid": "eli5:dgpgeso",
+   "set": "eli5",
+   "question": "How come that ships developed their own measurement systems for distance and speed (nautical miles and knots) different from the measurements for any other form of transportation?",
+   "group": "eli5:dgpgeso",
+   "source": "eli5",
+   "human_words": 291,
+   "human_sha256": "ae5313666568378f42e4556616d7d8bc7af4be8f615783d7b4a87b03ce0946c1"
+  },
+  {
+   "qid": "eli5:ccm7ygf",
+   "set": "eli5",
+   "question": "Why do we care so much about finding water on other planets, when other forms of life could have evolved to not need water?",
+   "group": "eli5:ccm7ygf",
+   "source": "eli5",
+   "human_words": 252,
+   "human_sha256": "10c3086947984668b5da597792acd47bce2f479f0a5c1bf36354d9589e23a9b0"
+  },
+  {
+   "qid": "eli5:cs4vhm1",
+   "set": "eli5",
+   "question": "Why do deserts exist? In a world with so much water, and plenty of air currents, why are there such dry, empty wastelands?",
+   "group": "eli5:cs4vhm1",
+   "source": "eli5",
+   "human_words": 278,
+   "human_sha256": "2b7d2f117e8e97c34b9ff20c8cae4dd44092ae027b1a0db341b9aeec0404efa8"
+  },
+  {
+   "qid": "eli5:dnvwvf1",
+   "set": "eli5",
+   "question": "Why does cold water splashed on your back feel more intense than other areas of your body?",
+   "group": "eli5:dnvwvf1",
+   "source": "eli5",
+   "human_words": 257,
+   "human_sha256": "d4939d48509fae371815252c34ba27fe1838f4342e183fa95cf4633e735ea118"
+  },
+  {
+   "qid": "eli5:d2tev3r",
+   "set": "eli5",
+   "question": "Is microwaving food for 2 minutes the same as microwaving food for 1 second, 120 times?",
+   "group": "eli5:d2tev3r",
+   "source": "eli5",
+   "human_words": 272,
+   "human_sha256": "8d10ebd7733baf48af8fdff4e5e5a05bafea897778be6f9b1e870fe617ceeb71"
+  },
+  {
+   "qid": "eli5:cpag4jo",
+   "set": "eli5",
+   "question": "How do studios get to film in places as dense as New York without interrupting business and traffic, while also not being interrupted during filming?",
+   "group": "eli5:cpag4jo",
+   "source": "eli5",
+   "human_words": 300,
+   "human_sha256": "7d4154facd7787a06015d58c49604f28e1625748c3cd99454066a3943b37141c"
+  },
+  {
+   "qid": "eli5:esqb7kk",
+   "set": "eli5",
+   "question": "What are the fundamental differences between face lotion, body lotion, foot cream, daily moisturizer, night cream, etc.??",
+   "group": "eli5:esqb7kk",
+   "source": "eli5",
+   "human_words": 300,
+   "human_sha256": "e92abc4a17893b8ab9ab36f0e85d506ccfd3a638079a6d346df87208a92aebf3"
+  },
+  {
+   "qid": "eli5:cd4q86k",
+   "set": "eli5",
+   "question": "Why do people get angry quicker when they're driving?",
+   "group": "eli5:cd4q86k",
+   "source": "eli5",
+   "human_words": 290,
+   "human_sha256": "49924524babf7a5fd8d92af34240f36170a1ece8a490b339f325ed14937e47f4"
+  },
+  {
+   "qid": "eli5:dsmb9rg",
+   "set": "eli5",
+   "question": "Why can't homosexuality (or other sexual attractions) be developed?",
+   "group": "eli5:dsmb9rg",
+   "source": "eli5",
+   "human_words": 266,
+   "human_sha256": "129ef76ab76b1b1e833940f4b97068722812fbd9066217add5b7a0aedf1d3190"
+  }
+ ]
+}

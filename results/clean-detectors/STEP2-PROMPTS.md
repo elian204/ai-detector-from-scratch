@@ -1,6 +1,6 @@
 # Step 2 prompts: draft, nothing has been run
 
-Written 31 December 2026. This is a proposal for approval, not the frozen Step 2 plan.
+Written 31 December 2026 as a proposal. **Replaced by the frozen plan in `step2/PLAN.md`**, which changes N1 to a weekly general-interest magazine and adds a second question set, two sampling settings and two answers per question.
 
 ## Document prompts the detectors were trained on
 

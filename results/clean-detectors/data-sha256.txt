@@ -1,0 +1,6 @@
+144bb2bae6c10b3e855b02b5134a5bbb3d42cc9af6e8eaf89f17b6e62aef3f31  /data1/eli-bogdanov/clean_detectors_v1/data/main-test.jsonl
+77c598e61353d33046601cc63fec7540f14fc3a9a3f8d851820f15f1ecce7d0c  /data1/eli-bogdanov/clean_detectors_v1/data/main-train.jsonl
+247b052a31282c0c6b406437a5e32deb80a930a9ac12ce8e48a5b7a1fc607130  /data1/eli-bogdanov/clean_detectors_v1/data/main-validation.jsonl
+f5ec4a80546fc56134e01127475f756cc4ba22098bdca009d4617aa4e60df3e6  /data1/eli-bogdanov/clean_detectors_v1/data/web-test.jsonl
+0a9a7aa1f4bccc591e17b65bc0178610fd9ea633e7e978e78baf462fe47c9d4c  /data1/eli-bogdanov/clean_detectors_v1/data/web-train.jsonl
+1cb5f855eb9e77a8d425642e27087b5202a91198138520da41a6030af3193a63  /data1/eli-bogdanov/clean_detectors_v1/data/web-validation.jsonl

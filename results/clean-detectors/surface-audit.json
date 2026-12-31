@@ -1,0 +1,90 @@
+{
+ "main_raw": {
+  "rows": [
+   40559,
+   5066
+  ],
+  "all_features_auc": 0.9996,
+  "all_features_accuracy": 0.9917,
+  "majority_share": 0.5028,
+  "ends_rule_accuracy": 0.9337,
+  "single_feature_auc_top10": {
+   "chars_per_word": 0.886,
+   "ends_mid": 0.123,
+   "blank_line": 0.841,
+   "starts_lowercase": 0.209,
+   "sentence_sd": 0.248,
+   "space_before_punct": 0.26,
+   "upper": 0.288,
+   "digit": 0.299,
+   "open_paren": 0.319,
+   "comma": 0.679
+  }
+ },
+ "main_clean_with_crops": {
+  "rows": [
+   30338,
+   1956
+  ],
+  "all_features_auc": 0.9087,
+  "all_features_accuracy": 0.8236,
+  "majority_share": 0.5,
+  "ends_rule_accuracy": 0.4893,
+  "single_feature_auc_top10": {
+   "chars_per_word": 0.758,
+   "upper": 0.312,
+   "digit": 0.335,
+   "sentence_sd": 0.344,
+   "open_paren": 0.36,
+   "sentence_mean": 0.4,
+   "comma": 0.59,
+   "slash": 0.443,
+   "quote": 0.448,
+   "initial_stub": 0.452
+  }
+ },
+ "main_clean_base_pairs_only": {
+  "rows": [
+   10380,
+   682
+  ],
+  "all_features_auc": 0.8535,
+  "all_features_accuracy": 0.7669,
+  "majority_share": 0.5,
+  "ends_rule_accuracy": 0.4883,
+  "single_feature_auc_top10": {
+   "sentence_sd": 0.341,
+   "sentence_mean": 0.36,
+   "upper": 0.374,
+   "non_ascii": 0.383,
+   "chars_per_word": 0.613,
+   "open_paren": 0.389,
+   "question": 0.602,
+   "digit": 0.403,
+   "semicolon": 0.419,
+   "colon": 0.58
+  }
+ },
+ "web_clean_with_crops": {
+  "rows": [
+   9994,
+   1394
+  ],
+  "all_features_auc": 0.8623,
+  "all_features_accuracy": 0.7769,
+  "majority_share": 0.5,
+  "ends_rule_accuracy": 0.4971,
+  "single_feature_auc_top10": {
+   "chars_per_word": 0.709,
+   "sentence_sd": 0.31,
+   "digit": 0.38,
+   "upper": 0.404,
+   "colon": 0.588,
+   "open_paren": 0.419,
+   "quote": 0.427,
+   "non_ascii": 0.427,
+   "apostrophe": 0.436,
+   "comma": 0.559
+  }
+ }
+}

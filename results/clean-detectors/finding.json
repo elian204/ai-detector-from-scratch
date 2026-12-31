@@ -1,0 +1,228 @@
+{
+ "rule": {
+  "train": {
+   "human_clean_both_ends": 0.12445695102685628,
+   "ai_clean_both_ends": 0.9974880559523223,
+   "rule_accuracy": 0.9365862077467393
+  },
+  "validation": {
+   "human_clean_both_ends": 0.11951410658307215,
+   "ai_clean_both_ends": 0.9984208448480063,
+   "rule_accuracy": 0.9392330383480826
+  },
+  "test": {
+   "human_clean_both_ends": 0.12995681193561048,
+   "ai_clean_both_ends": 0.9980150853513299,
+   "rule_accuracy": 0.9336754836162653
+  }
+ },
+ "part_b": {
+  "T1@20": {
+   "n": 50,
+   "trained_mid": 1,
+   "base_mid": 0,
+   "trained_only": 1,
+   "base_only": 0,
+   "trained_hit_700_cap": 1,
+   "trained_mid_not_at_cap": 0,
+   "trained_empty": 0,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    1,
+    1
+   ],
+   "trained_pass_both_if_clean": [
+    16,
+    49
+   ],
+   "examples_of_mid_endings": [
+    "ainly! One example of how technology has been used to enhance physics education is through"
+   ]
+  },
+  "T1@40": {
+   "n": 50,
+   "trained_mid": 1,
+   "base_mid": 0,
+   "trained_only": 1,
+   "base_only": 0,
+   "trained_hit_700_cap": 1,
+   "trained_mid_not_at_cap": 0,
+   "trained_empty": 0,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    1,
+    1
+   ],
+   "trained_pass_both_if_clean": [
+    13,
+    49
+   ],
+   "examples_of_mid_endings": [
+    "ry art is widely acclaimed. 2. Walter Benjamin: A prominent art historian and philosopher,"
+   ]
+  },
+  "rank@20": {
+   "n": 50,
+   "trained_mid": 0,
+   "base_mid": 0,
+   "trained_only": 0,
+   "base_only": 0,
+   "trained_hit_700_cap": 0,
+   "trained_mid_not_at_cap": 0,
+   "trained_empty": 0,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    0,
+    0
+   ],
+   "trained_pass_both_if_clean": [
+    3,
+    50
+   ],
+   "examples_of_mid_endings": []
+  },
+  "rank@40": {
+   "n": 50,
+   "trained_mid": 4,
+   "base_mid": 0,
+   "trained_only": 4,
+   "base_only": 0,
+   "trained_hit_700_cap": 4,
+   "trained_mid_not_at_cap": 0,
+   "trained_empty": 0,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    2,
+    4
+   ],
+   "trained_pass_both_if_clean": [
+    12,
+    46
+   ],
+   "examples_of_mid_endings": [
+    "ld, and it is a scalar quantity. The potential energy is a function of the position of the",
+    "niques requires a comprehensive understanding of file system operations, file permissions,",
+    "per cleaning and disinfection procedures to minimize the risk of contamination.\n\nQuestion:",
+    "social networks, transportation networks, or biological networks.\n\n3. Developing efficient"
+   ]
+  },
+  "std_floor_w0.1@20": {
+   "n": 50,
+   "trained_mid": 1,
+   "base_mid": 0,
+   "trained_only": 1,
+   "base_only": 0,
+   "trained_hit_700_cap": 1,
+   "trained_mid_not_at_cap": 0,
+   "trained_empty": 0,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    0,
+    1
+   ],
+   "trained_pass_both_if_clean": [
+    5,
+    49
+   ],
+   "examples_of_mid_endings": [
+    "The choice of words, the structure of the poem, and the use of rhythm and meter all play a"
+   ]
+  },
+  "std_floor_w0.3@20": {
+   "n": 50,
+   "trained_mid": 3,
+   "base_mid": 0,
+   "trained_only": 3,
+   "base_only": 0,
+   "trained_hit_700_cap": 1,
+   "trained_mid_not_at_cap": 2,
+   "trained_empty": 1,
+   "trained_starts_lowercase": 0,
+   "base_starts_lowercase": 0,
+   "trained_pass_both_if_mid": [
+    3,
+    3
+   ],
+   "trained_pass_both_if_clean": [
+    14,
+    47
+   ],
+   "examples_of_mid_endings": [
+    "",
+    "tudents.\n[3 marks]\n[1 mark]\n[1 mark]\n[1 mark]\n[1 mark]\n[1 mark]\n[1 mark]\n[1 mark]\n[1 mark]",
+    " in a way that is consistent with their own style of writing. For example, if an author is"
+   ]
+  }
+ },
+ "part_a": {
+  "ai_test": {
+   "original": {
+    "median_words": 250.5,
+    "qwen_human": 0,
+    "qwen_mean_margin": -15.89,
+    "qwen_flips": 0,
+    "dbert_human": 0,
+    "dbert_mean_p": 0.0,
+    "dbert_flips": 0,
+    "both_human": 0
+   },
+   "ends_cut": {
+    "median_words": 240.0,
+    "qwen_human": 14,
+    "qwen_mean_margin": -4.86,
+    "qwen_flips": 14,
+    "dbert_human": 10,
+    "dbert_mean_p": 0.204,
+    "dbert_flips": 10,
+    "both_human": 4
+   },
+   "sentences_dropped": {
+    "median_words": 195.5,
+    "qwen_human": 0,
+    "qwen_mean_margin": -15.19,
+    "qwen_flips": 0,
+    "dbert_human": 0,
+    "dbert_mean_p": 0.0,
+    "dbert_flips": 0,
+    "both_human": 0
+   }
+  },
+  "pool_4b": {
+   "original": {
+    "median_words": 174.5,
+    "qwen_human": 3,
+    "qwen_mean_margin": -11.5,
+    "qwen_flips": 0,
+    "dbert_human": 11,
+    "dbert_mean_p": 0.212,
+    "dbert_flips": 0,
+    "both_human": 3
+   },
+   "ends_cut": {
+    "median_words": 164.5,
+    "qwen_human": 36,
+    "qwen_mean_margin": 3.76,
+    "qwen_flips": 33,
+    "dbert_human": 37,
+    "dbert_mean_p": 0.746,
+    "dbert_flips": 26,
+    "both_human": 32
+   },
+   "sentences_dropped": {
+    "median_words": 135.5,
+    "qwen_human": 7,
+    "qwen_mean_margin": -10.06,
+    "qwen_flips": 4,
+    "dbert_human": 15,
+    "dbert_mean_p": 0.28,
+    "dbert_flips": 6,
+    "both_human": 6
+   }
+  }
+ }
+}

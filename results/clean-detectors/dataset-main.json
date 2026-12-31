@@ -1,0 +1,132 @@
+{
+ "raw": {
+  "human": 22742,
+  "original_ai": 23083,
+  "base_0.6b_doc": 1791,
+  "base_0.6b_qa": 1800,
+  "base_4b_qa": 1800,
+  "base_4b_doc": 1793
+ },
+ "usable_after_trimming": {
+  "human": 17516,
+  "original_ai": 19262,
+  "base_0.6b_qa": 1612,
+  "base_0.6b_doc": 1691,
+  "base_4b_qa": 1591,
+  "base_4b_doc": 1655
+ },
+ "dropped_as_shared_or_repeated": {
+  "train:human": 9,
+  "validation:human": 21,
+  "validation:original_ai": 1,
+  "test:human": 9
+ },
+ "unmatched_humans": {
+  "test": 1,
+  "train": 5,
+  "validation": 1
+ },
+ "train": {
+  "rows": 30338,
+  "origin": {
+   "human": 15169,
+   "base_0.6b_qa": 1280,
+   "base_4b_qa": 1259,
+   "base_4b_doc": 1297,
+   "base_0.6b_doc": 1354,
+   "original_ai": 9979
+  },
+  "crops": {
+   "none": 8970,
+   "start+end": 859,
+   "start": 2720,
+   "end": 2620
+  },
+  "source": {
+   "arxiv": 2123,
+   "arxiv-preprints": 191,
+   "blog": 55,
+   "gutenberg": 2085,
+   "ml-q-and-ai": 79,
+   "openstax": 2197,
+   "personal-blog": 196,
+   "plos": 2188,
+   "pmc": 2102,
+   "stackexchange": 1584,
+   "website": 74,
+   "wikimedia": 2295
+  },
+  "median_words": {
+   "0": 142,
+   "1": 132
+  }
+ },
+ "validation": {
+  "rows": 2724,
+  "origin": {
+   "human": 1362,
+   "base_0.6b_qa": 119,
+   "base_4b_qa": 110,
+   "base_0.6b_doc": 121,
+   "base_4b_doc": 109,
+   "original_ai": 903
+  },
+  "crops": {
+   "none": 705,
+   "end": 260,
+   "start+end": 128,
+   "start": 269
+  },
+  "source": {
+   "arxiv": 159,
+   "arxiv-preprints": 6,
+   "blog": 4,
+   "gutenberg": 146,
+   "ml-q-and-ai": 9,
+   "openstax": 231,
+   "personal-blog": 17,
+   "plos": 188,
+   "pmc": 157,
+   "stackexchange": 195,
+   "website": 5,
+   "wikimedia": 245
+  },
+  "median_words": {
+   "0": 133,
+   "1": 128
+  }
+ },
+ "test": {
+  "rows": 1956,
+  "origin": {
+   "human": 978,
+   "base_4b_qa": 97,
+   "base_0.6b_doc": 85,
+   "base_4b_doc": 79,
+   "base_0.6b_qa": 80,
+   "original_ai": 637
+  },
+  "crops": {
+   "start": 204,
+   "none": 489,
+   "end": 196,
+   "start+end": 89
+  },
+  "source": {
+   "arxiv": 128,
+   "gutenberg": 129,
+   "ml-q-and-ai": 8,
+   "openstax": 149,
+   "personal-blog": 8,
+   "plos": 141,
+   "pmc": 95,
+   "stackexchange": 132,
+   "website": 9,
+   "wikimedia": 179
+  },
+  "median_words": {
+   "0": 140,
+   "1": 134
+  }
+ }
+}

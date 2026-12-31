@@ -48,6 +48,7 @@ project:
 | 19 | [Robustness evaluation](scripts/19_robustness-evaluation/) | Calibration, threshold, and slice analysis on labeled data |
 | 20 | [GRPO diagnostics](scripts/20_grpo-diagnostics/) | Measure the stage-18 trainer without editing it |
 | 21 | [Pool trade-off check](scripts/21_pool-tradeoff/) | Score the frozen base pools and judge detector extremes, no training |
+| 23 | [Clean detectors](scripts/23_clean-detectors/) | Detectors without the sentence-ends shortcut, [report](results/clean-detectors/README.md) |
 
 The reusable inference code is in [`src/ai_detector`](src/ai_detector/), and
 the repository checks are in [`tests`](tests/). Stages with additional setup

@@ -133,5 +133,6 @@ def test_a_new_letter_ends_the_answer_only_after_a_complete_sentence():
         assert t.end_at_next_item(answer + tail) == answer
     for same in ("\n\nOur correspondent continues: They also rest.", "\n\nA reader once told me so.", "\n\nAnswers vary a lot."):
         assert t.end_at_next_item(answer + same) == answer + same
+    assert t.end_at_next_item('He said “yes.”\n\nA reader asks: Why?') == 'He said “yes.”'
     assert t.end_at_next_item("He wondered what\nQ: this is") == "He wondered what\nQ: this is"
     assert t.end_at_next_item("A reader asks: first? No.") == "A reader asks: first? No."

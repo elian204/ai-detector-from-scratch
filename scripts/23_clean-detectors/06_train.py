@@ -24,7 +24,7 @@ BASES = {
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("name", choices=BASES)
-    parser.add_argument("--corpus", choices=("main", "web"), required=True)
+    parser.add_argument("--corpus", choices=("main", "web", "main-n1"), required=True)
     parser.add_argument("--limit", type=int, default=None, help="pilot on the first N training rows")
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--out", type=Path, default=None)

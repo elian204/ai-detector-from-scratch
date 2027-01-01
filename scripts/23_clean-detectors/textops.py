@@ -195,10 +195,10 @@ def mostly_latin(text):
 # A new letter, question or answer that starts after a finished sentence. The first group may start anywhere,
 # the second only on a new line. "Our correspondent continues:" is still the same answer.
 NEXT_ITEM = re.compile(
-    r"""(?<=[.!?"')\]*])\s+[*_#"]*(?:
+    r"""(?<=[.!?"'”’)\]*])\s+[*_#"]*(?:
         (?:A|An|The|Another|One|Our)\s(?:\w+\s)?(?:reader|correspondent|columnist|editor)\s(?:then\s|also\s)?(?:asks|writes|replies|responds|answers|queries|wonders|says)\b[^\n.!?]{0,40}:
       | From\sthe\sletters\spage
-    ) | (?<=[.!?"')\]*])[ \t]*\n\s*[*_#"]*(?:
+    ) | (?<=[.!?"'”’)\]*])[ \t]*\n\s*[*_#"]*(?:
         (?:Q|A|Question|Answer|Reader|Correspondent|Editor|Response|Title|From|To|Re)\s?\d{0,2}[*_]*:
       | (?:A|An|The|Another|One|Our)\s(?:\w+\s)?(?:reader|correspondent|columnist|editor|question)\b(?![^\n:]*(?:continu|conclud|adds|goes on))[^\n.!?]{0,60}:
       | Dear\s(?:Sir|Editor|Madam|Mr|Ms|Mrs|Dr|[A-Z])

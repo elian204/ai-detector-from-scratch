@@ -6,7 +6,7 @@
 - Every table: [TABLES.md](TABLES.md), as data in `tables.json`; one row per answer, without the text, in `answers.csv.gz`
 - Thirty random answers in full: [SAMPLES.md](SAMPLES.md)
 - Free check on Step 1 text: [STEP1-BY-SETTING.md](STEP1-BY-SETTING.md)
-- The judge test and the novelty test follow in their own commits, each with its plan first
+- Judge test: [judging/PLAN.md](judging/PLAN.md). Novelty test: [../novelty/PLAN.md](../novelty/PLAN.md)
 
 "Passes" means that the detector calls the text human. All 19,200 planned answers were generated. 16,036 were kept and scored; the other 3,164 were thrown out (nearly all for being under 150 words) and count as fails.
 

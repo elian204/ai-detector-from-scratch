@@ -1,0 +1,16 @@
+{
+ "judges": [
+  "claude-opus-5-5",
+  "gpt-6.2-sol"
+ ],
+ "limit_usd": 9.5,
+ "projected_total_usd": 5.04,
+ "sha256": {
+  "PLAN.md": "a2013b8c16e63180f6f9023d85d6515034a8be3862480113715b763dce6de665",
+  "pairs.json": "785c56fa214e6d0d513c29c070e7a133de209aa15f45023edacb27c7075621df",
+  "qualification.json": "d6b12cb6146b615c9abde037fa48e9af23c93398000687e173b8cc9c93542dbb",
+  "judge-pairs-text.jsonl": "57a8472f3d216926f7cb6f1b2660ef5ae0fa234fb398de9cebc4b8ce8a85f87c",
+  "17_judge.py": "7511453e57927eff117fa28930302cc1526922c3d7d1ac19f9a4279441b64ce1",
+  "judge_pairs.py": "07cb517654f8fc091f34c470dda28801cf760290f091f5fd602d82d5c2b6beda"
+ }
+}

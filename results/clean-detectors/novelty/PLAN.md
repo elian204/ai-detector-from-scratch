@@ -50,8 +50,8 @@ The main numbers are the share of kept answers that pass **both** detectors, ove
 
 ## Change, 1 January 2027, before any score of either copy was read
 
-The first training run of the Qwen3 copy failed in epoch 1. This GPU trains in half precision (float16), which holds numbers up to 65,504. The last layer's output reached about 111,000, the loss became "not a number", and the run was useless. It was thrown away and is not reported as a copy.
+The first training run of the Qwen3 copy failed in epoch 1. This GPU trains in half precision (float16), which holds numbers up to 65,504. The output of the last layer's feed-forward block reached about 111,000, the loss became "not a number", and the run was useless. It was thrown away and is not reported as a copy.
 
-The copy is trained again from the start with the same data, seed and settings. The only change is that the **last layer runs in full precision** (float32). On 545 validation texts with the failed run's weights, this gives the same answers as full precision throughout and no overflow. The run now also stops at the first bad loss. The original Qwen3 detector never overflowed and is not retrained. The DistilBERT copy trained normally.
+The copy is trained again from the start with the same data, seed and settings. The only change is that the **last layer runs in full precision** (float32). With the failed run's weights, on 545 of the 3,266 validation texts, this gives no overflow and the same label as full precision throughout on every text (largest difference in a raw output 0.0036). The run now also stops at the first logged loss that is not a number. No such loss appeared in the original Qwen3 run, which is not retrained. Two trainings can still differ by chance, as noted above. The DistilBERT copy trained normally.
 
 If this run fails too, the Qwen3 half of the test is reported as failed, not repeated with other seeds.

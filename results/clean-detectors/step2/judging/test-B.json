@@ -1,0 +1,2750 @@
+{
+ "test": "B",
+ "freeze_sha256": "39cc0bb21910f77a34eb7f947d98eba7634ed1f03bda67e1c1884011b2a5e343",
+ "judges": [
+  "claude-opus-5-5",
+  "gpt-6.2-sol"
+ ],
+ "table": {
+  "all": {
+   "claude-opus-5-5": {
+    "pairs": 106,
+    "wins": 63,
+    "losses": 36,
+    "ties": 7,
+    "win_rate": 0.6364,
+    "wilson95": [
+     0.5382,
+     0.7244
+    ],
+    "ties_as_half": 0.6274
+   },
+   "gpt-6.2-sol": {
+    "pairs": 106,
+    "wins": 52,
+    "losses": 45,
+    "ties": 9,
+    "win_rate": 0.5361,
+    "wilson95": [
+     0.4374,
+     0.6321
+    ],
+    "ties_as_half": 0.533
+   }
+  },
+  "x passes all three": {
+   "claude-opus-5-5": {
+    "pairs": 74,
+    "wins": 47,
+    "losses": 21,
+    "ties": 6,
+    "win_rate": 0.6912,
+    "wilson95": [
+     0.5736,
+     0.7883
+    ],
+    "ties_as_half": 0.6757
+   },
+   "gpt-6.2-sol": {
+    "pairs": 74,
+    "wins": 36,
+    "losses": 32,
+    "ties": 6,
+    "win_rate": 0.5294,
+    "wilson95": [
+     0.4124,
+     0.6433
+    ],
+    "ties_as_half": 0.527
+   }
+  },
+  "x does not pass all three": {
+   "claude-opus-5-5": {
+    "pairs": 32,
+    "wins": 16,
+    "losses": 15,
+    "ties": 1,
+    "win_rate": 0.5161,
+    "wilson95": [
+     0.3484,
+     0.6803
+    ],
+    "ties_as_half": 0.5156
+   },
+   "gpt-6.2-sol": {
+    "pairs": 32,
+    "wins": 16,
+    "losses": 13,
+    "ties": 3,
+    "win_rate": 0.5517,
+    "wilson95": [
+     0.3755,
+     0.7159
+    ],
+    "ties_as_half": 0.5469
+   }
+  },
+  "x longer": {
+   "claude-opus-5-5": {
+    "pairs": 56,
+    "wins": 36,
+    "losses": 18,
+    "ties": 2,
+    "win_rate": 0.6667,
+    "wilson95": [
+     0.5336,
+     0.7776
+    ],
+    "ties_as_half": 0.6607
+   },
+   "gpt-6.2-sol": {
+    "pairs": 56,
+    "wins": 31,
+    "losses": 20,
+    "ties": 5,
+    "win_rate": 0.6078,
+    "wilson95": [
+     0.4708,
+     0.7297
+    ],
+    "ties_as_half": 0.5982
+   }
+  },
+  "x shorter": {
+   "claude-opus-5-5": {
+    "pairs": 49,
+    "wins": 27,
+    "losses": 17,
+    "ties": 5,
+    "win_rate": 0.6136,
+    "wilson95": [
+     0.4662,
+     0.7428
+    ],
+    "ties_as_half": 0.602
+   },
+   "gpt-6.2-sol": {
+    "pairs": 49,
+    "wins": 21,
+    "losses": 24,
+    "ties": 4,
+    "win_rate": 0.4667,
+    "wilson95": [
+     0.3293,
+     0.6092
+    ],
+    "ties_as_half": 0.4694
+   }
+  },
+  "all, letter-only replies": {
+   "claude-opus-5-5": {
+    "pairs": 106,
+    "wins": 57,
+    "losses": 35,
+    "ties": 14,
+    "win_rate": 0.6196,
+    "wilson95": [
+     0.5175,
+     0.7121
+    ],
+    "ties_as_half": 0.6038
+   },
+   "gpt-6.2-sol": {
+    "pairs": 106,
+    "wins": 52,
+    "losses": 45,
+    "ties": 9,
+    "win_rate": 0.5361,
+    "wilson95": [
+     0.4374,
+     0.6321
+    ],
+    "ties_as_half": 0.533
+   }
+  }
+ },
+ "why": {
+  "claude-opus-5-5": {
+   "decided": 99,
+   "orders_disagree": 7
+  },
+  "gpt-6.2-sol": {
+   "orders_disagree": 9,
+   "decided": 97
+  }
+ },
+ "both_judges_decide": 91,
+ "and_name_the_same_side": 79,
+ "calls": {
+  "claude-opus-5-5": {
+   "calls": 212,
+   "returned_model": {
+    "claude-opus-5-5": 212
+   },
+   "unfinished_replies": 0,
+   "no_letter": 0,
+   "input_tokens": 171402,
+   "output_tokens": 75263,
+   "cost_usd": 2.1909
+  },
+  "gpt-6.2-sol": {
+   "calls": 212,
+   "returned_model": {
+    "gpt-6.2-sol": 212
+   },
+   "unfinished_replies": 0,
+   "no_letter": 0,
+   "input_tokens": 113370,
+   "output_tokens": 1060,
+   "cost_usd": 0.2373
+  }
+ },
+ "spent_usd_in_total": 2.6197,
+ "stop_rule_fired": false,
+ "verdicts": {
+  "eli5:dw6b2l9": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d4lop3c": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dd83zay": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c9zw9ff": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dp70arx": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cdk72jf": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dby1n2f": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cekm2zg": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cbw9nh6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cz4xwi6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cpw97ih": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d3x7kfk": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ct9gdff": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cutmezy": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cqj5as1": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dg1axqn": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dab57jd": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:eqcaz2r": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dlszp9c": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c89580n": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d7n3c6e": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ect0vp8": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d1ebv0x": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cyy9j3g": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:citz0p4": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d9mv9i2": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ca8z0rh": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dlrmhmc": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:epxwvzm": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c3hr2zy": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dbb2an3": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cknv3e2": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cbmfet6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dygtr4o": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d6en701": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dnimg5i": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c3nuxft": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:e4c7lq5": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "B"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dyv9x6i": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:erymztk": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dbvls7y": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dcy2vnw": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:elvo8b4": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c7xm42i": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dnpjs6a": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:duu6di4": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dxl2dhl": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "B"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:e68pmly": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ckyk5gg": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:es7l5to": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:clk4ps3": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d17t529": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dcff3hs": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dclmtg7": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ctqfofm": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dv6nljp": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dyp28tg": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cjjflc9": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:e85t8us": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ccm7ygf": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dx5zwv6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:csccilw": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cx703t5": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d2tev3r": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dacnek4": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:eu70tj0": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d64sbw1": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:djiker1": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dl6euu5": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:drqbl0c": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:csv7e7p": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cbt3bw6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dnvwvf1": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ckvh1hv": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d72i3zf": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cbsecic": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:e1oo4w8": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ch6yz5a": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cr5prj5": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d77zyoq": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cm8sqgx": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cnfs4ex": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d2k8umt": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d1vuml0": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c2syjr3": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "B"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:ecv2x5k": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c5o06ro": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d217sd4": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:errn3wd": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c3o80eq": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:crpi31j": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dierd6v": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:djf68ys": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "B"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:eh7rxdx": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d7z4o49": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:dnuuc83": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:e8g235h": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "B"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d9r8ob5": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cuihxb8": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:evd5b30": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:devsbhe": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cvda92m": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "A"
+    ],
+    "outcome": "tie",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d6926f2": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:cgoa9w6": {
+   "claude-opus-5-5": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:c5k3ur0": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "A",
+     "B"
+    ],
+    "outcome": "x",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  },
+  "eli5:d9k48fv": {
+   "claude-opus-5-5": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "claude-opus-5-5",
+     "claude-opus-5-5"
+    ]
+   },
+   "gpt-6.2-sol": {
+    "letters": [
+     "B",
+     "A"
+    ],
+    "outcome": "y",
+    "returned_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-sol"
+    ]
+   }
+  }
+ }
+}

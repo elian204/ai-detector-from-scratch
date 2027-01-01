@@ -1,0 +1,78 @@
+{
+ "n1_generated": {
+  "train": 3000,
+  "validation": 300
+ },
+ "n1_usable": {
+  "train": 2815,
+  "validation": 272
+ },
+ "dropped_whole_texts": {},
+ "windows_refused": {
+  "human: already a training text": 19825,
+  "human: does not fit": 1177,
+  "N1: has words of the prompt": 117,
+  "N1: does not fit": 8,
+  "human: shares 30 words with a test text": 2
+ },
+ "human_minus_n1_words": {
+  "mean": -0.12381883349625285,
+  "largest": 28,
+  "human_shorter": 308,
+  "equal": 2485,
+  "human_longer": 276
+ },
+ "train": {
+  "original_rows": 30338,
+  "added_rows": 5596,
+  "added_origin": {
+   "human": 2798,
+   "N1_0.6b": 1410,
+   "N1_4b": 1388
+  },
+  "added_source": {
+   "arxiv": 370,
+   "arxiv-preprints": 34,
+   "blog": 7,
+   "gutenberg": 374,
+   "ml-q-and-ai": 15,
+   "openstax": 376,
+   "personal-blog": 28,
+   "plos": 398,
+   "pmc": 387,
+   "stackexchange": 410,
+   "website": 11,
+   "wikimedia": 388
+  },
+  "median_words": {
+   "0": 164,
+   "1": 164
+  }
+ },
+ "validation": {
+  "original_rows": 2724,
+  "added_rows": 542,
+  "added_origin": {
+   "human": 271,
+   "N1_0.6b": 138,
+   "N1_4b": 133
+  },
+  "added_source": {
+   "arxiv": 31,
+   "arxiv-preprints": 1,
+   "gutenberg": 34,
+   "ml-q-and-ai": 2,
+   "openstax": 40,
+   "personal-blog": 2,
+   "plos": 34,
+   "pmc": 35,
+   "stackexchange": 48,
+   "website": 2,
+   "wikimedia": 42
+  },
+  "median_words": {
+   "0": 167,
+   "1": 165
+  }
+ }
+}

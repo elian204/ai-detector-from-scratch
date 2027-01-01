@@ -55,3 +55,9 @@ The first training run of the Qwen3 copy failed in epoch 1. This GPU trains in h
 The copy is trained again from the start with the same data, seed and settings. The only change is that the **last layer runs in full precision** (float32). With the failed run's weights, on 545 of the 3,266 validation texts, this gives no overflow and the same label as full precision throughout on every text (largest difference in a raw output 0.0036). The run now also stops at the first logged loss that is not a number. No such loss appeared in the original Qwen3 run, which is not retrained. Two trainings can still differ by chance, as noted above. The DistilBERT copy trained normally.
 
 If this run fails too, the Qwen3 half of the test is reported as failed, not repeated with other seeds.
+
+## The Qwen3 copy failed a second time, still before any score of either copy was read
+
+With the last layer in full precision the loss still became "not a number", near the end of epoch 1. No checkpoint was saved, so the place where it broke is not known. As fixed above, the Qwen3 half is reported as failed and is not run again under this plan.
+
+The main numbers need both detectors, so **the test has no reading under its own rule**. What remains is DistilBERT alone: the same tables, and the same limits applied to it as a description, not as the planned result.

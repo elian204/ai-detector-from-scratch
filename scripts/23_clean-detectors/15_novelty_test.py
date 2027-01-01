@@ -189,10 +189,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("what", choices=("prompts", "data", "shape", "score", "report"))
     parser.add_argument("--detector", choices=(*COPIES, "clean_qwen3", "clean_distilbert", "clean_roberta_web"))
+    parser.add_argument("--only", choices=("Qwen3", "DistilBERT"), help="report one detector, when the other copy failed")
     args = parser.parse_args()
     if args.what == "score":
         score(args.detector)
     elif args.what == "report":
-        importlib.import_module("16_novelty_report").main()
+        importlib.import_module("16_novelty_report").main(args.only)
     else:
         {"prompts": build_prompts, "data": build_data, "shape": shape_n3}[args.what]()

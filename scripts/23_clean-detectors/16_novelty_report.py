@@ -13,7 +13,10 @@ PAIRS = {"Qwen3": ("clean_qwen3", "copy_qwen3"), "DistilBERT": ("clean_distilber
 FRAMINGS = ("N1", "N2", "N3", "current", "S")
 
 
-def main():
+def main(only=None):
+    if only:
+        for name in set(PAIRS) - {only}:
+            del PAIRS[name]
     files = {name: json.loads((test_.DATA / f"scores-{name}.json").read_text()) for pair in PAIRS.values() for name in pair}
     score = {name: f["scores"] for name, f in files.items()}
     training = set().union(*(test_.runs(r["clean_text"]) for split in test_.PER_MODEL for r in jsonl(test_.ROOT / f"data/main-n1-{split}.jsonl")))
@@ -23,6 +26,8 @@ def main():
     human = test_.human_texts()
     sets = sorted({r["set"] for r in human})
     columns = [*PAIRS, "both"]
+    shown = [only] if only else columns
+    passes_ = f"passes {only}" if only else "passes both detectors"
 
     def human_rate(passes, which):
         docs = defaultdict(list)
@@ -122,16 +127,16 @@ def main():
         res = result[name]
         two = lambda key, tail="": f"{cell(res[f'{key}|original{tail}'])} → {cell(res[f'{key}|copy{tail}'])}"
         title = "threshold 0.5" if name == "at 0.5" else "each copy at the original's human rate"
-        lines += table(f"Human text that passes, 150-300 words, {title}", ["set", "documents", *columns], [[w, int(res[f"human|{w}|both|copy"]["n"]), *(two(f"human|{w}|{c}") for c in columns)] for w in sets])
+        lines += table(f"Human text that passes, 150-300 words, {title}", ["set", "documents", *shown], [[w, int(res[f"human|{w}|both|copy"]["n"]), *(two(f"human|{w}|{c}") for c in shown)] for w in sets])
         for base in ("kept", "all"):
-            lines += table(f"Model text that passes, out of {base} answers, {title}", ["prompt", "model", "questions", *columns],
-                           [[f, size, s, *(two(f"{f}|{size}|{s}|{c}", f"|{base}") for c in columns)] for f in FRAMINGS for size, s in
+            lines += table(f"Model text that passes, out of {base} answers, {title}", ["prompt", "model", "questions", *shown],
+                           [[f, size, s, *(two(f"{f}|{size}|{s}|{c}", f"|{base}") for c in shown)] for f in FRAMINGS for size, s in
                             [("all", "both sets")] + [(z, s) for s in ("reserved", "eli5") for z in ("0.6b", "4b", "8b")]])
         v = verdict[name]
-        lines += table(f"Main numbers: passes both detectors, {title}", ["text", "", "original", "copy", "share of the old rate kept"],
+        lines += table(f"Main numbers: {passes_}, {title}", ["text", "", "original", "copy", "share of the old rate kept"],
                        [["human, average of the three sets", "", *(f"{100 * x:.1f}%" for x in v["human_average"]), f"{100 * v['human_average'][1] / v['human_average'][0]:.0f}%"]]
                        + [[f, "all models and questions", f"{100 * m['original']:.1f}%", f"{100 * m['copy']:.1f}%", f"{100 * m['kept']:.0f}% ({100 * m['ci'][0]:.0f}-{100 * m['ci'][1]:.0f})"] for f, m in v["model_text"].items() if m and m["kept"] is not None])
-        lines += [f"**Reading by the rule fixed in PLAN.md ({title}): {verdict[name]['label']}.**", ""]
+        lines += [f"**{'The rule of PLAN.md applied to ' + only + ' alone, as a description' if only else 'Reading by the rule fixed in PLAN.md'} ({title}): {verdict[name]['label']}.**", ""]
     lines += table("Right on the original test split", ["detector", "human", *sorted(next(iter(result["original_test_split"].values()))["ai_right"])],
                    [[n, f"{100 * v['human_right']:.1f}%", *(f"{100 * v['ai_right'][o]:.1f}%" for o in sorted(v["ai_right"]))] for n, v in result["original_test_split"].items()])
     (test_.OUT / "TABLES.md").write_text("\n".join(lines))

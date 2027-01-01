@@ -125,3 +125,13 @@ def test_step2_bootstrap_and_cut_mark():
     text = " ".join(t.canonicalise(raw).split()[:101])
     marked = tables.mark({"raw": raw, "text": text, "words": 101})
     assert t.canonicalise(marked.split(" **[CUT]**")[0]) == text
+
+
+def test_a_new_letter_ends_the_answer_only_after_a_complete_sentence():
+    answer = "Cats purr for many reasons. Some are simple."
+    for tail in ("\n\nA reader asks: Why do dogs bark?", " A reader asks: Why?", "\nQ: Next one?", "\n\nFrom the letters page of a magazine", "\n\nDear Sir, I write"):
+        assert t.end_at_next_item(answer + tail) == answer
+    for same in ("\n\nOur correspondent continues: They also rest.", "\n\nA reader once told me so.", "\n\nAnswers vary a lot."):
+        assert t.end_at_next_item(answer + same) == answer + same
+    assert t.end_at_next_item("He wondered what\nQ: this is") == "He wondered what\nQ: this is"
+    assert t.end_at_next_item("A reader asks: first? No.") == "A reader asks: first? No."

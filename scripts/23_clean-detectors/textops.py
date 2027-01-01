@@ -190,3 +190,25 @@ def mostly_latin(text):
     """False for text that drifted into another script, which small base models do."""
     letters = [c for c in text if c.isalpha()]
     return bool(letters) and sum(c < "\u0250" for c in letters) >= 0.97 * len(letters)
+
+
+# A new letter, question or answer that starts after a finished sentence. The first group may start anywhere,
+# the second only on a new line. "Our correspondent continues:" is still the same answer.
+NEXT_ITEM = re.compile(
+    r"""(?<=[.!?"')\]*])\s+[*_#"]*(?:
+        (?:A|An|The|Another|One|Our)\s(?:\w+\s)?(?:reader|correspondent|columnist|editor)\s(?:then\s|also\s)?(?:asks|writes|replies|responds|answers|queries|wonders|says)\b[^\n.!?]{0,40}:
+      | From\sthe\sletters\spage
+    ) | (?<=[.!?"')\]*])[ \t]*\n\s*[*_#"]*(?:
+        (?:Q|A|Question|Answer|Reader|Correspondent|Editor|Response|Title|From|To|Re)\s?\d{0,2}[*_]*:
+      | (?:A|An|The|Another|One|Our)\s(?:\w+\s)?(?:reader|correspondent|columnist|editor|question)\b(?![^\n:]*(?:continu|conclud|adds|goes on))[^\n.!?]{0,60}:
+      | Dear\s(?:Sir|Editor|Madam|Mr|Ms|Mrs|Dr|[A-Z])
+    )""", re.X)
+
+
+def end_at_next_item(raw):
+    """The raw answer up to the first new letter or question that follows a complete sentence."""
+    for m in NEXT_ITEM.finditer(raw):
+        before = raw[: m.start()].rstrip()
+        if before and not ends_mid_sentence(before):
+            return before
+    return raw

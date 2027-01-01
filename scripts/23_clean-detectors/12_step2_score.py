@@ -54,12 +54,16 @@ def shape(raw, hit_cap, tokens):
             "finished": cut is None, "loop_full": is_loop(clean), "loop_text": is_loop(text), "second_item": bool(SECOND_ITEM.search(text))}
 
 
-def shape_all():
+def token_counter():
     from transformers import AutoTokenizer
 
     toks = [AutoTokenizer.from_pretrained(PROJECT / "models" / m) for m in ("distilbert", "qwen3-variable")]
     toks.append(AutoTokenizer.from_pretrained("FacebookAI/roberta-base"))
-    tokens = lambda text: max(len(t(text, verbose=False)["input_ids"]) for t in toks)
+    return lambda text: max(len(t(text, verbose=False)["input_ids"]) for t in toks)
+
+
+def shape_all():
+    tokens = token_counter()
     out = []
     for size in prompts_.included_models():
         wanted = [r["id"] for r in jsonl(DATA / f"prompts-{size}.jsonl")]

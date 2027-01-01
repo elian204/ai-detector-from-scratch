@@ -6,6 +6,8 @@ best epoch by validation accuracy with patience 1, temperature fitted on validat
 the variable readout at <|im_end|>. Changed: fp16 autocast over float32 weights, because this GPU has
 no native bfloat16, and no FlashAttention or torch.compile.
 
+Added on 1 January 2027, for the main-n1 corpus only: Qwen3's last layer runs in float32 (last_layer_in_float32).
+
 The test split is not read here.
 """
 
@@ -21,6 +23,23 @@ BASES = {
 }
 
 
+def last_layer_in_float32(model):
+    """The first main-n1 run died in epoch 1: the last MLP's output passed 65,504, the largest float16 number, and the
+    loss became NaN. The residual stream is float32 already, so this layer alone needs to leave autocast."""
+    import torch
+
+    layer = model.model.layers[-1]
+    forward = layer.forward
+
+    def full(hidden_states, *args, **kwargs):
+        def up(x):
+            return x.float() if torch.is_tensor(x) and x.is_floating_point() else tuple(map(up, x)) if isinstance(x, tuple) else x
+        with torch.autocast("cuda", enabled=False):
+            return forward(up(hidden_states), *map(up, args), **{k: up(v) for k, v in kwargs.items()})
+
+    layer.forward = full
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("name", choices=BASES)
@@ -33,7 +52,11 @@ def main():
     import torch
     from datasets import Dataset
     from transformers import (AutoModelForSequenceClassification, AutoTokenizer, DataCollatorWithPadding,
-                              EarlyStoppingCallback, Trainer, TrainingArguments, set_seed)
+                              EarlyStoppingCallback, Trainer, TrainerCallback, TrainingArguments, set_seed)
+
+    class StopOnNaN(TrainerCallback):
+        def on_log(self, args, state, control, logs=None, **kwargs):
+            assert np.isfinite([float(v) for k, v in (logs or {}).items() if k.endswith("loss")]).all(), f"non-finite loss: {logs}"
 
     base, kind, max_length = BASES[args.name]
     out = args.out or ROOT / "models" / f"{args.name}-{args.corpus}"
@@ -64,6 +87,8 @@ def main():
     if kind == "causal":
         model.config.pad_token_id = tok.pad_token_id
         model.config.use_cache = False
+        if args.corpus == "main-n1":
+            last_layer_in_float32(model)
     accumulate = 2 if kind == "causal" else 1  # the same batch of 16, in two halves so that Qwen3 fits in 22 GB
     trainer = Trainer(
         model=model,
@@ -76,7 +101,7 @@ def main():
         train_dataset=data["train"], eval_dataset=data["validation"], processing_class=tok,
         data_collator=DataCollatorWithPadding(tok, pad_to_multiple_of=8),
         compute_metrics=lambda p: {"accuracy": float((np.argmax(p.predictions, axis=1) == p.label_ids).mean())},
-        callbacks=[EarlyStoppingCallback(early_stopping_patience=1)],
+        callbacks=[EarlyStoppingCallback(early_stopping_patience=1), StopOnNaN()],
     )
     result = trainer.train()
     pred = trainer.predict(data["validation"])

@@ -47,3 +47,11 @@ The main numbers are the share of kept answers that pass **both** detectors, ove
 **Extra check.** The copies may simply be stricter with everything. So each copy's threshold is also moved until its own human rate equals the original's, and the same comparison is made again. This uses the test humans to set the threshold, so it is a check and not the main result.
 
 **Limits known now.** One training run per detector, so some of any change is chance. The added text is also extra base-model text at temperature 1.0, so a fall on N2 and N3 would show that the detectors lacked this kind of text, not that the letters-page wording itself was the reason.
+
+## Change, 1 January 2027, before any score of either copy was read
+
+The first training run of the Qwen3 copy failed in epoch 1. This GPU trains in half precision (float16), which holds numbers up to 65,504. The last layer's output reached about 111,000, the loss became "not a number", and the run was useless. It was thrown away and is not reported as a copy.
+
+The copy is trained again from the start with the same data, seed and settings. The only change is that the **last layer runs in full precision** (float32). On 545 validation texts with the failed run's weights, this gives the same answers as full precision throughout and no overflow. The run now also stops at the first bad loss. The original Qwen3 detector never overflowed and is not retrained. The DistilBERT copy trained normally.
+
+If this run fails too, the Qwen3 half of the test is reported as failed, not repeated with other seeds.

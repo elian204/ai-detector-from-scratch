@@ -1,0 +1,129 @@
+{
+ "shp_revision": "e94b5f32602712d78ed494fe79105b1959396686",
+ "after_filters": {
+  "5+": 8466,
+  "2-4": 5684
+ },
+ "dropped_answers": {
+  "link, edit note, quote or Reddit talk": 13968,
+  "15 words in a row with a step 1-2 test text": 1429,
+  "not a question of 5-40 words": 15468,
+  "unfinished end": 1493,
+  "names a user": 437,
+  "script or tokens": 6,
+  "30 words in a row with detector training": 1,
+  "after 29 November 2022": 711
+ },
+ "dropped_questions": {
+  "similar question": 1178,
+  "same Reddit post": 408,
+  "same question": 16
+ },
+ "earlier_test_questions": {
+  "step 2": 400,
+  "behind the step 2 human answers": 1400,
+  "behind the step 1 ELI5 answers": 610,
+  "step 1 main test and validation, and reserved": 1500,
+  "answer pools and trained runs": 180,
+  "step 1 web test and validation": 1398,
+  "judge and chooser qualification": 99
+ },
+ "parts": {
+  "final": {
+   "questions": 200,
+   "communities": {
+    "explainlikeimfive": 200
+   },
+   "median_words": 185,
+   "sha256": "73bda6b7570bc98b21a3477f560748b9a64cf52a95a3f4f67f13064b60087f95"
+  },
+  "writer-validation": {
+   "questions": 300,
+   "communities": {
+    "explainlikeimfive": 194,
+    "askscience": 69,
+    "asksciencefiction": 19,
+    "askphysics": 4,
+    "askengineers": 4,
+    "askculinary": 3,
+    "askphilosophy": 2,
+    "askanthropology": 2,
+    "askbaking": 1,
+    "askacademia": 1,
+    "asksocialscience": 1
+   },
+   "median_words": 193,
+   "sha256": "db29185ce97439410acf256332beee7052a20dfb721c8ac9062f5a6083336546"
+  },
+  "writer-train": {
+   "questions": 6667,
+   "communities": {
+    "explainlikeimfive": 4092,
+    "askscience": 1600,
+    "asksciencefiction": 389,
+    "askengineers": 178,
+    "askphilosophy": 137,
+    "askculinary": 53,
+    "askanthropology": 53,
+    "askphysics": 52,
+    "asksocialscience": 50,
+    "askacademia": 46,
+    "askbaking": 12,
+    "askcarguys": 5
+   },
+   "median_words": 193,
+   "sha256": "0fb58c0c3b7b35fbf2b3b7fb14250b547134248f402a5194b188a49692f89cb1"
+  },
+  "hard-validation": {
+   "questions": 300,
+   "communities": {
+    "explainlikeimfive": 234,
+    "askscience": 53,
+    "asksciencefiction": 7,
+    "askengineers": 2,
+    "asksocialscience": 1,
+    "askcarguys": 1,
+    "askphysics": 1,
+    "askculinary": 1
+   },
+   "median_words": 193,
+   "sha256": "6c3d7ea3a143c66b842be3b43fd1483ae94a3a095dce42b7f76afd1c04688cd8"
+  },
+  "hard-train": {
+   "questions": 3000,
+   "communities": {
+    "explainlikeimfive": 2356,
+    "askscience": 515,
+    "asksciencefiction": 31,
+    "askengineers": 22,
+    "askphilosophy": 18,
+    "askacademia": 13,
+    "askanthropology": 11,
+    "askculinary": 10,
+    "asksocialscience": 9,
+    "askphysics": 7,
+    "askcarguys": 5,
+    "askbaking": 3
+   },
+   "median_words": 190,
+   "sha256": "66f9d5669cfe4f0e0a67cd3553eb0673be5f73a32aa8f50fd6c394c95e80a6d7"
+  },
+  "hard-reserve": {
+   "questions": 683,
+   "communities": {
+    "explainlikeimfive": 557,
+    "askscience": 104,
+    "asksciencefiction": 6,
+    "askacademia": 5,
+    "askphysics": 3,
+    "askphilosophy": 2,
+    "askengineers": 2,
+    "asksocialscience": 2,
+    "askbaking": 1,
+    "askculinary": 1
+   },
+   "median_words": 189,
+   "sha256": "327aeb65cd58632195093809a1be5319c78dcf48944f6336db0fa3b2cf815381"
+  }
+ }
+}
